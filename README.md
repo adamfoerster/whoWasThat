@@ -1,32 +1,32 @@
 # Who Was That?
 
-App Django para acompanhar os participantes de reality shows episódio a episódio, sem spoilers.
+Django app for keeping track of reality show contestants episode by episode, spoiler-free.
 
-## Funcionalidades
-- **Admin** (`/admin`): cadastro de reality shows, episódios e participantes (foto, nome, descrição curta e longa, episódio em que foi eliminado).
-- **Público**: lista de shows → participantes do episódio + lista de episódios. Avançar além do episódio já visto pede confirmação (spoilers); voltar não pergunta.
-- **Progresso** = episódio em que o usuário está (voltar diminui). Salvo no `localStorage` (`wwt_progress`); logado, também na conta (`UserShowProgress`). Ao entrar, o que foi visto no navegador é copiado para a conta (shows que a conta já acompanha mantêm o progresso da conta).
-- **Importação JSON**: admin → Reality shows → *Importar JSON*, ou `python manage.py import_show arquivo.json`. Formato em [docs/import_format.md](docs/import_format.md); prompt para gerar o JSON a partir do IMDb em [docs/imdb_scrape_prompt.md](docs/imdb_scrape_prompt.md).
-- **Idiomas**: PT / EN / ES via i18n do Django (`locale/`). Depois de mudar textos: `python manage.py makemessages -l pt_BR -l es --ignore=.venv` e `python manage.py compilemessages --ignore=.venv` (precisa do gettext).
+## Features
+- **Admin** (`/admin`): manage reality shows, episodes and contestants (photo, name, short and long description, episode they were eliminated in).
+- **Public**: list of shows → contestants for the episode + list of episodes. Moving past the episode already watched asks for confirmation (spoilers); going back doesn't ask.
+- **Progress** = the episode the user is on (going back lowers it). Saved in `localStorage` (`wwt_progress`); when logged in, also on the account (`UserShowProgress`). On login, what was watched in the browser is copied to the account (shows the account already follows keep the account's progress).
+- **JSON import**: admin → Reality shows → *Import JSON*, or `python manage.py import_show file.json`. Format in [docs/import_format.md](docs/import_format.md); prompt for generating the JSON from IMDb in [docs/imdb_scrape_prompt.md](docs/imdb_scrape_prompt.md).
+- **Languages**: PT / EN / ES via Django i18n (`locale/`). After changing texts: `python manage.py makemessages -l pt_BR -l es --ignore=.venv` and `python manage.py compilemessages --ignore=.venv` (requires gettext).
 
 ## Setup
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # preencha os dados do MySQL
+cp .env.example .env   # fill in the MySQL details
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 ```
 
-Os testes criam um banco `test_<DB_NAME>`, então o usuário MySQL precisa de permissão `CREATE`/`DROP`:
+Tests create a `test_<DB_NAME>` database, so the MySQL user needs `CREATE`/`DROP` permission:
 ```bash
 python manage.py test
 ```
 
-## Arquitetura
-- `shows/models.py` — `RealityShow`, `Episode`, `Participant` (`eliminated_in` → `Episode`), `UserShowProgress`. `RealityShow.participants_at(ep)` lista todos, com `is_out` para quem já saiu (eliminado no ep N aparece como eliminado a partir do N+1, como no design).
-- `shows/views.py` — páginas públicas e a API de progresso.
-- `shows/static/shows/js/progress.js` — modal de spoiler, modal de participante, localStorage e sincronização (`POST /api/progress/` e `/api/progress/sync/`). A view do episódio não grava progresso; o JS só grava depois que o usuário confirma, por isso um único caminho atende anônimos e logados. Ao abrir por URL um episódio à frente do progresso, um script no `<head>` esconde o conteúdo até a confirmação.
-- `shows/static/shows/css/app.css` — tema do design (tokens de cor em `:root`).
-- Banco via PyMySQL (`pymysql.install_as_MySQLdb()` em `config/__init__.py`), sem precisar das libs C do MySQL.
+## Architecture
+- `shows/models.py` — `RealityShow`, `Episode`, `Participant` (`eliminated_in` → `Episode`), `UserShowProgress`. `RealityShow.participants_at(ep)` lists everyone, with `is_out` for those already gone (someone eliminated in ep N shows as eliminated from N+1 onward, as in the design).
+- `shows/views.py` — public pages and the progress API.
+- `shows/static/shows/js/progress.js` — spoiler modal, contestant modal, localStorage and sync (`POST /api/progress/` and `/api/progress/sync/`). The episode view doesn't save progress; the JS only saves after the user confirms, so a single path serves both anonymous and logged-in users. When an episode ahead of the progress is opened via URL, a script in `<head>` hides the content until confirmation.
+- `shows/static/shows/css/app.css` — design theme (color tokens in `:root`).
+- Database via PyMySQL (`pymysql.install_as_MySQLdb()` in `config/__init__.py`), no need for the MySQL C libraries.
