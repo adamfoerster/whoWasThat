@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block content %}
+<form method="post" class="form-card">
+  <h1 class="title">{% translate "Create account" %}</h1>
+  {% include "registration/_form.html" %}
+  <button class="btn btn--primary">{% translate "Create account" %}</button>
+  <p class="muted small">{% translate "Already have an account?" %} <a href="{% url 'login' %}">{% translate "Sign in" %}</a></p>
+</form>
+{% endblock %}

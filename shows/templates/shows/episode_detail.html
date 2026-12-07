@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{{ show.name }} — EP {{ episode.number }}{% endblock %}
+{% block body_attrs %}data-show-slug="{{ show.slug }}" data-episode-number="{{ episode.number }}"{% endblock %}
+{% block head %}
+{# Roda antes de renderizar: se este episódio está à frente do progresso, esconde o conteúdo até confirmar. #}
+<script>
+  (function () {
+    try {
+      var server = JSON.parse(document.getElementById("server-progress").textContent) || {};
+      var local = JSON.parse(localStorage.getItem("wwt_progress") || "{}") || {};
+      var slug = "{{ show.slug|escapejs }}";
+      var known = server[slug] || local[slug] || 1;
+      if ({{ episode.number }} > known) document.documentElement.classList.add("spoiler-guard");
+    } catch (e) {}
+  })();
+</script>
+{% endblock %}
+{% block content %}
+<div class="stack-md">
+  <div class="stack">
+    <a class="link-back" href="{% url 'shows:show_list' %}">← {% translate "All shows" %}</a>
+    <h1 class="title">{{ show.name }}</h1>
+    <p class="muted" style="max-width: 720px">{{ show.description }}</p>
+  </div>
+
+  <div class="show-layout">
+    <aside class="panel episodes">
+      <h2 class="eyebrow">{% translate "Episodes" %}</h2>
+      {% for ep in episodes %}
+        <a class="ep-link{% if ep.number > episode.number %} is-locked{% endif %}" href="{{ ep.get_absolute_url }}"
+           data-ep-number="{{ ep.number }}" {% if ep.pk == episode.pk %}aria-current="step"{% endif %}>
+          <span class="ep-link__n">EP {{ ep.number }}</span>
+          <span class="ep-link__title">{{ ep.title|default:"" }}</span>
+          {% if ep.number > episode.number %}
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" role="img" aria-label="{% translate 'Not watched yet' %}"><path d="M5 11h14v10H5z"/><path d="M8 11V7h8v4"/></svg>
+          {% endif %}
+        </a>
+      {% endfor %}
+    </aside>
+
+    <section class="episode">
+      <div class="episode__bar">
+        <div class="stack" style="gap: 2px">
+          <span class="mono eyebrow--accent">{% translate "EPISODE" %} {{ episode.number }} / {{ episodes|length }}</span>
+          <h2 class="episode__title">{{ episode.title|default:"" }}</h2>
+        </div>
+        <div class="episode__actions">
+          <a class="btn btn--secondary" {% if prev_episode %}href="{{ prev_episode.get_absolute_url }}" data-ep-number="{{ prev_episode.number }}"{% else %}aria-disabled="true"{% endif %}>← {% translate "Previous" %}</a>
+          <a class="btn btn--primary" {% if next_episode %}href="{{ next_episode.get_absolute_url }}" data-ep-number="{{ next_episode.number }}"{% else %}aria-disabled="true"{% endif %}>{% translate "Next" %} →</a>
+        </div>
+      </div>
+      <p class="muted small">{% blocktranslate with a=in_count o=out_count %}{{ a }} in the game this episode · {{ o }} already eliminated{% endblocktranslate %}</p>
+
+      <div class="grid grid--people">
+        {% for p in people %}
+          <a class="card person{% if p.is_out %} is-out{% endif %}" href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}" data-person="{{ p.pk }}">
+            {% include "shows/_photo.html" %}
+            <span class="person__body">
+              <span class="person__name">{{ p.name }}</span>
+              <span class="muted small">{{ p.short_description }}</span>
+              {% include "shows/_status.html" with out=p.is_out %}
+            </span>
+          </a>
+          <template id="person-{{ p.pk }}">
+            <div class="detail">
+              {% include "shows/_photo.html" %}
+              <div class="detail__body">
+                <h2 class="detail__name" id="detail-title">{{ p.name }}</h2>
+                <p class="detail__short">{{ p.short_description }}</p>
+                <p class="detail__long">{{ p.long_description }}</p>
+                <div class="detail__actions">
+                  {% include "shows/_status.html" with out=p.is_out %}
+                  <button class="btn" value="close">{% translate "Close" %}</button>
+                </div>
+              </div>
+            </div>
+          </template>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}
+
+{% block dialogs %}
+<dialog id="spoiler-dialog" aria-labelledby="spoiler-title">
+  <form method="dialog" class="modal">
+    <span class="eyebrow modal__eyebrow">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 17v1"/></svg>
+      {% translate "Spoiler alert" %}
+    </span>
+    {# __N__ / __C__ são trocados pelo JS (episódio alvo / episódio atual). #}
+    <h2 class="modal__title" id="spoiler-title" data-template="{% blocktranslate with n='__N__' %}Move to episode {{ n }}?{% endblocktranslate %}"></h2>
+    <p class="muted" data-template="{% blocktranslate with c='__C__' %}You will see who has been eliminated so far. Only continue if you have watched episode {{ c }}.{% endblocktranslate %}"></p>
+    <div class="modal__actions">
+      <button class="btn" value="cancel">{% translate "Not yet" %}</button>
+      <button class="btn btn--primary" value="confirm" autofocus>{% translate "Yes, I watched it" %}</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="person-dialog" aria-labelledby="detail-title"><form method="dialog"></form></dialog>
+{% endblock %}

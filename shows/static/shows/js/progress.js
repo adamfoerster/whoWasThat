@@ -1,0 +1,175 @@
+// Progresso, aviso de spoilers e modais.
+// localStorage "wwt_progress" = { "<slug>": <episódio atual> }
+// Progresso = episódio em que o usuário está. Voltar diminui; avançar além dele pede confirmação.
+(function () {
+  "use strict";
+  const KEY = "wwt_progress";
+  const body = document.body;
+  const loggedIn = body.dataset.loggedIn === "true";
+
+  const serverEl = document.getElementById("server-progress");
+  const parsed = serverEl ? JSON.parse(serverEl.textContent) : null;
+  const server = parsed && typeof parsed === "object" ? parsed : {};
+
+  // ---------- armazenamento ----------
+  function readLocal() {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY));
+      return v && typeof v === "object" ? v : {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function writeLocal(data) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+    } catch (e) {}
+  }
+  // Logado, a conta manda; anônimo, o navegador.
+  function progressMap() {
+    return loggedIn ? Object.assign(readLocal(), server) : readLocal();
+  }
+  function csrfToken() {
+    const m = document.cookie.match(/(?:^|; )csrftoken=([^;]+)/);
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+  function post(url, payload) {
+    return fetch(url, {
+      method: "POST",
+      keepalive: true, // continua mesmo se a página navegar em seguida
+      headers: { "Content-Type": "application/json", "X-CSRFToken": csrfToken() },
+      body: JSON.stringify(payload),
+    }).then((r) => (r.ok ? r.json() : null));
+  }
+  function save(slug, number) {
+    const local = readLocal();
+    local[slug] = number;
+    writeLocal(local);
+    if (loggedIn && server[slug] !== number) {
+      server[slug] = number;
+      post(body.dataset.setUrl, { show: slug, episode: number });
+    }
+  }
+
+  // ---------- 1) Logado: copia para a conta o que foi visto neste navegador ----------
+  if (loggedIn) {
+    const local = readLocal();
+    const pending = Object.fromEntries(Object.entries(local).filter(([slug]) => !(slug in server)));
+    if (Object.keys(pending).length) {
+      post(body.dataset.syncUrl, pending).then((data) => {
+        if (data) Object.assign(server, data.progress);
+        writeLocal(Object.assign(readLocal(), server));
+      });
+    } else {
+      writeLocal(Object.assign(local, server));
+    }
+  }
+
+  // ---------- 2) Página de episódio ----------
+  const slug = body.dataset.showSlug;
+  const current = parseInt(body.dataset.episodeNumber || "0", 10);
+  const spoilerDialog = document.getElementById("spoiler-dialog");
+
+  function askSpoiler(target, known) {
+    // Resolve true se o usuário confirmar. Sem <dialog>, cai no confirm() nativo.
+    const [title, text] = spoilerDialog.querySelectorAll("[data-template]");
+    const fill = (el) => el.dataset.template.replace("__N__", target).replace("__C__", known);
+    title.textContent = fill(title);
+    text.textContent = fill(text);
+    if (typeof spoilerDialog.showModal !== "function") {
+      return Promise.resolve(window.confirm(title.textContent + "\n\n" + text.textContent));
+    }
+    return new Promise((resolve) => {
+      spoilerDialog.returnValue = "";
+      spoilerDialog.addEventListener("close", () => resolve(spoilerDialog.returnValue === "confirm"), { once: true });
+      spoilerDialog.showModal();
+    });
+  }
+  function episodeUrl(n) {
+    const a = document.querySelector(`.ep-link[data-ep-number="${n}"]`);
+    return a ? a.href : null;
+  }
+
+  if (slug && current) {
+    const known = progressMap()[slug] || 1;
+    if (current > known) {
+      // Chegou por URL direta num episódio à frente do progresso.
+      askSpoiler(current, known).then((ok) => {
+        if (ok) {
+          save(slug, current);
+          document.documentElement.classList.remove("spoiler-guard");
+        } else window.location.replace(episodeUrl(known) || "/");
+      });
+    } else {
+      save(slug, current);
+    }
+
+    // Links para outros episódios: avançar pergunta, voltar não.
+    document.querySelectorAll("a[data-ep-number]").forEach((a) => {
+      a.addEventListener("click", (ev) => {
+        const target = parseInt(a.dataset.epNumber, 10);
+        if (target <= current) return;
+        ev.preventDefault();
+        askSpoiler(target, current).then((ok) => {
+          if (!ok) return;
+          save(slug, target); // grava antes para a próxima página não perguntar de novo
+          window.location.href = a.href;
+        });
+      });
+    });
+
+    // Modal de participante (o link funciona como página sem JS).
+    const personDialog = document.getElementById("person-dialog");
+    if (personDialog && typeof personDialog.showModal === "function") {
+      document.querySelectorAll("a[data-person]").forEach((a) => {
+        a.addEventListener("click", (ev) => {
+          const tpl = document.getElementById("person-" + a.dataset.person);
+          if (!tpl) return;
+          ev.preventDefault();
+          personDialog.querySelector("form").replaceChildren(tpl.content.cloneNode(true));
+          personDialog.showModal();
+        });
+      });
+      // Clicar fora do conteúdo fecha.
+      personDialog.addEventListener("click", (ev) => {
+        if (ev.target === personDialog) personDialog.close();
+      });
+    }
+  }
+
+  // ---------- 3) Home: links, tags e "Acompanhando" a partir do progresso ----------
+  const cards = document.querySelectorAll("a[data-show-link]");
+  if (cards.length) {
+    const progress = progressMap();
+    const followingSection = document.getElementById("following");
+    const grid = document.getElementById("following-grid");
+    const tpl = document.getElementById("follow-card-template");
+    const rendered = new Set(grid ? [...grid.querySelectorAll("a")].map((a) => a.getAttribute("href")) : []);
+
+    cards.forEach((card) => {
+      const n = progress[card.dataset.showLink];
+      if (!n) return;
+      const url = `${card.dataset.showUrl}ep/${n}/`;
+      card.href = url;
+      const tag = card.querySelector("[data-follow-tag]");
+      tag.querySelector("[data-follow-ep]").textContent = n;
+      tag.hidden = false;
+
+      if (grid && tpl && !rendered.has(card.dataset.showUrl)) {
+        const total = parseInt(card.dataset.total, 10) || 1;
+        const node = tpl.content.firstElementChild.cloneNode(true);
+        node.href = url;
+        node.querySelector(".follow-card__name").textContent = card.dataset.showName;
+        node.querySelector(".mono").textContent = `EP ${n} / ${total}`;
+        node.querySelector(".progress > span").style.width = Math.round((100 * n) / total) + "%";
+        grid.appendChild(node);
+        followingSection.hidden = false;
+      }
+    });
+  }
+
+  // ---------- 4) Seletor de idioma envia ao trocar ----------
+  document.querySelectorAll("select[data-autosubmit]").forEach((s) => {
+    s.addEventListener("change", () => s.form.submit());
+  });
+})();

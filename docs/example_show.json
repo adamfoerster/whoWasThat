@@ -1,0 +1,20 @@
+{
+  "show": {
+    "name": "Ilha Zero",
+    "slug": "ilha-zero",
+    "description": "Doze desconhecidos isolados numa ilha sem sinal. A cada episódio, um deixa o jogo.",
+    "year": 2026
+  },
+  "participants": [
+    {"name": "Bruna Toledo", "short_description": "Bombeira, 29, Recife", "long_description": "Entrou dizendo que sabe acender fogo com qualquer coisa. Lidera as provas físicas.", "photo_url": null},
+    {"name": "Caio Mendes", "short_description": "Professor de química, 41", "long_description": "Estrategista calado, observa mais do que fala.", "photo_url": null},
+    {"name": "Enzo Rocha", "short_description": "Estudante, 22", "long_description": "O mais jovem da ilha, tenta formar a primeira aliança.", "photo_url": null},
+    {"name": "Gael Prado", "short_description": "Músico, 27, Curitiba", "long_description": "Toca violão à noite e evita conflitos.", "photo_url": null}
+  ],
+  "episodes": [
+    {"number": 1, "title": "A chegada", "air_date": "2026-03-02", "eliminated": ["Enzo Rocha"]},
+    {"number": 2, "title": "Primeira prova", "air_date": "2026-03-09", "eliminated": ["Gael Prado"]},
+    {"number": 3, "title": "Alianças", "air_date": "2026-03-16", "eliminated": ["Caio Mendes"]},
+    {"number": 4, "title": "Final", "air_date": "2026-03-23", "eliminated": []}
+  ]
+}

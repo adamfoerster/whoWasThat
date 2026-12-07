@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{{ participant.name }}{% endblock %}
+{% block content %}
+{% with p=participant %}
+<div class="participant-page stack">
+  {% if episode %}<a class="link-back" href="{{ episode.get_absolute_url }}">← EP {{ episode.number }}</a>{% endif %}
+  <div class="detail">
+    {% include "shows/_photo.html" %}
+    <div class="detail__body">
+      <h1 class="detail__name">{{ p.name }}</h1>
+      <p class="detail__short">{{ p.short_description }}</p>
+      <p class="detail__long">{{ p.long_description }}</p>
+      {% include "shows/_status.html" with out=eliminated %}
+    </div>
+  </div>
+</div>
+{% endwith %}
+{% endblock %}

@@ -1,0 +1,107 @@
+/* Tema do Django admin com as cores do design (sobrescreve as variáveis do admin). */
+:root,
+html[data-theme="light"],
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --primary: #00F0FF;
+  --secondary: #10151D;
+  --accent: #FCEE0A;
+  --primary-fg: #080A0F;
+
+  --body-fg: #E8F1F8;
+  --body-bg: #080A0F;
+  --body-quiet-color: #91A2B4;
+  --body-medium-color: #B7C4D1;
+  --body-loud-color: #FFFFFF;
+
+  --header-color: #E8F1F8;
+  --header-branding-color: #E8F1F8;
+  --header-bg: #10151D;
+  --header-link-color: #E8F1F8;
+
+  --breadcrumbs-fg: #91A2B4;
+  --breadcrumbs-link-fg: #00F0FF;
+  --breadcrumbs-bg: #171F2A;
+
+  --link-fg: #00F0FF;
+  --link-hover-color: #5CF6FF;
+  --link-selected-fg: #5CF6FF;
+
+  --hairline-color: #293746;
+  --border-color: #293746;
+
+  --error-fg: #FF4560;
+  --message-success-bg: #0C2B1B;
+  --message-warning-bg: #2C2A07;
+  --message-error-bg: #35101F;
+
+  --darkened-bg: #10151D;
+  --selected-bg: #082A31;
+  --selected-row: #082A31;
+
+  --button-fg: #080A0F;
+  --button-bg: #00F0FF;
+  --button-hover-bg: #5CF6FF;
+  --default-button-bg: #00F0FF;
+  --default-button-hover-bg: #5CF6FF;
+  --close-button-bg: #5E7388;
+  --close-button-hover-bg: #91A2B4;
+  --delete-button-bg: #FF4560;
+  --delete-button-hover-bg: #FF6B81;
+
+  --object-tools-fg: #080A0F;
+  --object-tools-bg: #00F0FF;
+  --object-tools-hover-bg: #5CF6FF;
+
+  --font-family-primary: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-family-monospace: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+/* Cabeçalho */
+#header { border-bottom: 1px solid var(--border-color); }
+.wwt-brand {
+  font-family: "Chakra Petch", sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .02em;
+  color: var(--header-branding-color) !important; text-decoration: none;
+}
+.wwt-brand em { font-style: normal; color: var(--primary); }
+.wwt-brand span {
+  margin-left: 8px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent);
+}
+.theme-toggle { display: none; }
+
+/* Títulos no estilo do design */
+#content h1, #content h2, .module caption, .module h2, .inline-group h2 {
+  font-family: "Chakra Petch", sans-serif; font-weight: 600;
+}
+.module h2, .module caption, .inline-group h2 {
+  background: var(--breadcrumbs-bg); color: var(--body-quiet-color);
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+}
+.module, .inline-group { border: 1px solid var(--border-color); background: var(--darkened-bg); }
+
+/* Campos */
+input[type=text], input[type=password], input[type=email], input[type=url], input[type=number],
+input[type=tel], textarea, select, .vTextField {
+  background: var(--body-bg); color: var(--body-fg); border: 1px solid #5E7388; border-radius: 0;
+}
+input:focus, textarea:focus, select:focus { border-color: var(--primary); outline: 1px solid var(--primary); }
+
+/* Botões em caixa alta, como no app */
+.button, input[type=submit], input[type=button], .submit-row input, a.button, .object-tools a {
+  font-family: "Chakra Petch", sans-serif; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  border-radius: 0;
+}
+.object-tools a { color: var(--object-tools-fg) !important; }
+.submit-row { background: var(--darkened-bg); border: 1px solid var(--border-color); }
+
+/* Tabelas */
+thead th, tfoot td { background: var(--breadcrumbs-bg); color: var(--body-quiet-color); }
+tr:nth-child(odd), .row-form-errors { background: var(--body-bg); }
+tr:nth-child(even) { background: var(--darkened-bg); }
+#changelist-filter { background: var(--darkened-bg); border-left: 1px solid var(--border-color); }
+#changelist-filter h2, #changelist-filter h3 { color: var(--body-quiet-color); }
+
+/* Login do admin */
+.login #container { background: var(--darkened-bg); border: 1px solid var(--border-color); border-radius: 0; }
+.login #header { background: var(--header-bg); }

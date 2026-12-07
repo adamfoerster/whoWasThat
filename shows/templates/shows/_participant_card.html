@@ -1,0 +1,7 @@
+<li class="card{% if eliminated %} eliminated{% endif %}">
+  <a href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}">
+    <img src="{{ p.photo.url }}" alt="{{ p.name }}">
+    <h4>{{ p.name }}</h4>
+  </a>
+  <p>{{ p.short_description }}</p>
+</li>

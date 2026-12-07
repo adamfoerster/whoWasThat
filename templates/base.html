@@ -1,0 +1,56 @@
+{% load static i18n %}{% get_current_language as LANG %}<!DOCTYPE html>
+<html lang="{{ LANG }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}whoWasThat{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="{% static 'shows/css/app.css' %}">
+  {{ server_progress|json_script:"server-progress" }}
+  {% block head %}{% endblock %}
+</head>
+<body data-logged-in="{{ user.is_authenticated|yesno:'true,false' }}"
+      data-set-url="{% url 'shows:set_progress' %}"
+      data-sync-url="{% url 'shows:sync_progress' %}"
+      {% block body_attrs %}{% endblock %}>
+  <header class="site-header">
+    <a class="brand" href="{% url 'shows:show_list' %}">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M9 10l3 2-3 2z"/><path d="M17 3l-3 3M7 3l3 3"/></svg>
+      <span>who<em>Was</em>That</span>
+    </a>
+    <nav class="site-nav">
+      <form class="lang" action="{% url 'set_language' %}" method="post">{% csrf_token %}
+        <input name="next" type="hidden" value="{{ request.get_full_path }}">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M3 12h18M12 3v18M5 6h14v12H5z"/></svg>
+        <label class="visually-hidden" for="lang-select">{% translate "Language" %}</label>
+        <select id="lang-select" name="language" data-autosubmit>
+          {% get_available_languages as LANGUAGES %}
+          {% for code, name in LANGUAGES %}
+            <option value="{{ code }}"{% if code == LANG %} selected{% endif %}>{{ code|slice:":2"|upper }} · {{ name }}</option>
+          {% endfor %}
+        </select>
+        <noscript><button class="btn btn--sm">OK</button></noscript>
+      </form>
+      {% if user.is_staff %}
+        <a class="btn btn--sm btn--secondary" href="{% url 'admin:index' %}">{% translate "Admin" %}</a>
+      {% endif %}
+      {% if user.is_authenticated %}
+        <span class="mono muted">{{ user.username }}</span>
+        <form method="post" action="{% url 'logout' %}">{% csrf_token %}
+          <button class="btn btn--sm">{% translate "Sign out" %}</button>
+        </form>
+      {% else %}
+        <span class="mono muted">{% translate "Progress saved in this browser" %}</span>
+        <a class="btn btn--sm btn--primary" href="{% url 'login' %}">{% translate "Sign in" %}</a>
+      {% endif %}
+    </nav>
+  </header>
+
+  <main>{% block content %}{% endblock %}</main>
+
+  {% block dialogs %}{% endblock %}
+  <script src="{% static 'shows/js/progress.js' %}"></script>
+</body>
+</html>

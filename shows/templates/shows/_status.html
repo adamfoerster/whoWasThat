@@ -1,0 +1,5 @@
+{% load i18n %}{% if out %}
+<span class="status status--out"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>{% translate "Eliminated" %} · EP {{ p.eliminated_in.number }}</span>
+{% else %}
+<span class="status status--in"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>{% translate "In the game" %}</span>
+{% endif %}

@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 21:54-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+#: accounts/templates/registration/login.html:5
+#: accounts/templates/registration/login.html:9
+#: accounts/templates/registration/signup.html:8 templates/base.html:44
+msgid "Sign in"
+msgstr "Entrar"
+
+#: accounts/templates/registration/login.html:6
+msgid "With an account, your shows and progress are saved to it."
+msgstr "Com uma conta, seus programas e progresso ficam salvos nela."
+
+#: accounts/templates/registration/login.html:10
+msgid "Progress from this browser is copied to your account when you sign in."
+msgstr "O progresso deste navegador é copiado para a conta ao entrar."
+
+#: accounts/templates/registration/login.html:11
+msgid "No account yet?"
+msgstr "Ainda não tem conta?"
+
+#: accounts/templates/registration/login.html:11
+msgid "Create one"
+msgstr "Crie uma"
+
+#: accounts/templates/registration/signup.html:5
+#: accounts/templates/registration/signup.html:7
+msgid "Create account"
+msgstr "Criar conta"
+
+#: accounts/templates/registration/signup.html:8
+msgid "Already have an account?"
+msgstr "Já tem conta?"
+
+#: shows/templates/shows/_status.html:2
+msgid "Eliminated"
+msgstr "Eliminado"
+
+#: shows/templates/shows/_status.html:4
+msgid "In the game"
+msgstr "No jogo"
+
+#: shows/templates/shows/episode_detail.html:8
+#: shows/templates/shows/show_list.html:33
+msgid "All shows"
+msgstr "Todos os programas"
+
+#: shows/templates/shows/episode_detail.html:15
+msgid "Episodes"
+msgstr "Episódios"
+
+#: shows/templates/shows/episode_detail.html:22
+msgid "Not watched yet"
+msgstr "Ainda não visto"
+
+#: shows/templates/shows/episode_detail.html:31
+msgid "EPISODE"
+msgstr "EPISÓDIO"
+
+#: shows/templates/shows/episode_detail.html:35
+msgid "Previous"
+msgstr "Anterior"
+
+#: shows/templates/shows/episode_detail.html:36
+msgid "Next"
+msgstr "Próximo"
+
+#: shows/templates/shows/episode_detail.html:39
+#, python-format
+msgid "%(a)s in the game this episode · %(o)s already eliminated"
+msgstr "%(a)s no jogo neste episódio · %(o)s já eliminados"
+
+#: shows/templates/shows/episode_detail.html:60
+msgid "Close"
+msgstr "Fechar"
+
+#: shows/templates/shows/episode_detail.html:77
+msgid "Spoiler alert"
+msgstr "Alerta de spoiler"
+
+#: shows/templates/shows/episode_detail.html:80
+#, python-format
+msgid "Move to episode %(n)s?"
+msgstr "Avançar para o episódio %(n)s?"
+
+#: shows/templates/shows/episode_detail.html:81
+#, python-format
+msgid "You will see who has been eliminated so far. Only continue if you have watched episode %(c)s."
+msgstr "Você vai ver quem foi eliminado até aqui. Só continue se já assistiu ao episódio %(c)s."
+
+#: shows/templates/shows/episode_detail.html:83
+msgid "Not yet"
+msgstr "Ainda não"
+
+#: shows/templates/shows/episode_detail.html:84
+msgid "Yes, I watched it"
+msgstr "Sim, já assisti"
+
+#: shows/templates/shows/show_list.html:6
+msgid "Catalog"
+msgstr "Catálogo"
+
+#: shows/templates/shows/show_list.html:7
+msgid "Reality shows"
+msgstr "Reality shows"
+
+#: shows/templates/shows/show_list.html:8
+msgid "Pick a show to see who is still in the game. Move episode by episode, at your own pace, spoiler-free."
+msgstr "Escolha um programa para ver quem está no jogo. Você avança episódio a episódio, no seu ritmo, sem spoilers."
+
+#: shows/templates/shows/show_list.html:13
+#: shows/templates/shows/show_list.html:42
+msgid "Following"
+msgstr "Acompanhando"
+
+#: shows/templates/shows/show_list.html:39
+msgid "EPISODES"
+msgstr "EPISÓDIOS"
+
+#: shows/templates/shows/show_list.html:39
+msgid "PARTICIPANTS"
+msgstr "PARTICIPANTES"
+
+#: shows/templates/shows/show_list.html:45
+msgid "No reality shows yet."
+msgstr "Nenhum reality show cadastrado ainda."
+
+#: templates/base.html:25
+msgid "Language"
+msgstr "Idioma"
+
+#: templates/base.html:35
+msgid "Admin"
+msgstr "Admin"
+
+#: templates/base.html:40
+msgid "Sign out"
+msgstr "Sair"
+
+#: templates/base.html:43
+msgid "Progress saved in this browser"
+msgstr "Progresso salvo neste navegador"

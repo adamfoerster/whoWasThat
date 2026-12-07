@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block content %}
+<div class="stack-lg">
+  <div class="stack">
+    <span class="eyebrow eyebrow--accent">{% translate "Catalog" %}</span>
+    <h1 class="title">{% translate "Reality shows" %}</h1>
+    <p class="lead">{% translate "Pick a show to see who is still in the game. Move episode by episode, at your own pace, spoiler-free." %}</p>
+  </div>
+
+  {# Logado: vem do banco. Anônimo: o JS preenche a partir do localStorage. #}
+  <section class="stack" id="following" {% if not following %}hidden{% endif %}>
+    <h2 class="eyebrow">{% translate "Following" %}</h2>
+    <div class="grid grid--following" id="following-grid">
+      {% for s in following %}
+        <a class="card follow-card" href="{{ s.get_absolute_url }}">
+          <span class="follow-card__name">{{ s.name }}</span>
+          <span class="mono eyebrow--accent">EP {{ s.current }} / {{ s.episode_count }}</span>
+          <span class="progress"><span style="width: {{ s.pct }}%"></span></span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+  <template id="follow-card-template">
+    <a class="card follow-card" href="">
+      <span class="follow-card__name"></span>
+      <span class="mono eyebrow--accent"></span>
+      <span class="progress"><span></span></span>
+    </a>
+  </template>
+
+  <section class="stack">
+    <h2 class="eyebrow">{% translate "All shows" %}</h2>
+    <div class="grid grid--shows">
+      {% for show in shows %}
+        <a class="card show-card" href="{{ show.get_absolute_url }}"
+           data-show-link="{{ show.slug }}" data-show-url="{{ show.get_absolute_url }}"
+           data-show-name="{{ show.name }}" data-total="{{ show.episode_count }}">
+          <span class="mono muted">{% if show.year %}{{ show.year }} · {% endif %}{{ show.episode_count }} {% translate "EPISODES" %} · {{ show.participant_count }} {% translate "PARTICIPANTS" %}</span>
+          <span class="show-card__name">{{ show.name }}</span>
+          <span class="muted small">{{ show.description|truncatewords:30 }}</span>
+          <span class="tag" data-follow-tag {% if not show.current %}hidden{% endif %}>{% translate "Following" %} · EP <span data-follow-ep>{{ show.current|default:"" }}</span></span>
+        </a>
+      {% empty %}
+        <p class="muted">{% translate "No reality shows yet." %}</p>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+{% endblock %}
