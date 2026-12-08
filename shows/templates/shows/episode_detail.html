@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
-{% block title %}{{ show.name }} — EP {{ episode.number }}{% endblock %}
+{% block title %}{{ show.localized_name }} — EP {{ episode.number }}{% endblock %}
 {% block body_attrs %}data-show-slug="{{ show.slug }}" data-episode-number="{{ episode.number }}"{% endblock %}
 {% block head %}
 {# Roda antes de renderizar: se este episódio está à frente do progresso, esconde o conteúdo até confirmar. #}
@@ -22,11 +22,11 @@
     <nav class="back-links">
       <a class="link-back" href="{% url 'shows:show_list' %}">← {% translate "All shows" %}</a>
       {% if series_link %}<span class="muted" aria-hidden="true">·</span>
-      <a class="link-back" href="{{ series_link.get_absolute_url }}">← {{ series_link.name }}</a>{% endif %}
+      <a class="link-back" href="{{ series_link.get_absolute_url }}">← {{ series_link.localized_name }}</a>{% endif %}
     </nav>
     {% if show.cover_src %}<img class="show-cover" src="{{ show.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
-    <h1 class="title">{{ show.name }}</h1>
-    <p class="muted" style="max-width: 720px">{{ show.description }}</p>
+    <h1 class="title">{{ show.localized_name }}</h1>
+    <p class="muted" style="max-width: 720px">{{ show.localized_description }}</p>
   </div>
 
   <div class="show-layout">
@@ -63,11 +63,11 @@
       {% endif %}
       <div class="grid grid--people" id="people-grid">
         {% for p in people %}
-          <a class="card person{% if p.is_out %} is-out{% endif %}" href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}" data-person="{{ p.pk }}" data-search="{{ p.name }}{% if p.short_description %} {{ p.short_description }}{% endif %}">
+          <a class="card person{% if p.is_out %} is-out{% endif %}" href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}" data-person="{{ p.pk }}" data-search="{{ p.name }}{% if p.localized_short_description %} {{ p.localized_short_description }}{% endif %}">
             {% include "shows/_photo.html" %}
             <span class="person__body">
               <span class="person__name">{{ p.name }}</span>
-              <span class="muted small">{{ p.short_description }}</span>
+              <span class="muted small">{{ p.localized_short_description }}</span>
               {% include "shows/_status.html" with out=p.is_out %}
             </span>
           </a>
@@ -76,8 +76,8 @@
               {% include "shows/_photo.html" %}
               <div class="detail__body">
                 <h2 class="detail__name" id="detail-title">{{ p.name }}</h2>
-                <p class="detail__short">{{ p.short_description }}</p>
-                <p class="detail__long">{{ p.long_description }}</p>
+                <p class="detail__short">{{ p.localized_short_description }}</p>
+                <p class="detail__long">{{ p.localized_long_description }}</p>
                 <div class="detail__actions">
                   {% include "shows/_status.html" with out=p.is_out %}
                   <button class="btn" value="close">{% translate "Close" %}</button>

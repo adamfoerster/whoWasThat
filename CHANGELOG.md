@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-08
+
+### Added
+- Show, series and contestant texts in English and Spanish (`name_*`/`description_*` on shows and series, `short_description_*`/`long_description_*` on contestants); pages follow the active language, with Spanish falling back to English and then Portuguese, and English to Portuguese. Import JSON accepts the new keys. New `fill_translations` command fills missing translations from import files without touching episodes, eliminations or contestants' names. All bundled imports carry EN/ES texts.
+- Admin: the new fields on Series, Reality show and Participant forms; series and show search also matches the EN/ES names.
+
 ## [0.3.0] - 2026-12-08
 
 ### Added

@@ -14,7 +14,7 @@
     <div class="grid grid--following" id="following-grid">
       {% for s in following %}
         <a class="card follow-card" href="{{ s.get_absolute_url }}">
-          <span class="follow-card__name">{{ s.name }}</span>
+          <span class="follow-card__name">{{ s.localized_name }}</span>
           <span class="mono eyebrow--accent">EP {{ s.current }} / {{ s.episode_count }}</span>
           <span class="progress"><span style="width: {{ s.pct }}%"></span></span>
         </a>
@@ -37,12 +37,12 @@
     <div class="grid grid--shows" id="show-grid">
       {% for entry in entries %}
         {% if entry.is_series %}
-        <a class="card show-card" href="{{ entry.get_absolute_url }}" data-search="{{ entry.name }}{% if entry.description %} {{ entry.description }}{% endif %}">
+        <a class="card show-card" href="{{ entry.get_absolute_url }}" data-search="{{ entry.localized_name }}{% if entry.localized_name != entry.name %} {{ entry.name }}{% endif %}{% if entry.localized_description %} {{ entry.localized_description }}{% endif %}">
           {% if entry.cover_src %}<img class="show-card__cover" src="{{ entry.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
           <span class="show-card__body">
           <span class="mono muted">{% if entry.year %}{{ entry.year }} · {% endif %}{{ entry.season_count }} {% translate "SEASONS" %}</span>
-          <span class="show-card__name">{{ entry.name }}</span>
-          <span class="muted small">{{ entry.description|truncatewords:30 }}</span>
+          <span class="show-card__name">{{ entry.localized_name }}</span>
+          <span class="muted small">{{ entry.localized_description|truncatewords:30 }}</span>
           </span>
         </a>
         {% else %}

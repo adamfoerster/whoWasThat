@@ -38,7 +38,11 @@ class EpisodeInline(admin.TabularInline):
 class ParticipantInline(admin.StackedInline):
     model = Participant
     extra = 0
-    fields = ["name", "photo", "photo_url", "short_description", "long_description", "eliminated_in"]
+    fields = [
+        "name", "photo", "photo_url", "short_description", "long_description",
+        "short_description_en", "short_description_es", "long_description_en", "long_description_es",
+        "eliminated_in",
+    ]
 
     def formfield_for_foreignkey(self, db_field, request, **kwargs):
         # Limita "eliminado no episódio" aos episódios do show sendo editado.
@@ -74,7 +78,7 @@ class SeasonInline(admin.TabularInline):
 class SeriesAdmin(admin.ModelAdmin):
     list_display = ["cover_thumb", "name", "slug", "created_at"]
     list_display_links = ["cover_thumb", "name"]
-    search_fields = ["name"]
+    search_fields = ["name", "name_en", "name_es"]
     prepopulated_fields = {"slug": ["name"]}
     inlines = [SeasonInline]
 
@@ -89,7 +93,7 @@ class RealityShowAdmin(admin.ModelAdmin):
     list_display_links = ["cover_thumb", "name"]
     list_filter = ["series"]
     list_select_related = ["series"]
-    search_fields = ["name"]
+    search_fields = ["name", "name_en", "name_es"]
     prepopulated_fields = {"slug": ["name"]}
     inlines = [EpisodeInline, ParticipantInline]
 

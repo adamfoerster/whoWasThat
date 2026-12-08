@@ -22,6 +22,7 @@ Quero montar um arquivo JSON sobre o reality show **<NOME DO REALITY SHOW>**, te
 - `name`: nome como aparece no programa. Use exatamente o mesmo texto em `participants` e nos `eliminated`.
 - `short_description`: uma linha curta (profissão, idade, cidade), até 200 caracteres.
 - `long_description`: 1 a 3 frases **escritas por você** resumindo quem é a pessoa no programa. Não copie biografias inteiras. **Não revele** como a pessoa terminou o programa (eliminação, vitória): o app existe para evitar spoilers.
+- Traduções: preencha também `name_en`/`name_es`/`description_en`/`description_es` do show (e da série, se houver) e `short_description_en`/`short_description_es`/`long_description_en`/`long_description_es` de cada participante. Devem ser traduções fiéis do texto em PT, sem acrescentar nada. Use o título oficial da Netflix no idioma quando existir; senão mantenha o título original e traduza só palavras genéricas ("Temporada 2" -> "Season 2"). Mantenha idades, cidades e números de jogador. Nunca use winner, won the, champion, finalist, finale, eliminated, ganador, campeón, campeona, finalista ou eliminado/a, a não ser que o texto em PT diga exatamente isso. Nomes de participantes não são traduzidos.
 - `cover_url` e `photo_url`: URL direta da imagem, começando com `https://`, até 500 caracteres, não a URL da página. Se não achar uma imagem segura, use `null`.
 - **Imagens sem spoiler:** recuse imagens de final, reencontro ou de cobertura do vencedor; recuse se a URL, o nome do arquivo, o texto alternativo ou a legenda tiver palavras como winner, champion, finale, final, eliminated, eliminado, vencedor, campeão, trophy, troféu ou elenco da temporada seguinte. Prefira material de divulgação de antes da temporada.
 - `eliminated`: quem **saiu** naquele episódio. Lista vazia se ninguém saiu; mais de um nome se houve eliminação dupla. Desistências e expulsões contam como saída no episódio em que aconteceram. Finalistas e vencedor não aparecem em nenhum `eliminated`.
@@ -33,9 +34,9 @@ Responda com **um único bloco de código `json`** neste formato exato, sem come
 
 ```json
 {
-  "show": {"name": "", "slug": "", "description": "", "year": 2024, "cover_url": null},
+  "show": {"name": "", "name_en": "", "name_es": "", "slug": "", "description": "", "description_en": "", "description_es": "", "year": 2024, "cover_url": null},
   "participants": [
-    {"name": "", "short_description": "", "long_description": "", "photo_url": null}
+    {"name": "", "short_description": "", "short_description_en": "", "short_description_es": "", "long_description": "", "long_description_en": "", "long_description_es": "", "photo_url": null}
   ],
   "episodes": [
     {"number": 1, "title": "", "air_date": null, "eliminated": []}

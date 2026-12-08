@@ -1,8 +1,12 @@
 {
   "show": {
     "name": "Siren: Survive the Island",
+    "name_en": "Siren: Survive the Island",
+    "name_es": "Siren: Survive the Island",
     "slug": "siren-1",
     "description": "Vinte e quatro mulheres, divididas em equipes de bombeiras, policiais, guarda-costas, militares, atletas e dublês, disputam bases numa ilha isolada. Equipes que perdem suas bases deixam a competição.",
+    "description_en": "Twenty-four women, split into teams of firefighters, police officers, bodyguards, soldiers, athletes and stunt performers, fight over bases on a remote island. Teams that lose their bases leave the competition.",
+    "description_es": "Veinticuatro mujeres, divididas en equipos de bomberas, policías, guardaespaldas, militares, atletas y dobles de acción, se disputan bases en una isla aislada. Los equipos que pierden sus bases dejan la competición.",
     "year": 2023,
     "cover_url": "https://artworks.thetvdb.com/banners/v4/series/429830/posters/6451d98a7e35b.jpg"
   },
@@ -10,145 +14,241 @@
     {
       "name": "Kim Hyeon-ah",
       "short_description": "Bombeira · líder da equipe",
+      "short_description_en": "Firefighter · team leader",
+      "short_description_es": "Bombera · líder del equipo",
       "long_description": "Integrante da equipe de bombeiras, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the firefighters team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de bomberas, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://i.ibb.co/v4HCxKxL/PXL-20261208-194438558.jpg"
     },
     {
       "name": "Jung Min-seon",
       "short_description": "Bombeira",
+      "short_description_en": "Firefighter",
+      "short_description_es": "Bombera",
       "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the firefighters team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de bomberas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://i.ibb.co/WpHq8jKh/PXL-20261208-194500199.jpg"
     },
     {
       "name": "Lim Hyeon-ji",
       "short_description": "Bombeira",
+      "short_description_en": "Firefighter",
+      "short_description_es": "Bombera",
       "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the firefighters team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de bomberas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://i.ibb.co/GQF4zjFq/PXL-20261208-195138408.jpg"
     },
     {
       "name": "Kim Ji-hye",
       "short_description": "Bombeira · também fisiculturista",
+      "short_description_en": "Firefighter · also a bodybuilder",
+      "short_description_es": "Bombera · también fisicoculturista",
       "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the firefighters team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de bomberas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://i.ibb.co/8gjcLGS8/PXL-20261208-195231896.jpg"
     },
     {
       "name": "Kim Hye-ri",
       "short_description": "Policial · líder da equipe",
+      "short_description_en": "Police officer · team leader",
+      "short_description_es": "Policía · líder del equipo",
       "long_description": "Integrante da equipe de policiais, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the police officers team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de policías, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Hae-young",
       "short_description": "Policial · ex-lutadora de luta olímpica",
+      "short_description_en": "Police officer · former wrestler",
+      "short_description_es": "Policía · exluchadora de lucha olímpica",
       "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the police officers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de policías. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Lee Seul",
       "short_description": "Policial",
+      "short_description_en": "Police officer",
+      "short_description_es": "Policía",
       "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the police officers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de policías. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Seo Jeong-ha",
       "short_description": "Policial",
+      "short_description_en": "Police officer",
+      "short_description_es": "Policía",
       "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the police officers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de policías. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Lee Su-ryeon",
       "short_description": "Guarda-costas · líder da equipe · primeira mulher no Serviço de Segurança Presidencial",
+      "short_description_en": "Bodyguard · team leader · first woman in the Presidential Security Service",
+      "short_description_es": "Guardaespaldas · líder del equipo · primera mujer en el Servicio de Seguridad Presidencial",
       "long_description": "Integrante da equipe de guarda-costas, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the bodyguards team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de guardaespaldas, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://image.tmdb.org/t/p/w500/3PNyU7YJmkzgybXOZIYUyW5s4Fx.jpg"
     },
     {
       "name": "Hwang Su-hyun",
       "short_description": "Guarda-costas",
+      "short_description_en": "Bodyguard",
+      "short_description_es": "Guardaespaldas",
       "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the bodyguards team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de guardaespaldas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Lee Eun-jin",
       "short_description": "Guarda-costas",
+      "short_description_en": "Bodyguard",
+      "short_description_es": "Guardaespaldas",
       "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the bodyguards team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de guardaespaldas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9104033/photo/6369de8f12b90.jpg"
     },
     {
       "name": "Lee Ji-hyun",
       "short_description": "Guarda-costas",
+      "short_description_en": "Bodyguard",
+      "short_description_es": "Guardaespaldas",
       "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the bodyguards team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de guardaespaldas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Bom-eun",
       "short_description": "Militar · líder da equipe · ex-forças especiais",
+      "short_description_en": "Soldier · team leader · former special forces",
+      "short_description_es": "Militar · líder del equipo · exmiembro de las fuerzas especiales",
       "long_description": "Integrante da equipe de militares, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the soldiers team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de militares, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kang Eun-mi",
       "short_description": "Militar · reservista das forças especiais",
+      "short_description_en": "Soldier · special forces reservist",
+      "short_description_es": "Militar · reservista de las fuerzas especiales",
       "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the soldiers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de militares. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106862/photo/63c162fad1c60.jpg"
     },
     {
       "name": "Lee Hyun-seon",
       "short_description": "Militar · ex-forças especiais",
+      "short_description_en": "Soldier · former special forces",
+      "short_description_es": "Militar · exmiembro de las fuerzas especiales",
       "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the soldiers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de militares. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Na-eun",
       "short_description": "Militar · ex-forças especiais",
+      "short_description_en": "Soldier · former special forces",
+      "short_description_es": "Militar · exmiembro de las fuerzas especiales",
       "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the soldiers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de militares. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Hee-jeong",
       "short_description": "Atleta · líder da equipe · jogadora de kabaddi da seleção",
+      "short_description_en": "Athlete · team leader · national kabaddi team player",
+      "short_description_es": "Atleta · líder del equipo · jugadora de la selección de kabaddi",
       "long_description": "Integrante da equipe de atletas, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the athletes team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de atletas, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Seong-yeon",
       "short_description": "Atleta · judoca olímpica",
+      "short_description_en": "Athlete · Olympic judoka",
+      "short_description_es": "Atleta · judoca olímpica",
       "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the athletes team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de atletas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://media.gettyimages.com/photos/gold-medalist-south-koreas-kim-seongyeon-pose-after-the-medal-at-the-picture-id455859524?k=20&m=455859524&s=612x612&w=0&h=qBRpKXI8osdb065-sHyEdgcwQ-PI4df6NQeOyreiCmE="
     },
     {
       "name": "Kim Min-sun",
       "short_description": "Atleta · escaladora esportiva",
+      "short_description_en": "Athlete · sport climber",
+      "short_description_es": "Atleta · escaladora deportiva",
       "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the athletes team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de atletas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Eun-byul",
       "short_description": "Atleta · lutadora de ssireum",
+      "short_description_en": "Athlete · ssireum wrestler",
+      "short_description_es": "Atleta · luchadora de ssireum",
       "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the athletes team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de atletas. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Kim Kyung-ae",
       "short_description": "Dublê · líder da equipe",
+      "short_description_en": "Stunt performer · team leader",
+      "short_description_es": "Doble de acción · líder del equipo",
       "long_description": "Integrante da equipe de dublês, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the stunt performers team, which she leads. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de dobles de acción, que ella lidera. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Lee Seo-young",
       "short_description": "Dublê",
+      "short_description_en": "Stunt performer",
+      "short_description_es": "Doble de acción",
       "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the stunt performers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de dobles de acción. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Jo Hye-kyung",
       "short_description": "Dublê",
+      "short_description_en": "Stunt performer",
+      "short_description_es": "Doble de acción",
       "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the stunt performers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de dobles de acción. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": null
     },
     {
       "name": "Ha Seul-gi",
       "short_description": "Dublê",
+      "short_description_en": "Stunt performer",
+      "short_description_es": "Doble de acción",
       "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "long_description_en": "Member of the stunt performers team. Arrives on the island ready to show what her profession is capable of.",
+      "long_description_es": "Integrante del equipo de dobles de acción. Llega a la isla dispuesta a mostrar de lo que es capaz su profesión.",
       "photo_url": "https://lh3.googleusercontent.com/utw7myTZeiC-ZaiPJ0QUFzX0U7asGQut75CPVs8uuAbREgo0nG-yYLg1DEtDHtBGKbSpaMt0SVVWUN_2XoUjdZN6jfqvhBw5FMamPAiF1JIokjnh=nu-e365-rj-q80"
     }
   ],

@@ -3,6 +3,7 @@ from django.core.exceptions import ValidationError
 from django.core.validators import URLValidator
 from django.db import models
 from django.urls import reverse
+from django.utils import translation
 
 HTTPS_ONLY = URLValidator(schemes=["https"])
 
@@ -16,12 +17,40 @@ class CoverMixin:
         return self.cover_image.url if self.cover_image else ""
 
 
-class Series(CoverMixin, models.Model):
+class TranslatedMixin:
+    """Textos em EN/ES com fallback: EN -> PT; ES -> EN -> PT. PT fica no campo base."""
+
+    FALLBACKS = {"en": ["en"], "es": ["es", "en"]}
+
+    def localized(self, field):
+        lang = (translation.get_language() or "").split("-")[0].lower()
+        for code in self.FALLBACKS.get(lang, []):
+            value = getattr(self, f"{field}_{code}", "") or ""
+            if value.strip():
+                return value
+        return getattr(self, field)
+
+
+class NamedTranslatedMixin(TranslatedMixin):
+    @property
+    def localized_name(self):
+        return self.localized("name")
+
+    @property
+    def localized_description(self):
+        return self.localized("description")
+
+
+class Series(NamedTranslatedMixin, CoverMixin, models.Model):
     """Agrupa temporadas: cada temporada é um RealityShow com `series` e `season_number`."""
 
     name = models.CharField("nome", max_length=150)
     slug = models.SlugField(unique=True)
     description = models.TextField("descrição", blank=True)
+    name_en = models.CharField("nome (EN)", max_length=150, blank=True)
+    name_es = models.CharField("nome (ES)", max_length=150, blank=True)
+    description_en = models.TextField("descrição (EN)", blank=True)
+    description_es = models.TextField("descrição (ES)", blank=True)
     year = models.PositiveSmallIntegerField("ano", null=True, blank=True)
     cover_image = models.ImageField("capa", upload_to="series/", blank=True)
     cover_url = models.URLField("capa (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
@@ -39,10 +68,14 @@ class Series(CoverMixin, models.Model):
         return reverse("shows:series_detail", args=[self.slug])
 
 
-class RealityShow(CoverMixin, models.Model):
+class RealityShow(NamedTranslatedMixin, CoverMixin, models.Model):
     name = models.CharField("nome", max_length=150)
     slug = models.SlugField(unique=True)
     description = models.TextField("descrição", blank=True)
+    name_en = models.CharField("nome (EN)", max_length=150, blank=True)
+    name_es = models.CharField("nome (ES)", max_length=150, blank=True)
+    description_en = models.TextField("descrição (EN)", blank=True)
+    description_es = models.TextField("descrição (ES)", blank=True)
     year = models.PositiveSmallIntegerField("ano", null=True, blank=True)
     cover_image = models.ImageField("capa", upload_to="shows/", blank=True)
     cover_url = models.URLField("capa (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
@@ -103,7 +136,7 @@ class Episode(models.Model):
         return reverse("shows:episode_detail", args=[self.show.slug, self.number])
 
 
-class Participant(models.Model):
+class Participant(TranslatedMixin, models.Model):
     show = models.ForeignKey(RealityShow, on_delete=models.CASCADE, related_name="participants")
     name = models.CharField("nome", max_length=150)
     # Opcional: sem foto, o card mostra as iniciais. photo_url (externa) tem prioridade sobre o arquivo.
@@ -111,6 +144,10 @@ class Participant(models.Model):
     photo_url = models.URLField("foto (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
     short_description = models.CharField("descrição curta", max_length=200)
     long_description = models.TextField("descrição longa")
+    short_description_en = models.CharField("descrição curta (EN)", max_length=200, blank=True)
+    short_description_es = models.CharField("descrição curta (ES)", max_length=200, blank=True)
+    long_description_en = models.TextField("descrição longa (EN)", blank=True)
+    long_description_es = models.TextField("descrição longa (ES)", blank=True)
     eliminated_in = models.ForeignKey(
         Episode,
         verbose_name="eliminado no episódio",
@@ -134,6 +171,14 @@ class Participant(models.Model):
     def is_eliminated_at(self, episode):
         """Já estava fora do jogo quando `episode` começou?"""
         return self.eliminated_in is not None and self.eliminated_in.number < episode.number
+
+    @property
+    def localized_short_description(self):
+        return self.localized("short_description")
+
+    @property
+    def localized_long_description(self):
+        return self.localized("long_description")
 
     @property
     def photo_src(self):

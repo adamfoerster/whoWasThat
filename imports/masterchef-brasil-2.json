@@ -1,14 +1,22 @@
 {
   "show": {
     "name": "MasterChef Brasil – Temporada 2",
+    "name_en": "MasterChef Brasil – Season 2",
+    "name_es": "MasterChef Brasil – Temporada 2",
     "slug": "masterchef-brasil-2",
     "description": "Dezoito cozinheiros amadores disputam provas culinárias julgadas por Érick Jacquin, Paola Carosella e Henrique Fogaça, com apresentação de Ana Paula Padrão.",
+    "description_en": "Eighteen home cooks face cooking challenges judged by Érick Jacquin, Paola Carosella and Henrique Fogaça, hosted by Ana Paula Padrão.",
+    "description_es": "Dieciocho cocineros aficionados compiten en pruebas culinarias juzgadas por Érick Jacquin, Paola Carosella y Henrique Fogaça, con la conducción de Ana Paula Padrão.",
     "year": 2015,
     "cover_url": "https://image.tmdb.org/t/p/w500/eEKsTspLC4xszKfhDDgsTspFjCn.jpg",
     "series": {
       "name": "MasterChef Brasil",
+      "name_en": "MasterChef Brasil",
+      "name_es": "MasterChef Brasil",
       "slug": "masterchef-brasil",
       "description": "Versão brasileira do reality culinário em que cozinheiros amadores competem pelo título de MasterChef.",
+      "description_en": "Brazilian version of the cooking reality show in which home cooks compete for the title of MasterChef.",
+      "description_es": "Versión brasileña del reality culinario en el que cocineros aficionados compiten por el título de MasterChef.",
       "year": 2014,
       "cover_url": "https://image.tmdb.org/t/p/w500/ub8zoWwcdXjgVlHQpPMbB6KsGnz.jpg"
     },
@@ -18,109 +26,181 @@
     {
       "name": "Izabel Alvares",
       "short_description": "Produtora de eventos, 31, Rio de Janeiro",
+      "short_description_en": "Event producer, 31, Rio de Janeiro",
+      "short_description_es": "Productora de eventos, 31, Rio de Janeiro",
       "long_description": "Produtora de eventos de Rio de Janeiro, 31 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Event producer from Rio de Janeiro, 31. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Productora de eventos de Rio de Janeiro, 31 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/24/Izabel-Alvares.jpg/revision/latest"
     },
     {
       "name": "Raul Lemos",
       "short_description": "Publicitário, 34, Santos (SP)",
+      "short_description_en": "Advertising professional, 34, Santos (SP)",
+      "short_description_es": "Publicista, 34, Santos (SP)",
       "long_description": "Publicitário de Santos (SP), 34 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Advertising professional from Santos (SP), 34. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Publicista de Santos (SP), 34 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/87/Raul-Lemos.jpg/revision/latest"
     },
     {
       "name": "Jiang Pu",
       "short_description": "Desempregada, 26, Yongzhou, China",
+      "short_description_en": "Unemployed, 26, Yongzhou, China",
+      "short_description_es": "Desempleada, 26, Yongzhou, China",
       "long_description": "Desempregada de Yongzhou, China, 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Unemployed from Yongzhou, China, 26. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Desempleada de Yongzhou, China, 26 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/89/Jiang-Pu.jpg/revision/latest"
     },
     {
       "name": "Cristiano Oliveira",
       "short_description": "Agente de trânsito, 37, Porto Seguro (BA)",
+      "short_description_en": "Traffic officer, 37, Porto Seguro (BA)",
+      "short_description_es": "Agente de tránsito, 37, Porto Seguro (BA)",
       "long_description": "Agente de trânsito de Porto Seguro (BA), 37 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Traffic officer from Porto Seguro (BA), 37. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Agente de tránsito de Porto Seguro (BA), 37 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/4/46/Cristiano-Oliveira.jpg/revision/latest"
     },
     {
       "name": "Fernando Kawasaki",
       "short_description": "Publicitário, 29, Parapuã (SP)",
+      "short_description_en": "Advertising professional, 29, Parapuã (SP)",
+      "short_description_es": "Publicista, 29, Parapuã (SP)",
       "long_description": "Publicitário de Parapuã (SP), 29 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Advertising professional from Parapuã (SP), 29. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Publicista de Parapuã (SP), 29 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/d/d4/Fernando-Kawasaki2.jpg/revision/latest"
     },
     {
       "name": "Lucas Furtado",
       "short_description": "Estudante, 24, São Roque (SP)",
+      "short_description_en": "Student, 24, São Roque (SP)",
+      "short_description_es": "Estudiante, 24, São Roque (SP)",
       "long_description": "Estudante de São Roque (SP), 24 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Student from São Roque (SP), 24. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Estudiante de São Roque (SP), 24 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/22/Lucas-Furtado.jpg/revision/latest"
     },
     {
       "name": "Sabrina Kanai",
       "short_description": "Microempresária, 29, Rio de Janeiro",
+      "short_description_en": "Small business owner, 29, Rio de Janeiro",
+      "short_description_es": "Microempresaria, 29, Rio de Janeiro",
       "long_description": "Microempresária de Rio de Janeiro, 29 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Small business owner from Rio de Janeiro, 29. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Microempresaria de Rio de Janeiro, 29 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/e/e5/Sabrina-Kanai.jpg/revision/latest"
     },
     {
       "name": "Aritana Maroni",
       "short_description": "Administradora de empresas, 36, São Paulo",
+      "short_description_en": "Business administrator, 36, São Paulo",
+      "short_description_es": "Administradora de empresas, 36, São Paulo",
       "long_description": "Administradora de empresas de São Paulo, 36 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Business administrator from São Paulo, 36. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Administradora de empresas de São Paulo, 36 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/5/56/Aritana-Maroni.jpg/revision/latest"
     },
     {
       "name": "Marcos Baldassari",
       "short_description": "Administrador de empresas, 34, São Paulo",
+      "short_description_en": "Business administrator, 34, São Paulo",
+      "short_description_es": "Administrador de empresas, 34, São Paulo",
       "long_description": "Administrador de empresas de São Paulo, 34 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Business administrator from São Paulo, 34. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Administrador de empresas de São Paulo, 34 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/83/Marcos-Baldassari.jpeg/revision/latest"
     },
     {
       "name": "Carla Correia",
       "short_description": "Consultora de treinamento comportamental, 52, São Paulo",
+      "short_description_en": "Behavioral training consultant, 52, São Paulo",
+      "short_description_es": "Consultora de formación conductual, 52, São Paulo",
       "long_description": "Consultora de treinamento comportamental de São Paulo, 52 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Behavioral training consultant from São Paulo, 52. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Consultora de formación conductual de São Paulo, 52 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/e/ec/Carla-Correia.jpeg/revision/latest"
     },
     {
       "name": "Iranete Santana",
       "short_description": "Empregada doméstica, 47, Salvador (BA)",
+      "short_description_en": "Housekeeper, 47, Salvador (BA)",
+      "short_description_es": "Empleada doméstica, 47, Salvador (BA)",
       "long_description": "Empregada doméstica de Salvador (BA), 47 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Housekeeper from Salvador (BA), 47. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Empleada doméstica de Salvador (BA), 47 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/0/00/Iranete-Santana.jpeg/revision/latest"
     },
     {
       "name": "Murilo de Oliveira",
       "short_description": "Analista de marketing, 26, Londrina (PR)",
+      "short_description_en": "Marketing analyst, 26, Londrina (PR)",
+      "short_description_es": "Analista de marketing, 26, Londrina (PR)",
       "long_description": "Analista de marketing de Londrina (PR), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Marketing analyst from Londrina (PR), 26. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Analista de marketing de Londrina (PR), 26 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/7/74/Murilo-de-Oliveira.jpeg/revision/latest"
     },
     {
       "name": "Gustavo Bicalho",
       "short_description": "Advogado, 26, Belo Horizonte (MG)",
+      "short_description_en": "Lawyer, 26, Belo Horizonte (MG)",
+      "short_description_es": "Abogado, 26, Belo Horizonte (MG)",
       "long_description": "Advogado de Belo Horizonte (MG), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Lawyer from Belo Horizonte (MG), 26. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Abogado de Belo Horizonte (MG), 26 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/6/6f/Gustavo-Bicalho.jpg/revision/latest"
     },
     {
       "name": "Hamilton Carvalho",
       "short_description": "Piloto de helicóptero da polícia, 47, Distrito Federal",
+      "short_description_en": "Police helicopter pilot, 47, Distrito Federal",
+      "short_description_es": "Piloto de helicóptero de la policía, 47, Distrito Federal",
       "long_description": "Piloto de helicóptero da polícia de Distrito Federal, 47 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Police helicopter pilot from Distrito Federal, 47. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Piloto de helicóptero de la policía de Distrito Federal, 47 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/b/b3/Hamilton-Carvalho.jpg/revision/latest"
     },
     {
       "name": "Rodrigo Serra",
       "short_description": "Advogado, 41, São Paulo",
+      "short_description_en": "Lawyer, 41, São Paulo",
+      "short_description_es": "Abogado, 41, São Paulo",
       "long_description": "Advogado de São Paulo, 41 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Lawyer from São Paulo, 41. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Abogado de São Paulo, 41 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/6/69/Rodrigo-Serra.jpeg/revision/latest"
     },
     {
       "name": "Larissa Douat",
       "short_description": "Bacharel em relações internacionais, 26, Araguari (MG)",
+      "short_description_en": "International relations graduate, 26, Araguari (MG)",
+      "short_description_es": "Licenciado en relaciones internacionales, 26, Araguari (MG)",
       "long_description": "Bacharel em relações internacionais de Araguari (MG), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "International relations graduate from Araguari (MG), 26. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Licenciado en relaciones internacionales de Araguari (MG), 26 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/d/d4/Larissa-Douat.jpeg/revision/latest"
     },
     {
       "name": "Cássia Castro",
       "short_description": "Estudante, 18, Cuiabá (MT)",
+      "short_description_en": "Student, 18, Cuiabá (MT)",
+      "short_description_es": "Estudiante, 18, Cuiabá (MT)",
       "long_description": "Estudante de Cuiabá (MT), 18 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Student from Cuiabá (MT), 18. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Estudiante de Cuiabá (MT), 18 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/25/Cassia-Castro.jpeg/revision/latest"
     },
     {
       "name": "Patrizia Martins",
       "short_description": "Artista plástica, 41, São Paulo",
+      "short_description_en": "Visual artist, 41, São Paulo",
+      "short_description_es": "Artista plástica, 41, São Paulo",
       "long_description": "Artista plástica de São Paulo, 41 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "long_description_en": "Visual artist from São Paulo, 41. A home cook who arrives in the MasterChef kitchen in pursuit of the title.",
+      "long_description_es": "Artista plástica de São Paulo, 41 años. Cocinero/a aficionado/a que llega a la cocina de MasterChef en busca del título.",
       "photo_url": "https://static.wikia.nocookie.net/masterchef/images/3/35/Patrizia-Martins.jpeg/revision/latest"
     }
   ],

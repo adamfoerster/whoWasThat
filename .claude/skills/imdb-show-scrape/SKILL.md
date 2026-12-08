@@ -47,6 +47,7 @@ Follow `docs/import_format.md` exactly (example: `docs/example_show.json`):
 - `show.slug`: lowercase, no accents, hyphens, plus the season (e.g. `survivor-45`).
 - `show.description` and each `long_description`: 1–3 sentences **written by you**, no copied biographies, and **no spoilers** about who wins or leaves, since the app exists to avoid spoilers.
 - `short_description`: one line (job, age, city), max 200 chars.
+- Translations: also fill `name_en`, `name_es`, `description_en`, `description_es` on `show` (and on `show.series` when present) and `short_description_en`, `short_description_es`, `long_description_en`, `long_description_es` on every participant. They are faithful translations of the PT text with nothing added. Use Netflix's official localized title when one exists; otherwise keep the original title and translate only generic words ("Temporada 2" -> "Season 2" / "Temporada 2"). Keep ages, cities and player numbers. Never write winner, won the, champion, finalist, finale, eliminated, ganador, campeón, campeona, finalista or eliminad- unless the PT text says exactly that. Participant names are never translated.
 - `eliminated`: who **leaves** in that episode (quits and expulsions count). Empty list if nobody; several names for double eliminations. Finalists and winner never appear. Names must match `participants[].name` exactly.
 - Unknown values are `null`; an uncertain elimination stays out of `eliminated` and goes in the report.
 

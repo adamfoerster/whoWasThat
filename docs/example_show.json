@@ -1,16 +1,20 @@
 {
   "show": {
     "name": "Ilha Zero",
+    "name_en": "Island Zero",
+    "name_es": "Isla Cero",
     "slug": "ilha-zero",
     "description": "Doze desconhecidos isolados numa ilha sem sinal. A cada episódio, um deixa o jogo.",
+    "description_en": "Twelve strangers isolated on an island with no signal. Each episode, one leaves the game.",
+    "description_es": "Doce desconocidos aislados en una isla sin señal. En cada episodio, uno deja el juego.",
     "year": 2026,
     "cover_url": null
   },
   "participants": [
-    {"name": "Bruna Toledo", "short_description": "Bombeira, 29, Recife", "long_description": "Entrou dizendo que sabe acender fogo com qualquer coisa. Lidera as provas físicas.", "photo_url": null},
-    {"name": "Caio Mendes", "short_description": "Professor de química, 41", "long_description": "Estrategista calado, observa mais do que fala.", "photo_url": null},
-    {"name": "Enzo Rocha", "short_description": "Estudante, 22", "long_description": "O mais jovem da ilha, tenta formar a primeira aliança.", "photo_url": null},
-    {"name": "Gael Prado", "short_description": "Músico, 27, Curitiba", "long_description": "Toca violão à noite e evita conflitos.", "photo_url": null}
+    {"name": "Bruna Toledo", "short_description": "Bombeira, 29, Recife", "short_description_en": "Firefighter, 29, Recife", "short_description_es": "Bombera, 29, Recife", "long_description": "Entrou dizendo que sabe acender fogo com qualquer coisa. Lidera as provas físicas.", "long_description_en": "Arrived saying she can start a fire with anything. Leads the physical challenges.", "long_description_es": "Llegó diciendo que sabe encender fuego con cualquier cosa. Lidera las pruebas físicas.", "photo_url": null},
+    {"name": "Caio Mendes", "short_description": "Professor de química, 41", "short_description_en": "Chemistry teacher, 41", "short_description_es": "Profesor de química, 41", "long_description": "Estrategista calado, observa mais do que fala.", "long_description_en": "Quiet strategist who watches more than he talks.", "long_description_es": "Estratega callado, observa más de lo que habla.", "photo_url": null},
+    {"name": "Enzo Rocha", "short_description": "Estudante, 22", "short_description_en": "Student, 22", "short_description_es": "Estudiante, 22", "long_description": "O mais jovem da ilha, tenta formar a primeira aliança.", "long_description_en": "The youngest on the island, tries to form the first alliance.", "long_description_es": "El más joven de la isla, intenta formar la primera alianza.", "photo_url": null},
+    {"name": "Gael Prado", "short_description": "Músico, 27, Curitiba", "short_description_en": "Musician, 27, Curitiba", "short_description_es": "Músico, 27, Curitiba", "long_description": "Toca violão à noite e evita conflitos.", "long_description_en": "Plays guitar at night and avoids conflict.", "long_description_es": "Toca la guitarra por la noche y evita los conflictos.", "photo_url": null}
   ],
   "episodes": [
     {"number": 1, "title": "A chegada", "air_date": "2026-03-02", "eliminated": ["Enzo Rocha"]},

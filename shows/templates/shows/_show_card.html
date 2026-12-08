@@ -1,13 +1,13 @@
 {% load i18n %}<a class="card show-card" href="{{ show.get_absolute_url }}"
            data-show-link="{{ show.slug }}" data-show-url="{{ show.get_absolute_url }}"
-           data-show-name="{{ show.name }}" data-total="{{ show.episode_count }}"
-           data-search="{{ show.name }}{% if show.description %} {{ show.description }}{% endif %}">
+           data-show-name="{{ show.localized_name }}" data-total="{{ show.episode_count }}"
+           data-search="{{ show.localized_name }}{% if show.localized_name != show.name %} {{ show.name }}{% endif %}{% if show.localized_description %} {{ show.localized_description }}{% endif %}">
           {% if show.cover_src %}<img class="show-card__cover" src="{{ show.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
           <span class="show-card__body">
           {% if season_label %}<span class="eyebrow eyebrow--accent">{% blocktranslate with number=show.season_number %}Season {{ number }}{% endblocktranslate %}</span>{% endif %}
           <span class="mono muted">{% if show.year %}{{ show.year }} · {% endif %}{{ show.episode_count }} {% translate "EPISODES" %} · {{ show.participant_count }} {% translate "PARTICIPANTS" %}</span>
-          <span class="show-card__name">{{ show.name }}</span>
-          <span class="muted small">{{ show.description|truncatewords:30 }}</span>
+          <span class="show-card__name">{{ show.localized_name }}</span>
+          <span class="muted small">{{ show.localized_description|truncatewords:30 }}</span>
           <span class="tag" data-follow-tag {% if not show.current %}hidden{% endif %}>{% translate "Following" %} · EP <span data-follow-ep>{{ show.current|default:"" }}</span></span>
           </span>
         </a>

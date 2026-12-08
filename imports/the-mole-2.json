@@ -1,14 +1,22 @@
 {
   "show": {
     "name": "The Mole: Temporada 2",
+    "name_en": "The Mole: Season 2",
+    "name_es": "The Mole: Temporada 2",
     "slug": "the-mole-2",
     "description": "Doze novos jogadores cumprem missões na Malásia para aumentar o prêmio e tentam desmascarar o Mole antes de serem eliminados.",
+    "description_en": "Twelve new players complete missions in Malaysia to grow the prize pot and try to unmask the Mole before they are eliminated.",
+    "description_es": "Doce nuevos jugadores cumplen misiones en Malasia para aumentar el premio e intentan desenmascarar al Mole antes de ser eliminados.",
     "year": 2024,
     "cover_url": "https://image.tmdb.org/t/p/w500/wVipX97HY7UYiWIR6BdmnQLKEXy.jpg",
     "series": {
       "name": "The Mole",
+      "name_en": "The Mole",
+      "name_es": "The Mole",
       "slug": "the-mole",
       "description": "Reality da Netflix em que um grupo cumpre missões para aumentar o prêmio, enquanto um espião infiltrado, o Mole, tenta sabotá-las. A cada episódio, quem sabe menos sobre o Mole é eliminado.",
+      "description_en": "Netflix reality show in which a group completes missions to grow the prize pot while an undercover spy, the Mole, tries to sabotage them. Each episode, whoever knows the least about the Mole is eliminated.",
+      "description_es": "Reality de Netflix en el que un grupo cumple misiones para aumentar el premio, mientras un espía infiltrado, el Mole, intenta sabotearlas. En cada episodio, quien menos sabe sobre el Mole es eliminado.",
       "year": 2022,
       "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg"
     },
@@ -18,73 +26,121 @@
     {
       "name": "Michael O'Brien",
       "short_description": "Gerente de estacionamento, 30",
+      "short_description_en": "Parking lot manager, 30",
+      "short_description_es": "Gerente de estacionamiento, 30",
       "long_description": "Gerente de estacionamento. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Parking lot manager. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Gerente de estacionamiento. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZTRmNmViOTQtNmZmYy00ZjY1LTliMDctZjNhZDczMTU3YTU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Sean Patrick Bryan",
       "short_description": "Pai dono de casa e policial infiltrado aposentado, 42",
+      "short_description_en": "Stay-at-home dad and retired undercover police officer, 42",
+      "short_description_es": "Padre amo de casa y policía encubierto jubilado, 42",
       "long_description": "Pai dono de casa e policial infiltrado aposentado. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Stay-at-home dad and retired undercover police officer. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Padre amo de casa y policía encubierto jubilado. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNDM3MDdiOTMtMThmZC00OTdjLTkzOWQtNmU0ZTEzNDNjMmVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Muna Abdulahi",
       "short_description": "Engenheira de software, 24",
+      "short_description_en": "Software engineer, 24",
+      "short_description_es": "Ingeniera de software, 24",
       "long_description": "Engenheira de software. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Software engineer. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Ingeniera de software. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BODMxNmFkYWQtOTk1YS00ZjYxLTlmZjMtNjA3NDNjOGQzNDYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Hannah Burns",
       "short_description": "Consultora de marketing, 23",
+      "short_description_en": "Marketing consultant, 23",
+      "short_description_es": "Consultora de marketing, 23",
       "long_description": "Consultora de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Marketing consultant. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Consultora de marketing. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMjUzMzQ5MjUtNGY1Zi00N2YxLTliNGYtZTA3ZTg2YmQwMzcxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Deanna Thompson",
       "short_description": "Participante do documentário Don't F**k with Cats, 50",
+      "short_description_en": "Featured in the documentary Don't F**k with Cats, 50",
+      "short_description_es": "Participante del documental Don't F**k with Cats, 50",
       "long_description": "Participante do documentário Don't F**k with Cats. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Featured in the documentary Don't F**k with Cats. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Participante del documental Don't F**k with Cats. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZGQ4YTc1YjktNTg3ZS00Y2ZkLThmOTAtZDdjMzQ0OTNhMGIzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Ryan Warner",
       "short_description": "Técnica de vôlei, 33",
+      "short_description_en": "Volleyball coach, 33",
+      "short_description_es": "Entrenadora de vóleibol, 33",
       "long_description": "Técnica de vôlei. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Volleyball coach. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Entrenadora de vóleibol. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZDUzZmM3OTItYmQ1Yi00NjZjLWI5YzgtOTIzNzRhZDBkYmY0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Neesh Riaz",
       "short_description": "Profissional de marketing, 30",
+      "short_description_en": "Marketing professional, 30",
+      "short_description_es": "Profesional de marketing, 30",
       "long_description": "Profissional de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Marketing professional. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Profesional de marketing. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZmRkMGMzNmItNjRlYi00YWQ1LTk4MjgtZTg1YWE3YTJmNWQwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Quaylyn Carter",
       "short_description": "Motorista de ônibus, 41",
+      "short_description_en": "Bus driver, 41",
+      "short_description_es": "Conductor de autobús, 41",
       "long_description": "Motorista de ônibus. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Bus driver. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Conductor de autobús. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNGYwMDFmMDctZDgwMS00YzdiLWExZTAtY2Q3MDcxOTU3NDYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Tony Castellanos",
       "short_description": "Host VIP, 24",
+      "short_description_en": "VIP host, 24",
+      "short_description_es": "Host VIP, 24",
       "long_description": "Host VIP. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "VIP host. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Host VIP. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYjQ5NDA1MjItNjcwZi00MGFiLTg2NGQtOGU1NzIxZTlhZWRjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Melissa Lummus",
       "short_description": "Jogadora de pôquer, 34",
+      "short_description_en": "Poker player, 34",
+      "short_description_es": "Jugadora de póquer, 34",
       "long_description": "Jogadora de pôquer. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Poker player. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Jugadora de póquer. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": null
     },
     {
       "name": "Andy Mintzer",
       "short_description": "Contador forense, 65",
+      "short_description_en": "Forensic accountant, 65",
+      "short_description_es": "Contador forense, 65",
       "long_description": "Contador forense. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Forensic accountant. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Contador forense. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNjQ5OTE0MjItY2UzNy00MDc2LTk0NzUtNzhkMWE3NTJiODJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Jennifer Dasilva-Hassiman",
       "short_description": "Analista de programas, 28",
+      "short_description_en": "Program analyst, 28",
+      "short_description_es": "Analista de programas, 28",
       "long_description": "Analista de programas. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Program analyst. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Analista de programas. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZDA5ZDcyMTItMmZhMi00NzMyLWIzOWEtMjliZDRmZmY3YzcyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     }
   ],

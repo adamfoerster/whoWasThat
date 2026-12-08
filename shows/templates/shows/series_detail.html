@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 {% load i18n %}
-{% block title %}{{ series.name }} · {{ block.super }}{% endblock %}
+{% block title %}{{ series.localized_name }} · {{ block.super }}{% endblock %}
 {% block content %}
 <div class="stack-lg">
   <div class="stack">
     <a class="link-back" href="{% url 'shows:show_list' %}">← {% translate "All shows" %}</a>
     {% if series.cover_src %}<img class="show-cover" src="{{ series.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
     <span class="eyebrow eyebrow--accent">{% translate "Seasons" %}</span>
-    <h1 class="title">{{ series.name }}</h1>
-    {% if series.description %}<p class="muted" style="max-width: 720px">{{ series.description }}</p>{% endif %}
+    <h1 class="title">{{ series.localized_name }}</h1>
+    {% if series.localized_description %}<p class="muted" style="max-width: 720px">{{ series.localized_description }}</p>{% endif %}
     <p class="lead">{% translate "Pick a season to see who is still in the game." %}</p>
   </div>
   <section class="stack">

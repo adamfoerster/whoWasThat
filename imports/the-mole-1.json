@@ -1,14 +1,22 @@
 {
   "show": {
     "name": "The Mole",
+    "name_en": "The Mole",
+    "name_es": "The Mole",
     "slug": "the-mole-1",
     "description": "Doze jogadores cumprem missões na Austrália para aumentar o prêmio, enquanto tentam descobrir quem entre eles é o Mole, o sabotador infiltrado.",
+    "description_en": "Twelve players complete missions in Australia to grow the prize pot while trying to figure out which of them is the Mole, the undercover saboteur.",
+    "description_es": "Doce jugadores cumplen misiones en Australia para aumentar el premio mientras intentan descubrir quién de ellos es el Mole, el saboteador infiltrado.",
     "year": 2022,
     "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg",
     "series": {
       "name": "The Mole",
+      "name_en": "The Mole",
+      "name_es": "The Mole",
       "slug": "the-mole",
       "description": "Reality da Netflix em que um grupo cumpre missões para aumentar o prêmio, enquanto um espião infiltrado, o Mole, tenta sabotá-las. A cada episódio, quem sabe menos sobre o Mole é eliminado.",
+      "description_en": "Netflix reality show in which a group completes missions to grow the prize pot while an undercover spy, the Mole, tries to sabotage them. Each episode, whoever knows the least about the Mole is eliminated.",
+      "description_es": "Reality de Netflix en el que un grupo cumple misiones para aumentar el premio, mientras un espía infiltrado, el Mole, intenta sabotearlas. En cada episodio, quien menos sabe sobre el Mole es eliminado.",
       "year": 2022,
       "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg"
     },
@@ -18,73 +26,121 @@
     {
       "name": "William Richardson",
       "short_description": "Gerente de marca de lifestyle, 29 · Henderson, Nevada",
+      "short_description_en": "Lifestyle brand manager, 29 · Henderson, Nevada",
+      "short_description_es": "Gerente de marca de estilo de vida, 29 · Henderson, Nevada",
       "long_description": "Gerente de marca de lifestyle. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Lifestyle brand manager. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Gerente de marca de estilo de vida. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMmIyODA1MmEtZGVhOC00NDcyLTk2ZGEtNTA1Mzc3MjE2MDk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Kesi Neblett",
       "short_description": "Desenvolvedora de software, 27 · Nova York",
+      "short_description_en": "Software developer, 27 · New York",
+      "short_description_es": "Desarrolladora de software, 27 · Nueva York",
       "long_description": "Desenvolvedora de software. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Software developer. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Desarrolladora de software. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZGEyZDgzZjktODkyYi00MzcwLWEwMGMtMjg4NGMzYzA4YzgzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Joi Schweitzer",
       "short_description": "Piloto de avião comercial, 40 · Atlanta, Geórgia",
+      "short_description_en": "Commercial airline pilot, 40 · Atlanta, Georgia",
+      "short_description_es": "Piloto de avión comercial, 40 · Atlanta, Georgia",
       "long_description": "Piloto de avião comercial. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Commercial airline pilot. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Piloto de avión comercial. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BODNmM2Q2NWQtZGJhNy00MjY5LWIyNzktZThmOWNjNDFjOTI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Avori Henderson",
       "short_description": "Gamer profissional, 26 · Phoenix, Arizona",
+      "short_description_en": "Professional gamer, 26 · Phoenix, Arizona",
+      "short_description_es": "Gamer profesional, 26 · Phoenix, Arizona",
       "long_description": "Gamer profissional. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Professional gamer. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Gamer profesional. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMTdiN2MyOWEtNzUyNi00ZTI3LWE1YmUtZTg3YWI3Njg2M2RjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Jacob Hacker",
       "short_description": "Tenente bombeiro e socorrista, 29 · Bloomville, Ohio",
+      "short_description_en": "Fire lieutenant and paramedic, 29 · Bloomville, Ohio",
+      "short_description_es": "Teniente de bomberos y socorrista, 29 · Bloomville, Ohio",
       "long_description": "Tenente bombeiro e socorrista. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Fire lieutenant and paramedic. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Teniente de bomberos y socorrista. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": null
     },
     {
       "name": "Greg Shapiro",
       "short_description": "Consultor de marketing, 32 · Seattle, Washington",
+      "short_description_en": "Marketing consultant, 32 · Seattle, Washington",
+      "short_description_es": "Consultor de marketing, 32 · Seattle, Washington",
       "long_description": "Consultor de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Marketing consultant. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Consultor de marketing. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYWE3OGFjOGEtOWEzMS00NDI3LWEzYzMtY2VlYzY0MzAzMGJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Casey Lary",
       "short_description": "Enfermeira de UTI, 39 · Chico, Califórnia",
+      "short_description_en": "ICU nurse, 39 · Chico, California",
+      "short_description_es": "Enfermera de UCI, 39 · Chico, California",
       "long_description": "Enfermeira de UTI. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "ICU nurse. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Enfermera de UCI. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYTY2ODMwZTMtOTQxNy00ZjVhLWJhYzItMWIxM2Q3NGQyNjJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Pranav Patel",
       "short_description": "Advogado associado, 29 · Boston, Massachusetts",
+      "short_description_en": "Associate attorney, 29 · Boston, Massachusetts",
+      "short_description_es": "Abogado asociado, 29 · Boston, Massachusetts",
       "long_description": "Advogado associado. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Associate attorney. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Abogado asociado. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZGFkMDRhMWUtZjM5Mi00ZTUyLTljZTctZTEwYmYyYmY5YTRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Sandy Ronquillo",
       "short_description": "Terapeuta ABA, 26 · Fort Worth, Texas",
+      "short_description_en": "ABA therapist, 26 · Fort Worth, Texas",
+      "short_description_es": "Terapeuta ABA, 26 · Fort Worth, Texas",
       "long_description": "Terapeuta ABA. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "ABA therapist. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Terapeuta ABA. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BN2MzNDk1MTEtZjVjYS00OTdkLWFhOWItNjVlODkzNzVlOGI0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Dom Gabriel",
       "short_description": "Operador de máquinas pesadas, 29 · Toronto, Canadá",
+      "short_description_en": "Heavy equipment operator, 29 · Toronto, Canada",
+      "short_description_es": "Operador de maquinaria pesada, 29 · Toronto, Canadá",
       "long_description": "Operador de máquinas pesadas. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Heavy equipment operator. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Operador de maquinaria pesada. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNWY5ZjM1ZjYtNzhjOC00NTg0LTkxODMtMjQ1Y2YxYzhmNDA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Samara Joy",
       "short_description": "Conselheira de saúde mental, 25 · Atlanta, Geórgia",
+      "short_description_en": "Mental health counselor, 25 · Atlanta, Georgia",
+      "short_description_es": "Consejera de salud mental, 25 · Atlanta, Georgia",
       "long_description": "Conselheira de saúde mental. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Mental health counselor. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Consejera de salud mental. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNzZkYjlhZTAtNjliNy00ZmFiLWFmMTEtYjYyMjI0MDJlZWIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Osei White",
       "short_description": "Corretor de imóveis, 32 · Brooklyn, Nova York",
+      "short_description_en": "Real estate agent, 32 · Brooklyn, New York",
+      "short_description_es": "Agente inmobiliario, 32 · Brooklyn, Nueva York",
       "long_description": "Corretor de imóveis. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "long_description_en": "Real estate agent. Enters the game to win the prize, suspicious of everyone, since anyone could be the spy.",
+      "long_description_es": "Agente inmobiliario. Entra en el juego para ganar el premio, desconfiando de todos, ya que cualquiera puede ser el espía.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYjcxYWY2NTktZTE2OS00YzdkLTgxOTktMWM4MWE2Y2Q1NDExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     }
   ],

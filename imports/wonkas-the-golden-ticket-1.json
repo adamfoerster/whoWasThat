@@ -1,8 +1,12 @@
 {
   "show": {
     "name": "Wonka's The Golden Ticket",
+    "name_en": "Wonka's The Golden Ticket",
+    "name_es": "Wonka's The Golden Ticket",
     "slug": "wonkas-the-golden-ticket-1",
     "description": "Doze duplas encontram bilhetes dourados e entram numa fábrica de chocolate retrofuturista, onde enfrentam provas físicas, testes de julgamento e tentações. Quem é \"demitido\" deixa a fábrica.",
+    "description_en": "Twelve pairs find golden tickets and enter a retro-futuristic chocolate factory, where they face physical challenges, tests of judgment and temptations. Whoever gets \"fired\" leaves the factory.",
+    "description_es": "Doce parejas encuentran billetes dorados y entran en una fábrica de chocolate retrofuturista, donde enfrentan pruebas físicas, pruebas de criterio y tentaciones. Quien es \"despedido\" deja la fábrica.",
     "year": 2026,
     "cover_url": "https://image.tmdb.org/t/p/w500/5padVOGD7QxyFLlTAWdCFY2FQf1.jpg"
   },
@@ -10,145 +14,241 @@
     {
       "name": "Gabrielle Wright",
       "short_description": "22 anos · dupla com Sasha (melhor amizade)",
+      "short_description_en": "22 · paired with Sasha (best friends)",
+      "short_description_es": "22 años · pareja con Sasha (mejores amigos)",
       "long_description": "Entra na fábrica com Sasha Brenden (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Sasha Brenden (best friends). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Sasha Brenden (mejores amigos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYjZlNTJjOGUtNTU5My00Nzg0LTgzYjEtMGQ3OTY2OTM3NTAwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Taylor Schilling",
       "short_description": "23 anos · dupla com Bryce (namoro)",
+      "short_description_en": "23 · paired with Bryce (dating)",
+      "short_description_es": "23 años · pareja con Bryce (pareja)",
       "long_description": "Entra na fábrica com Bryce Lee (namoro). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Bryce Lee (dating). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Bryce Lee (pareja). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNDJkNjQzYjEtYjkwMy00NDgwLWJhNzItMTc0ZjFmYTkxZTkzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Garrison Wilson",
       "short_description": "30 anos · dupla com Shawn (mãe e filho)",
+      "short_description_en": "30 · paired with Shawn (mother and son)",
+      "short_description_es": "30 años · pareja con Shawn (madre e hijo)",
       "long_description": "Entra na fábrica com Shawn Johnson (mãe e filho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Shawn Johnson (mother and son). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Shawn Johnson (madre e hijo). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYjI0MTkzZDUtMTUzMy00YWU1LTkyMDctZGVkZDZhODZmOTQyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Ziad Mansour",
       "short_description": "32 anos · dupla com Austin (colegas de apartamento)",
+      "short_description_en": "32 · paired with Austin (roommates)",
+      "short_description_es": "32 años · pareja con Austin (compañeros de piso)",
       "long_description": "Entra na fábrica com Austin Keil (colegas de apartamento). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Austin Keil (roommates). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Austin Keil (compañeros de piso). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZmJhNmZkNzItODMzYi00NDIyLWJlOTYtMjBkNDUzYWY4MTNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Bryce Lee",
       "short_description": "22 anos · dupla com Taylor (namoro)",
+      "short_description_en": "22 · paired with Taylor (dating)",
+      "short_description_es": "22 años · pareja con Taylor (pareja)",
       "long_description": "Entra na fábrica com Taylor Schilling (namoro). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Taylor Schilling (dating). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Taylor Schilling (pareja). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYTE2NzBkMDYtZjdlOC00MzNiLWFhNmItZTlmODJhYWYzM2JmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Austin Keil",
       "short_description": "29 anos · dupla com Ziad (colegas de apartamento)",
+      "short_description_en": "29 · paired with Ziad (roommates)",
+      "short_description_es": "29 años · pareja con Ziad (compañeros de piso)",
       "long_description": "Entra na fábrica com Ziad Mansour (colegas de apartamento). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Ziad Mansour (roommates). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Ziad Mansour (compañeros de piso). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNmQ0OWM1Y2UtZWYxNC00MThlLTk3ZDUtMTI4ZTgyODRlZTUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Jackson Jobes",
       "short_description": "25 anos · dupla com Ray (avô e neto)",
+      "short_description_en": "25 · paired with Ray (grandfather and grandson)",
+      "short_description_es": "25 años · pareja con Ray (abuelo y nieto)",
       "long_description": "Entra na fábrica com Ray Jobes (avô e neto). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Ray Jobes (grandfather and grandson). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Ray Jobes (abuelo y nieto). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMTZhZDhkMTUtZDk2Ni00YmRmLWIyOGQtMzc1NWFjZGYwZTg2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Tatum Filegar",
       "short_description": "27 anos · dupla com Kellye (mãe e filha)",
+      "short_description_en": "27 · paired with Kellye (mother and daughter)",
+      "short_description_es": "27 años · pareja con Kellye (madre e hija)",
       "long_description": "Entra na fábrica com Kellye Cash (mãe e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Kellye Cash (mother and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Kellye Cash (madre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYzZiMDY4ZDAtZmU0ZS00MTU5LWI1ODMtOTZmZGI4ZDE1N2FmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Everett Toy",
       "short_description": "36 anos · dupla com James (irmãos)",
+      "short_description_en": "36 · paired with James (siblings)",
+      "short_description_es": "36 años · pareja con James (hermanos)",
       "long_description": "Entra na fábrica com James Toy (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with James Toy (siblings). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con James Toy (hermanos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BM2UzMzQ4MmQtMGZjZC00ZmYwLThjNGUtMDdmODE1MDE3MzZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Ava Ganz",
       "short_description": "25 anos · dupla com Jeff (pai e filha)",
+      "short_description_en": "25 · paired with Jeff (father and daughter)",
+      "short_description_es": "25 años · pareja con Jeff (padre e hija)",
       "long_description": "Entra na fábrica com Jeff Ganz (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Jeff Ganz (father and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Jeff Ganz (padre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BODFmN2VlM2YtMThmZS00OTE3LWE3ZDYtMThmY2JjYTZiYjk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Sasha Brenden",
       "short_description": "24 anos · dupla com Gabrielle (melhor amizade)",
+      "short_description_en": "24 · paired with Gabrielle (best friends)",
+      "short_description_es": "24 años · pareja con Gabrielle (mejores amigos)",
       "long_description": "Entra na fábrica com Gabrielle Wright (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Gabrielle Wright (best friends). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Gabrielle Wright (mejores amigos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZGZhM2FkOGEtNDk2Yy00MGQ1LWI3M2EtYTQzMzQyYmY5M2U5XkEyXkFqcGc@._V1_CR-1,0,978,1467_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Jeff Ganz",
       "short_description": "69 anos · dupla com Ava (pai e filha)",
+      "short_description_en": "69 · paired with Ava (father and daughter)",
+      "short_description_es": "69 años · pareja con Ava (padre e hija)",
       "long_description": "Entra na fábrica com Ava Ganz (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Ava Ganz (father and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Ava Ganz (padre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNTNiNmQyMTgtMDlkYS00MDA4LTg0MjItODUzZTBiZGZkNzVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Kellye Cash",
       "short_description": "61 anos · dupla com Tatum (mãe e filha)",
+      "short_description_en": "61 · paired with Tatum (mother and daughter)",
+      "short_description_es": "61 años · pareja con Tatum (madre e hija)",
       "long_description": "Entra na fábrica com Tatum Filegar (mãe e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Tatum Filegar (mother and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Tatum Filegar (madre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYmU5MzQzYjUtY2NjOC00NzhjLWI2YWItZmM5ZmQ1MmM5ZDlkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Hunter Church",
       "short_description": "31 anos · dupla com Moon (irmãos)",
+      "short_description_en": "31 · paired with Moon (siblings)",
+      "short_description_es": "31 años · pareja con Moon (hermanos)",
       "long_description": "Entra na fábrica com Moon Lander (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Moon Lander (siblings). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Moon Lander (hermanos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BNTk5NTZmNTctMTBhMS00YThmLTg4MTctMTVjODllMjMxOGY1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Kayla Henry",
       "short_description": "34 anos · dupla com Bill (pai e filha)",
+      "short_description_en": "34 · paired with Bill (father and daughter)",
+      "short_description_es": "34 años · pareja con Bill (padre e hija)",
       "long_description": "Entra na fábrica com Bill Henry (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Bill Henry (father and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Bill Henry (padre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMTFlYTlkMjQtMzAxNS00YjMxLTllZjgtMmQzNWI4MDNkOWViXkEyXkFqcGc@._V1_CR645,471,3333,5000_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Shawn Johnson",
       "short_description": "64 anos · dupla com Garrison (mãe e filho)",
+      "short_description_en": "64 · paired with Garrison (mother and son)",
+      "short_description_es": "64 años · pareja con Garrison (madre e hijo)",
       "long_description": "Entra na fábrica com Garrison Wilson (mãe e filho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Garrison Wilson (mother and son). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Garrison Wilson (madre e hijo). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMDZiMmI1OGUtZTMxOS00MTM0LTg4YzItOTAwZjE1ODI2N2Y3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Ray Jobes",
       "short_description": "79 anos · dupla com Jackson (avô e neto)",
+      "short_description_en": "79 · paired with Jackson (grandfather and grandson)",
+      "short_description_es": "79 años · pareja con Jackson (abuelo y nieto)",
       "long_description": "Entra na fábrica com Jackson Jobes (avô e neto). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Jackson Jobes (grandfather and grandson). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Jackson Jobes (abuelo y nieto). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZDU2NmE4OTQtNGZlZS00MWIyLWIxMTctYTUyYWUzZTZiY2Q5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Bill Henry",
       "short_description": "63 anos · dupla com Kayla (pai e filha)",
+      "short_description_en": "63 · paired with Kayla (father and daughter)",
+      "short_description_es": "63 años · pareja con Kayla (padre e hija)",
       "long_description": "Entra na fábrica com Kayla Henry (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Kayla Henry (father and daughter). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Kayla Henry (padre e hija). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BOGU2NTNjYjctZGYyMS00ZmIwLThkZGYtYmIyNzkzNDVjNDAzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Marcy Winchester",
       "short_description": "63 anos · dupla com JoAnne (melhor amizade)",
+      "short_description_en": "63 · paired with JoAnne (best friends)",
+      "short_description_es": "63 años · pareja con JoAnne (mejores amigos)",
       "long_description": "Entra na fábrica com JoAnne Ogden Carney (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with JoAnne Ogden Carney (best friends). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con JoAnne Ogden Carney (mejores amigos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYWQwOTQ3YTctN2RlZS00NDFlLTkxNWYtN2ZjYmFjOTIzYTYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "JoAnne Ogden Carney",
       "short_description": "60 anos · dupla com Marcy (melhor amizade)",
+      "short_description_en": "60 · paired with Marcy (best friends)",
+      "short_description_es": "60 años · pareja con Marcy (mejores amigos)",
       "long_description": "Entra na fábrica com Marcy Winchester (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Marcy Winchester (best friends). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Marcy Winchester (mejores amigos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BN2M1ZWY2ODEtZmU2ZC00ZjhmLThmZTAtNDg3YTE5MmM0MDE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "James Toy",
       "short_description": "38 anos · dupla com Everett (irmãos)",
+      "short_description_en": "38 · paired with Everett (siblings)",
+      "short_description_es": "38 años · pareja con Everett (hermanos)",
       "long_description": "Entra na fábrica com Everett Toy (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Everett Toy (siblings). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Everett Toy (hermanos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BMzA0NDgyNzEtM2VkNi00Zjg1LWIwOGMtNTM3OGNiMzVkNDFmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Nick Spinelli",
       "short_description": "37 anos · dupla com Jason (colegas de trabalho)",
+      "short_description_en": "37 · paired with Jason (coworkers)",
+      "short_description_es": "37 años · pareja con Jason (compañeros de trabajo)",
       "long_description": "Entra na fábrica com Jason Jani (colegas de trabalho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Jason Jani (coworkers). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Jason Jani (compañeros de trabajo). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BYTJhNjA5MmItZGYyMy00NjIyLWIwOGMtODdiNWI0MWQ1OGY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Jason Jani",
       "short_description": "49 anos · dupla com Nick (colegas de trabalho)",
+      "short_description_en": "49 · paired with Nick (coworkers)",
+      "short_description_es": "49 años · pareja con Nick (compañeros de trabajo)",
       "long_description": "Entra na fábrica com Nick Spinelli (colegas de trabalho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Nick Spinelli (coworkers). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Nick Spinelli (compañeros de trabajo). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZmNkMjI1YWMtMjU0NC00YmEzLWIzMjktMzM3YTc2YmE4ODkyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
       "name": "Moon Lander",
       "short_description": "29 anos · dupla com Hunter (irmãos)",
+      "short_description_en": "29 · paired with Hunter (siblings)",
+      "short_description_es": "29 años · pareja con Hunter (hermanos)",
       "long_description": "Entra na fábrica com Hunter Church (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "long_description_en": "Enters the factory with Hunter Church (siblings). The pair arrives ready to take on Wonka's challenges and temptations.",
+      "long_description_es": "Entra en la fábrica con Hunter Church (hermanos). La pareja llega dispuesta a afrontar los desafíos y las tentaciones de Wonka.",
       "photo_url": "https://m.media-amazon.com/images/M/MV5BZWU5MmNmZjMtNDZjYi00Nzc0LWE4YjktZTdiODViYzk2YTM4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     }
   ],

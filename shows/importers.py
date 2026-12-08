@@ -18,6 +18,10 @@ A importação é idempotente: show por slug, episódio por número e participan
 As imagens são URLs externas (https, até 500 caracteres) gravadas como estão — nada é baixado.
 Na reimportação, uma URL não vazia substitui a atual; null/""/ausente mantém a atual.
 A série é criada/atualizada por slug; sem "series" na reimportação, o vínculo atual é mantido.
+
+Traduções (opcionais): "name_en", "name_es", "description_en", "description_es" em "show" e em
+"show.series"; "short_description_en/_es" e "long_description_en/_es" em cada participante.
+Como as URLs de imagem, um valor não vazio substitui o atual; null/""/ausente mantém o atual.
 """
 
 import datetime
@@ -30,6 +34,11 @@ from django.utils.text import slugify
 from .models import HTTPS_ONLY, Episode, Participant, RealityShow, Series
 
 MAX_URL_LENGTH = 500
+
+SHOW_TRANSLATED = ("name_en", "name_es", "description_en", "description_es")
+PARTICIPANT_TRANSLATED = ("short_description_en", "short_description_es", "long_description_en", "long_description_es")
+SHOW_LIMITS = {"name_en": 150, "name_es": 150}
+PARTICIPANT_LIMITS = {"short_description_en": 200, "short_description_es": 200}
 
 
 class ShowImportError(ValueError):
@@ -61,6 +70,35 @@ def _text(value, limit=None):
     return value[:limit] if limit else value
 
 
+def show_slug(show_data):
+    return slugify(show_data.get("slug") or _text(show_data.get("name")))[:50]
+
+
+def series_slug(series_data):
+    return slugify(series_data.get("slug") or _text(series_data.get("name")))[:50]
+
+
+def _check_text(value, label, errors):
+    """Texto opcional: string ou null."""
+    if value is not None and not isinstance(value, str):
+        errors.append(f"{label} precisa ser um texto.")
+
+
+def _check_texts(block, fields, prefix, errors):
+    for f in fields:
+        _check_text(block.get(f), prefix.format(f), errors)
+
+
+def _translations(block, fields, limits):
+    """Só os valores não vazios, cortados no limite do campo."""
+    out = {}
+    for f in fields:
+        value = _text(block.get(f), limits.get(f))
+        if value:
+            out[f] = value
+    return out
+
+
 def _check_image_url(value, label, errors):
     """URL de imagem opcional: se vier, precisa ser https com host e caber em 500 caracteres."""
     if value is None or value == "":
@@ -90,23 +128,23 @@ def _validate_series(show, errors):
         if series.get("year") not in (None, "") and not str(series.get("year")).isdigit():
             errors.append("'show.series.year' precisa ser um número.")
         _check_image_url(series.get("cover_url"), "'show.series.cover_url'", errors)
-        series_slug = slugify(series.get("slug") or _text(series.get("name")))[:50]
-        if not series_slug:
+        _check_texts(series, SHOW_TRANSLATED, "'show.series.{}'", errors)
+        s_slug = series_slug(series)
+        if not s_slug:
             errors.append("'show.series.slug' ficou vazio: use letras ou números no nome ou no slug.")
     if season is None:
         errors.append("'show.season' é obrigatório quando há 'show.series'.")
     elif isinstance(season, bool) or not isinstance(season, int) or season < 1:
         errors.append("'show.season' precisa ser um inteiro >= 1.")
-    elif isinstance(series, dict) and _text(series.get("name")) and series_slug:
-        show_slug = slugify(show.get("slug") or _text(show.get("name")))[:50]
+    elif isinstance(series, dict) and _text(series.get("name")) and s_slug:
         taken = (
-            RealityShow.objects.filter(series__slug=series_slug, season_number=season)
-            .exclude(slug=show_slug)
+            RealityShow.objects.filter(series__slug=s_slug, season_number=season)
+            .exclude(slug=show_slug(show))
             .first()
         )
         if taken:
             errors.append(
-                f"'show.season': a temporada {season} já existe na série '{series_slug}' (show '{taken.slug}')."
+                f"'show.season': a temporada {season} já existe na série '{s_slug}' (show '{taken.slug}')."
             )
 
 
@@ -125,6 +163,7 @@ def validate(data):
         if _text(show.get("name")) and not slugify(show.get("slug") or _text(show.get("name"))):
             errors.append("'show.slug' ficou vazio: use letras ou números no nome ou no slug.")
         _check_image_url(show.get("cover_url"), "'show.cover_url'", errors)
+        _check_texts(show, SHOW_TRANSLATED, "'show.{}'", errors)
         _validate_series(show, errors)
 
     participants = data.get("participants")
@@ -141,6 +180,7 @@ def validate(data):
         names.add(name)
         if isinstance(p, dict):
             _check_image_url(p.get("photo_url"), f"participants[{i}]: 'photo_url'", errors)
+            _check_texts(p, PARTICIPANT_TRANSLATED, f"participants[{i}]: '{{}}'", errors)
 
     episodes = data.get("episodes")
     numbers = set()
@@ -188,12 +228,13 @@ def import_show(data, with_images=True):
 
     show_data = data["show"]
     name = _text(show_data["name"], 150)
-    slug = slugify(show_data.get("slug") or name)[:50]
+    slug = show_slug(show_data)
     year = show_data.get("year")
     show_defaults = {
         "name": name,
         "description": _text(show_data.get("description")),
         "year": int(year) if year not in (None, "") else None,
+        **_translations(show_data, SHOW_TRANSLATED, SHOW_LIMITS),
     }
     cover_url = _text(show_data.get("cover_url")) if with_images else ""
     if cover_url:
@@ -207,13 +248,14 @@ def import_show(data, with_images=True):
             "name": series_name,
             "description": _text(series_data.get("description")),
             "year": int(series_year) if series_year not in (None, "") else None,
+            **_translations(series_data, SHOW_TRANSLATED, SHOW_LIMITS),
         }
         series_cover = _text(series_data.get("cover_url")) if with_images else ""
         if series_cover:
             series_defaults["cover_url"] = series_cover
             series_images = 1
         series, _ = Series.objects.update_or_create(
-            slug=slugify(series_data.get("slug") or series_name)[:50], defaults=series_defaults
+            slug=series_slug(series_data), defaults=series_defaults
         )
         show_defaults["series"] = series
         show_defaults["season_number"] = show_data["season"]
@@ -246,6 +288,7 @@ def import_show(data, with_images=True):
             "short_description": _text(p.get("short_description"), 200),
             "long_description": _text(p.get("long_description")),
             "eliminated_in": eliminated_in.get(person_name),
+            **_translations(p, PARTICIPANT_TRANSLATED, PARTICIPANT_LIMITS),
         }
         photo_url = _text(p.get("photo_url")) if with_images else ""
         if photo_url:

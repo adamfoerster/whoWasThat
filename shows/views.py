@@ -52,11 +52,11 @@ class ShowListView(TemplateView):
                 series.is_series = True
                 series.season_count = len(seasons)
                 entries.append(series)
-        entries.sort(key=lambda e: e.name.casefold())
+        entries.sort(key=lambda e: e.localized_name.casefold())
         ctx["entries"] = entries
         ctx["following"] = following
         ctx["show_index"] = {
-            s.slug: {"name": s.name, "url": s.get_absolute_url(), "total": s.episode_count} for s in shows
+            s.slug: {"name": s.localized_name, "url": s.get_absolute_url(), "total": s.episode_count} for s in shows
         }
         return ctx
 

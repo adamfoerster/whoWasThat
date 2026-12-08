@@ -1,8 +1,12 @@
 {
   "show": {
     "name": "Physical: 100",
+    "name_en": "Physical: 100",
+    "name_es": "Physical: 100",
     "slug": "physical-100-1",
     "description": "Cem atletas, lutadores, militares e influenciadores disputam provas físicas brutais para descobrir quem tem o corpo mais forte. A cada quest, metade ou mais do grupo vai embora.",
+    "description_en": "One hundred athletes, fighters, soldiers and influencers take on brutal physical quests to find out who has the strongest body. With each quest, half the group or more goes home.",
+    "description_es": "Cien atletas, luchadores, militares e influencers compiten en pruebas físicas brutales para descubrir quién tiene el cuerpo más fuerte. En cada quest, la mitad del grupo o más se va a casa.",
     "year": 2023,
     "cover_url": "https://artworks.thetvdb.com/banners/v4/series/424941/posters/63cfc65a779d0.jpg"
   },
@@ -10,601 +14,1001 @@
     {
       "name": "Choo Sung-hoon",
       "short_description": "Lutador · nº 001",
+      "short_description_en": "Fighter · No. 001",
+      "short_description_es": "Luchador · n.º 001",
       "long_description": "Lutador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7906177/photo/63c01b7965c64.jpg"
     },
     {
       "name": "Yun Sung-bin",
       "short_description": "Atleta da seleção de skeleton · nº 002",
+      "short_description_en": "National skeleton team athlete · No. 002",
+      "short_description_es": "Atleta de la selección de skeleton · n.º 002",
       "long_description": "Atleta da seleção de skeleton. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National skeleton team athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de la selección de skeleton. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106712/photo/6924f91b453e6.jpg"
     },
     {
       "name": "Yang Hak-seon",
       "short_description": "Ginasta da seleção nacional · nº 003",
+      "short_description_en": "National team gymnast · No. 003",
+      "short_description_es": "Gimnasta de la selección nacional · n.º 003",
       "long_description": "Ginasta da seleção nacional. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National team gymnast. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Gimnasta de la selección nacional. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106751/photo/63c85960292aa.jpg"
     },
     {
       "name": "Agent H",
       "short_description": "Ex-sargento das forças especiais da Marinha (UDT) · nº 004",
+      "short_description_en": "Former Navy special forces (UDT) sergeant · No. 004",
+      "short_description_es": "Exsargento de las fuerzas especiales de la Marina (UDT) · n.º 004",
       "long_description": "Ex-sargento das forças especiais da Marinha (UDT). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former Navy special forces (UDT) sergeant. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exsargento de las fuerzas especiales de la Marina (UDT). Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106711/photo/63be7648e9e03.jpg"
     },
     {
       "name": "Caro",
       "short_description": "Atleta de CrossFit · nº 005",
+      "short_description_en": "CrossFit athlete · No. 005",
+      "short_description_es": "Atleta de CrossFit · n.º 005",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106714/photo/63be3dbd2bf6d.jpg"
     },
     {
       "name": "Hong Beom-seok",
       "short_description": "Ex-bombeiro · nº 006",
+      "short_description_en": "Former firefighter · No. 006",
+      "short_description_es": "Exbombero · n.º 006",
       "long_description": "Ex-bombeiro. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former firefighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exbombero. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106723/photo/63bec91ec7648.jpg"
     },
     {
       "name": "Jjang Jae",
       "short_description": "Ex-sargento das forças especiais da Marinha (UDT) · nº 007",
+      "short_description_en": "Former Navy special forces (UDT) sergeant · No. 007",
+      "short_description_es": "Exsargento de las fuerzas especiales de la Marina (UDT) · n.º 007",
       "long_description": "Ex-sargento das forças especiais da Marinha (UDT). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former Navy special forces (UDT) sergeant. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exsargento de las fuerzas especiales de la Marina (UDT). Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106738/photo/63be62536bde1.jpg"
     },
     {
       "name": "Shim Eu-ddeum",
       "short_description": "YouTuber de exercícios · nº 008",
+      "short_description_en": "Fitness YouTuber · No. 008",
+      "short_description_es": "YouTuber de ejercicios · n.º 008",
       "long_description": "YouTuber de exercícios. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness YouTuber. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "YouTuber de ejercicios. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106719/photo/63bebe3ce98e2.jpg"
     },
     {
       "name": "Kim Kang-min",
       "short_description": "Fisiculturista · nº 009",
+      "short_description_en": "Bodybuilder · No. 009",
+      "short_description_es": "Fisicoculturista · n.º 009",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106722/photo/63be75a067b68.jpg"
     },
     {
       "name": "Song A-reum",
       "short_description": "Fisiculturista · nº 010",
+      "short_description_en": "Bodybuilder · No. 010",
+      "short_description_es": "Fisicoculturista · n.º 010",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106721/photo/63be497c769e1.jpg"
     },
     {
       "name": "Cha Hyun-seung",
       "short_description": "Dançarino(a) · nº 011",
+      "short_description_en": "Dancer · No. 011",
+      "short_description_es": "Bailarín/Bailarina · n.º 011",
       "long_description": "Dançarino(a). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Dancer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín/Bailarina. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9087542/photo/63be33bc79826.jpg"
     },
     {
       "name": "Lee Yong-seung",
       "short_description": "Fisiculturista · nº 012",
+      "short_description_en": "Bodybuilder · No. 012",
+      "short_description_es": "Fisicoculturista · n.º 012",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106724/photo/63be4d5d791a8.jpg"
     },
     {
       "name": "Kim Ye-hyun",
       "short_description": "Ex-esgrimista · nº 013",
+      "short_description_en": "Former fencer · No. 013",
+      "short_description_es": "Exesgrimista · n.º 013",
       "long_description": "Ex-esgrimista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former fencer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exesgrimista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106801/photo/63befa0d05010.jpg"
     },
     {
       "name": "Kang Han",
       "short_description": "Atleta da seleção de bobsled · nº 014",
+      "short_description_en": "National bobsleigh team athlete · No. 014",
+      "short_description_es": "Atleta de la selección de bobsleigh · n.º 014",
       "long_description": "Atleta da seleção de bobsled. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National bobsleigh team athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de la selección de bobsleigh. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106713/photo/63be754679483.jpg"
     },
     {
       "name": "Kim Seong-jun",
       "short_description": "Modelo fitness · nº 015",
+      "short_description_en": "Fitness model · No. 015",
+      "short_description_es": "Modelo fitness · n.º 015",
       "long_description": "Modelo fitness. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness model. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Modelo fitness. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106763/photo/63bec02dc6679.jpg"
     },
     {
       "name": "Kim Seong-hun",
       "short_description": "Personal trainer · nº 016",
+      "short_description_en": "Personal trainer · No. 016",
+      "short_description_es": "Entrenador personal · n.º 016",
       "long_description": "Personal trainer. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Personal trainer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106764/photo/63bec126a851f.jpg"
     },
     {
       "name": "Son Hee-chan",
       "short_description": "Lutador(a) de ssireum · nº 017",
+      "short_description_en": "Ssireum wrestler · No. 017",
+      "short_description_es": "Luchador/a de ssireum · n.º 017",
       "long_description": "Lutador(a) de ssireum. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ssireum wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador/a de ssireum. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107097/photo/63c8634c25bd2.jpg"
     },
     {
       "name": "Son Hee-dong",
       "short_description": "Lutador de luta olímpica · nº 018",
+      "short_description_en": "Wrestler · No. 018",
+      "short_description_es": "Luchador de lucha olímpica · n.º 018",
       "long_description": "Lutador de luta olímpica. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador de lucha olímpica. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106768/photo/63bec81de932f.jpg"
     },
     {
       "name": "Kim Ji-han",
       "short_description": "Jogador de vôlei · nº 019",
+      "short_description_en": "Volleyball player · No. 019",
+      "short_description_es": "Jugador de vóleibol · n.º 019",
       "long_description": "Jogador de vôlei. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Volleyball player. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de vóleibol. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107293/photo/63cd0c665fdc7.jpg"
     },
     {
       "name": "Yun Seok-hwan",
       "short_description": "Nadador · nº 020",
+      "short_description_en": "Swimmer · No. 020",
+      "short_description_es": "Nadador · n.º 020",
       "long_description": "Nadador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Swimmer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Nadador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106726/photo/63be4febec1f4.jpg"
     },
     {
       "name": "Kim Gyeong-jin",
       "short_description": "Agricultor · nº 021",
+      "short_description_en": "Farmer · No. 021",
+      "short_description_es": "Agricultor · n.º 021",
       "long_description": "Agricultor. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Farmer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Agricultor. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://i.mydramalist.com/4epQmd_5c.jpg"
     },
     {
       "name": "YoYo",
       "short_description": "Modelo · nº 022",
+      "short_description_en": "Model · No. 022",
+      "short_description_es": "Modelo · n.º 022",
       "long_description": "Modelo. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Model. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Modelo. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106803/photo/63bf0057ce7ce.jpg"
     },
     {
       "name": "Nam Kyung-jin",
       "short_description": "Lutador(a) da seleção de luta olímpica · nº 023",
+      "short_description_en": "National wrestling team wrestler · No. 023",
+      "short_description_es": "Luchador/a de la selección de lucha olímpica · n.º 023",
       "long_description": "Lutador(a) da seleção de luta olímpica. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National wrestling team wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador/a de la selección de lucha olímpica. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106744/photo/63be772b11338.jpg"
     },
     {
       "name": "Kwak Myung-sik",
       "short_description": "Atleta de CrossFit · nº 024",
+      "short_description_en": "CrossFit athlete · No. 024",
+      "short_description_es": "Atleta de CrossFit · n.º 024",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106804/photo/63bf0251dccf9.jpg"
     },
     {
       "name": "Carlos",
       "short_description": "Atleta de CrossFit · nº 025",
+      "short_description_en": "CrossFit athlete · No. 025",
+      "short_description_es": "Atleta de CrossFit · n.º 025",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106860/photo/63c135b14d33b.jpg"
     },
     {
       "name": "Park Jung-ho",
       "short_description": "Agente penitenciário · nº 026",
+      "short_description_en": "Prison officer · No. 026",
+      "short_description_es": "Funcionario de prisiones · n.º 026",
       "long_description": "Agente penitenciário. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Prison officer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Funcionario de prisiones. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106736/photo/63be5f7546dce.jpg"
     },
     {
       "name": "Jang Seong-min",
       "short_description": "Jogador da seleção de rúgbi · nº 027",
+      "short_description_en": "National rugby team player · No. 027",
+      "short_description_es": "Jugador de la selección de rugby · n.º 027",
       "long_description": "Jogador da seleção de rúgbi. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National rugby team player. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de la selección de rugby. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106769/photo/63beca2c48828.jpg"
     },
     {
       "name": "Kim Chun-ri",
       "short_description": "Fisiculturista · nº 028",
+      "short_description_en": "Bodybuilder · No. 028",
+      "short_description_es": "Fisicoculturista · n.º 028",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106795/photo/63beedeca6873.jpg"
     },
     {
       "name": "Kkang Mi",
       "short_description": "Ex-sargento das forças especiais do Exército (707) · nº 029",
+      "short_description_en": "Former Army special forces (707) sergeant · No. 029",
+      "short_description_es": "Exsargento de las fuerzas especiales del Ejército (707) · n.º 029",
       "long_description": "Ex-sargento das forças especiais do Exército (707). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former Army special forces (707) sergeant. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exsargento de las fuerzas especiales del Ejército (707). Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106862/photo/63c1635fa5796.jpg"
     },
     {
       "name": "An Da-jeong",
       "short_description": "Fisiculturista · nº 030",
+      "short_description_en": "Bodybuilder · No. 030",
+      "short_description_es": "Fisicoculturista · n.º 030",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106796/photo/63beef338e98d.jpg"
     },
     {
       "name": "Park Min-ji",
       "short_description": "Lutador(a) de ssireum · nº 031",
+      "short_description_en": "Ssireum wrestler · No. 031",
+      "short_description_es": "Luchador/a de ssireum · n.º 031",
       "long_description": "Lutador(a) de ssireum. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ssireum wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador/a de ssireum. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107096/photo/63c85f9c4be3a.jpg"
     },
     {
       "name": "Jang Eun-sil",
       "short_description": "Lutador(a) da seleção de luta olímpica · nº 032",
+      "short_description_en": "National wrestling team wrestler · No. 032",
+      "short_description_es": "Luchador/a de la selección de lucha olímpica · n.º 032",
       "long_description": "Lutador(a) da seleção de luta olímpica. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National wrestling team wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador/a de la selección de lucha olímpica. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106727/photo/6924f892564bb.jpg"
     },
     {
       "name": "Bbulkup",
       "short_description": "Empresário do ramo de restaurantes · nº 033",
+      "short_description_en": "Restaurant business owner · No. 033",
+      "short_description_es": "Empresario del sector de restaurantes · n.º 033",
       "long_description": "Empresário do ramo de restaurantes. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Restaurant business owner. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Empresario del sector de restaurantes. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107303/photo/63cd5c7d566e5.jpg"
     },
     {
       "name": "Ma Sun-ho",
       "short_description": "Fisiculturista · nº 034",
+      "short_description_en": "Bodybuilder · No. 034",
+      "short_description_es": "Fisicoculturista · n.º 034",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106805/photo/63bf0591274e0.jpg"
     },
     {
       "name": "Kang Chun-il",
       "short_description": "Instrutor(a) de pilates · nº 035",
+      "short_description_en": "Pilates instructor · No. 035",
+      "short_description_es": "Instructor/a de pilates · n.º 035",
       "long_description": "Instrutor(a) de pilates. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Pilates instructor. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Instructor/a de pilates. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107402/photo/63cf1881705c0.jpg"
     },
     {
       "name": "Park Hyung-geun",
       "short_description": "Lutador · nº 036",
+      "short_description_en": "Fighter · No. 036",
+      "short_description_es": "Luchador · n.º 036",
       "long_description": "Lutador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106776/photo/63becf8b7fa42.jpg"
     },
     {
       "name": "Jo Jin-hyeong",
       "short_description": "Vendedor de carros · nº 037",
+      "short_description_en": "Car salesman · No. 037",
+      "short_description_es": "Vendedor de coches · n.º 037",
       "long_description": "Vendedor de carros. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Car salesman. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Vendedor de coches. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106734/photo/63be5c1b466b8.jpg"
     },
     {
       "name": "Miracle Nelson Chinonso",
       "short_description": "Dançarino(a) · nº 038",
+      "short_description_en": "Dancer · No. 038",
+      "short_description_es": "Bailarín/Bailarina · n.º 038",
       "long_description": "Dançarino(a). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Dancer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín/Bailarina. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107298/photo/63cd4563c6e87.jpg"
     },
     {
       "name": "Kim Ji-wook",
       "short_description": "Saltador ornamental · nº 039",
+      "short_description_en": "Diver (platform/springboard) · No. 039",
+      "short_description_es": "Saltador de trampolín · n.º 039",
       "long_description": "Saltador ornamental. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Diver (platform/springboard). One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Saltador de trampolín. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106725/photo/63be4ec70e8a4.jpg"
     },
     {
       "name": "Seong Chi-hyeon",
       "short_description": "Crupiê de cassino · nº 040",
+      "short_description_en": "Casino dealer · No. 040",
+      "short_description_es": "Crupier de casino · n.º 040",
       "long_description": "Crupiê de cassino. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Casino dealer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Crupier de casino. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106787/photo/63bee508a6ab5.jpg"
     },
     {
       "name": "Yoo Sang-hun",
       "short_description": "Lutador de MMA · nº 041",
+      "short_description_en": "MMA fighter · No. 041",
+      "short_description_es": "Peleador de MMA · n.º 041",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106806/photo/63bf077d63473.jpg"
     },
     {
       "name": "Joo Dong-jo",
       "short_description": "Lutador de MMA · nº 042",
+      "short_description_en": "MMA fighter · No. 042",
+      "short_description_es": "Peleador de MMA · n.º 042",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106728/photo/63be536589139.jpg"
     },
     {
       "name": "Lee Guk-young",
       "short_description": "Ator de musicais · nº 043",
+      "short_description_en": "Musical theatre actor · No. 043",
+      "short_description_es": "Actor de musicales · n.º 043",
       "long_description": "Ator de musicais. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Musical theatre actor. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Actor de musicales. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107403/photo/63cf199e48267.jpg"
     },
     {
       "name": "Choi Hyun-mi",
       "short_description": "Boxeadora · nº 044",
+      "short_description_en": "Boxer · No. 044",
+      "short_description_es": "Boxeadora · n.º 044",
       "long_description": "Boxeadora. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Boxer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Boxeadora. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107404/photo/63cf1b0d50936.jpg"
     },
     {
       "name": "Lee Ju-hyung",
       "short_description": "Jogador de hóquei no gelo · nº 045",
+      "short_description_en": "Ice hockey player · No. 045",
+      "short_description_es": "Jugador de hockey sobre hielo · n.º 045",
       "long_description": "Jogador de hóquei no gelo. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ice hockey player. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de hockey sobre hielo. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106739/photo/63be634a41b73.jpg"
     },
     {
       "name": "Seo Ha-yan",
       "short_description": "Treinadora de CrossFit · nº 046",
+      "short_description_en": "CrossFit coach · No. 046",
+      "short_description_es": "Entrenadora de CrossFit · n.º 046",
       "long_description": "Treinadora de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit coach. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenadora de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107405/photo/63cf1b72db6bc.jpg"
     },
     {
       "name": "Jeong Bo-kyeong",
       "short_description": "Judoca da seleção nacional · nº 047",
+      "short_description_en": "National team judoka · No. 047",
+      "short_description_es": "Judoca de la selección nacional · n.º 047",
       "long_description": "Judoca da seleção nacional. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National team judoka. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Judoca de la selección nacional. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106733/photo/63be5a157848d.jpg"
     },
     {
       "name": "Choi Gyu-tae",
       "short_description": "Bailarino · nº 048",
+      "short_description_en": "Ballet dancer · No. 048",
+      "short_description_es": "Bailarín · n.º 048",
       "long_description": "Bailarino. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ballet dancer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106737/photo/63be605c6a900.jpg"
     },
     {
       "name": "Choi Min-yong",
       "short_description": "Maratonista · nº 049",
+      "short_description_en": "Marathon runner · No. 049",
+      "short_description_es": "Maratonista · n.º 049",
       "long_description": "Maratonista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Marathon runner. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Maratonista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106742/photo/63be669833e67.jpg"
     },
     {
       "name": "Dustin Nippert",
       "short_description": "Jogador de beisebol · nº 050",
+      "short_description_en": "Baseball player · No. 050",
+      "short_description_es": "Jugador de béisbol · n.º 050",
       "long_description": "Jogador de beisebol. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Baseball player. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de béisbol. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106729/photo/63c570bdc9fc3.jpg"
     },
     {
       "name": "Choi In-ho",
       "short_description": "Personal trainer · nº 051",
+      "short_description_en": "Personal trainer · No. 051",
+      "short_description_es": "Entrenador personal · n.º 051",
       "long_description": "Personal trainer. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Personal trainer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106748/photo/63be7cf79e132.jpg"
     },
     {
       "name": "Florian Krapf",
       "short_description": "Modelo · nº 052",
+      "short_description_en": "Model · No. 052",
+      "short_description_es": "Modelo · n.º 052",
       "long_description": "Modelo. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Model. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Modelo. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106798/photo/63bef2ad9036c.jpg"
     },
     {
       "name": "Kim Gil-hwan",
       "short_description": "Mergulhador · nº 053",
+      "short_description_en": "Diver · No. 053",
+      "short_description_es": "Buceador · n.º 053",
       "long_description": "Mergulhador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Diver. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Buceador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107305/photo/63cd5f541ab57.jpg"
     },
     {
       "name": "Kim Min-cheol",
       "short_description": "Socorrista de resgate em montanha · nº 054",
+      "short_description_en": "Mountain rescue paramedic · No. 054",
+      "short_description_es": "Socorrista de rescate en montaña · n.º 054",
       "long_description": "Socorrista de resgate em montanha. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Mountain rescue paramedic. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Socorrista de rescate en montaña. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106750/photo/63be7e854bddc.jpg"
     },
     {
       "name": "Kim Byeong-jin",
       "short_description": "Atleta da seleção de taekwondo · nº 055",
+      "short_description_en": "National taekwondo team athlete · No. 055",
+      "short_description_es": "Atleta de la selección de taekwondo · n.º 055",
       "long_description": "Atleta da seleção de taekwondo. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National taekwondo team athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de la selección de taekwondo. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106800/photo/63bef4d7ac63b.jpg"
     },
     {
       "name": "Kim Sang-wook",
       "short_description": "Lutador de MMA · nº 056",
+      "short_description_en": "MMA fighter · No. 056",
+      "short_description_es": "Peleador de MMA · n.º 056",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107401/photo/63cf1766efecb.jpg"
     },
     {
       "name": "Kim Eun-ji",
       "short_description": "Atleta fitness · nº 057",
+      "short_description_en": "Fitness athlete · No. 057",
+      "short_description_es": "Atleta fitness · n.º 057",
       "long_description": "Atleta fitness. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta fitness. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107400/photo/63cf162f1c0b2.jpg"
     },
     {
       "name": "Kim Jeong-uk",
       "short_description": "Empresário do ramo de restaurantes · nº 058",
+      "short_description_en": "Restaurant business owner · No. 058",
+      "short_description_es": "Empresario del sector de restaurantes · n.º 058",
       "long_description": "Empresário do ramo de restaurantes. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Restaurant business owner. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Empresario del sector de restaurantes. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106812/photo/63bf16868ca6b.jpg"
     },
     {
       "name": "Vita Mikju",
       "short_description": "Pole dancer · nº 059",
+      "short_description_en": "Pole dancer · No. 059",
+      "short_description_es": "Pole dancer · n.º 059",
       "long_description": "Pole dancer. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Pole dancer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Pole dancer. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106793/photo/63bee9cdb6781.jpg"
     },
     {
       "name": "Park Seon-kwan",
       "short_description": "Nadador · nº 060",
+      "short_description_en": "Swimmer · No. 060",
+      "short_description_es": "Nadador · n.º 060",
       "long_description": "Nadador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Swimmer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Nadador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106741/photo/63be658e58295.jpg"
     },
     {
       "name": "Park Jong-hyeok",
       "short_description": "Ilustrador · nº 061",
+      "short_description_en": "Illustrator · No. 061",
+      "short_description_es": "Ilustrador · n.º 061",
       "long_description": "Ilustrador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Illustrator. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Ilustrador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106790/photo/63bee7219ebdc.jpg"
     },
     {
       "name": "Park Jin-yong",
       "short_description": "Atleta da seleção de luge · nº 062",
+      "short_description_en": "National luge team athlete · No. 062",
+      "short_description_es": "Atleta de la selección de luge · n.º 062",
       "long_description": "Atleta da seleção de luge. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National luge team athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de la selección de luge. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107399/photo/63cf1543c058e.jpg"
     },
     {
       "name": "Bang Seong-hyeok",
       "short_description": "Personal trainer · nº 063",
+      "short_description_en": "Personal trainer · No. 063",
+      "short_description_es": "Entrenador personal · n.º 063",
       "long_description": "Personal trainer. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Personal trainer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106767/photo/63bec70441e3d.jpg"
     },
     {
       "name": "Bang Ji-hoon",
       "short_description": "Fisiculturista · nº 064",
+      "short_description_en": "Bodybuilder · No. 064",
+      "short_description_es": "Fisicoculturista · n.º 064",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106807/photo/63bf0d218aa31.jpg"
     },
     {
       "name": "Hoju Tarzan",
       "short_description": "YouTuber de viagens · nº 065",
+      "short_description_en": "Travel YouTuber · No. 065",
+      "short_description_es": "YouTuber de viajes · n.º 065",
       "long_description": "YouTuber de viagens. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Travel YouTuber. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "YouTuber de viajes. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://i.mydramalist.com/Bd7o3V_5c.jpg"
     },
     {
       "name": "Seol Ki-kwan",
       "short_description": "Fisiculturista da seleção nacional · nº 066",
+      "short_description_en": "National team bodybuilder · No. 066",
+      "short_description_es": "Fisicoculturista de la selección nacional · n.º 066",
       "long_description": "Fisiculturista da seleção nacional. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National team bodybuilder. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista de la selección nacional. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106747/photo/63be7b780a8f9.jpg"
     },
     {
       "name": "Shin Dong-guk",
       "short_description": "Bombeiro · nº 067",
+      "short_description_en": "Firefighter · No. 067",
+      "short_description_es": "Bombero · n.º 067",
       "long_description": "Bombeiro. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Firefighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Bombero. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107397/photo/63cf144adc5c8.jpg"
     },
     {
       "name": "Shin Bo-mi-rae",
       "short_description": "Boxeadora · nº 068",
+      "short_description_en": "Boxer · No. 068",
+      "short_description_es": "Boxeadora · n.º 068",
       "long_description": "Boxeadora. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Boxer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Boxeadora. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106720/photo/63bebd32a818d.jpg"
     },
     {
       "name": "Shin Se-gye",
       "short_description": "Dublê · nº 069",
+      "short_description_en": "Stunt performer · No. 069",
+      "short_description_es": "Doble de acción · n.º 069",
       "long_description": "Dublê. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Stunt performer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Doble de acción. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106832/photo/63c02fd477fba.jpg"
     },
     {
       "name": "Dbo",
       "short_description": "Rapper · nº 070",
+      "short_description_en": "Rapper · No. 070",
+      "short_description_es": "Rapero · n.º 070",
       "long_description": "Rapper. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rapper. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Rapero. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106717/photo/63c1644ef2ca6.jpg"
     },
     {
       "name": "Austin Kang",
       "short_description": "Chef · nº 071",
+      "short_description_en": "Chef · No. 071",
+      "short_description_es": "Chef · n.º 071",
       "long_description": "Chef. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Chef. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Chef. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7878126/photo/63cf124bb649e.jpg"
     },
     {
       "name": "Woo Jin-yong",
       "short_description": "Atleta de CrossFit · nº 072",
+      "short_description_en": "CrossFit athlete · No. 072",
+      "short_description_es": "Atleta de CrossFit · n.º 072",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106740/photo/63be643a75937.jpg"
     },
     {
       "name": "Yu Ga-ram",
       "short_description": "Patinadora · nº 073",
+      "short_description_en": "Skater · No. 073",
+      "short_description_es": "Patinadora · n.º 073",
       "long_description": "Patinadora. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Skater. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Patinadora. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106746/photo/63be79408c22e.jpg"
     },
     {
       "name": "Yun Jun-hyeoup",
       "short_description": "Modelo · nº 074",
+      "short_description_en": "Model · No. 074",
+      "short_description_es": "Modelo · n.º 074",
       "long_description": "Modelo. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Model. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Modelo. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://i.mydramalist.com/jQydYv_5c.jpg"
     },
     {
       "name": "Lee Da-hyun",
       "short_description": "Lutador(a) de ssireum · nº 075",
+      "short_description_en": "Ssireum wrestler · No. 075",
+      "short_description_es": "Luchador/a de ssireum · n.º 075",
       "long_description": "Lutador(a) de ssireum. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ssireum wrestler. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador/a de ssireum. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107395/photo/63cf0fba07a72.jpg"
     },
     {
       "name": "Lee Dae-won",
       "short_description": "Cantor de trot · nº 076",
+      "short_description_en": "Trot singer · No. 076",
+      "short_description_es": "Cantante de trot · n.º 076",
       "long_description": "Cantor de trot. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Trot singer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Cantante de trot. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8062871/photo/63bec37ecd0b3.jpg"
     },
     {
       "name": "Lee So-yeong",
       "short_description": "Modelo fitness · nº 077",
+      "short_description_en": "Fitness model · No. 077",
+      "short_description_es": "Modelo fitness · n.º 077",
       "long_description": "Modelo fitness. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness model. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Modelo fitness. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106762/photo/63bebc6acb08f.jpg"
     },
     {
       "name": "Lee Jun-myeong",
       "short_description": "Atleta de street workout · nº 078",
+      "short_description_en": "Street workout athlete · No. 078",
+      "short_description_es": "Atleta de street workout · n.º 078",
       "long_description": "Atleta de street workout. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Street workout athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de street workout. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://i.mydramalist.com/nO6WjW_5c.jpg"
     },
     {
       "name": "Miho",
       "short_description": "Treinadora fitness · nº 079",
+      "short_description_en": "Fitness trainer · No. 079",
+      "short_description_es": "Entrenadora fitness · n.º 079",
       "long_description": "Treinadora fitness. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness trainer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenadora fitness. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106766/photo/63bec5dc34c95.jpg"
     },
     {
       "name": "Elaine Yuki Wong",
       "short_description": "Ator/Atriz · nº 080",
+      "short_description_en": "Actor/Actress · No. 080",
+      "short_description_es": "Actor/Actriz · n.º 080",
       "long_description": "Ator/Atriz. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor/Actress. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Actor/Actriz. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106904/photo/63c2ad9213a2f.jpg"
     },
     {
       "name": "Jeon Min-seok",
       "short_description": "Policial da guarda costeira · nº 081",
+      "short_description_en": "Coast guard officer · No. 081",
+      "short_description_es": "Agente de la guardia costera · n.º 081",
       "long_description": "Policial da guarda costeira. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Coast guard officer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Agente de la guardia costera. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106731/photo/63be57402976f.jpg"
     },
     {
       "name": "Jeon Young",
       "short_description": "Coreógrafo de cenas de ação · nº 082",
+      "short_description_en": "Action choreographer · No. 082",
+      "short_description_es": "Coreógrafo de escenas de acción · n.º 082",
       "long_description": "Coreógrafo de cenas de ação. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Action choreographer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Coreógrafo de escenas de acción. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106774/photo/63bece61b10f9.jpg"
     },
     {
       "name": "Jeong Han-saem",
       "short_description": "Ator de musicais · nº 083",
+      "short_description_en": "Musical theatre actor · No. 083",
+      "short_description_es": "Actor de musicales · n.º 083",
       "long_description": "Ator de musicais. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Musical theatre actor. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Actor de musicales. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106770/photo/63becb0f46d1e.jpg"
     },
     {
       "name": "Jung Hae-min",
       "short_description": "Ciclista profissional (keirin) · nº 084",
+      "short_description_en": "Professional cyclist (keirin) · No. 084",
+      "short_description_es": "Ciclista profesional (keirin) · n.º 084",
       "long_description": "Ciclista profissional (keirin). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Professional cyclist (keirin). One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Ciclista profesional (keirin). Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107386/photo/63cf0ea46c124.jpg"
     },
     {
       "name": "OVAN",
       "short_description": "Cantor · nº 085",
+      "short_description_en": "Singer · No. 085",
+      "short_description_es": "Cantante · n.º 085",
       "long_description": "Cantor. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Singer. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Cantante. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106715/photo/63be3fe33d0e9.jpg"
     },
     {
       "name": "Cho Jung-myung",
       "short_description": "Atleta da seleção de luge · nº 086",
+      "short_description_en": "National luge team athlete · No. 086",
+      "short_description_es": "Atleta de la selección de luge · n.º 086",
       "long_description": "Atleta da seleção de luge. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National luge team athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de la selección de luge. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106808/photo/63bf113a7d69f.jpg"
     },
     {
       "name": "Chae Wan-ki",
       "short_description": "Lutador de jiu-jítsu · nº 087",
+      "short_description_en": "Jiu-jitsu fighter · No. 087",
+      "short_description_es": "Luchador de jiu-jitsu · n.º 087",
       "long_description": "Lutador de jiu-jítsu. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Jiu-jitsu fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador de jiu-jitsu. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107385/photo/63cec8f12f8a5.jpg"
     },
     {
       "name": "Ha Je-yong",
       "short_description": "Atleta de levantamento de peso básico · nº 088",
+      "short_description_en": "Powerlifter · No. 088",
+      "short_description_es": "Atleta de powerlifting · n.º 088",
       "long_description": "Atleta de levantamento de peso básico. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Powerlifter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de powerlifting. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107301/photo/63cd56b9be0d8.jpg"
     },
     {
       "name": "Hwang Bit-yeo-ul",
       "short_description": "Atleta de CrossFit · nº 089",
+      "short_description_en": "CrossFit athlete · No. 089",
+      "short_description_es": "Atleta de CrossFit · n.º 089",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106730/photo/63be563da48b2.jpg"
     },
     {
       "name": "Kim Kyung-baek",
       "short_description": "Ex-instrutor das forças especiais da Marinha (UDT) · nº 090",
+      "short_description_en": "Former Navy special forces (UDT) instructor · No. 090",
+      "short_description_es": "Exinstructor de las fuerzas especiales de la Marina (UDT) · n.º 090",
       "long_description": "Ex-instrutor das forças especiais da Marinha (UDT). Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former Navy special forces (UDT) instructor. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exinstructor de las fuerzas especiales de la Marina (UDT). Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107302/photo/63cd596daf329.jpg"
     },
     {
       "name": "Kim Da-young",
       "short_description": "Dublê e atriz · nº 091",
+      "short_description_en": "Stunt performer and actress · No. 091",
+      "short_description_es": "Doble de acción y actriz · n.º 091",
       "long_description": "Dublê e atriz. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Stunt performer and actress. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Doble de acción y actriz. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106745/photo/63be784c479df.jpg"
     },
     {
       "name": "Kim Sik",
       "short_description": "Técnico da seleção de bobsled e skeleton · nº 092",
+      "short_description_en": "National bobsleigh and skeleton team coach · No. 092",
+      "short_description_es": "Entrenador de la selección de bobsleigh y skeleton · n.º 092",
       "long_description": "Técnico da seleção de bobsled e skeleton. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "National bobsleigh and skeleton team coach. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Entrenador de la selección de bobsleigh y skeleton. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107299/photo/63cd485f78dfd.jpg"
     },
     {
       "name": "Lee Min-woo",
       "short_description": "Chef · nº 093",
+      "short_description_en": "Chef · No. 093",
+      "short_description_es": "Chef · n.º 093",
       "long_description": "Chef. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Chef. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Chef. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106771/photo/63becbe0e56c6.jpg"
     },
     {
       "name": "Lee Ye-ji",
       "short_description": "Lutador · nº 094",
+      "short_description_en": "Fighter · No. 094",
+      "short_description_es": "Luchador · n.º 094",
       "long_description": "Lutador. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fighter. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Luchador. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106772/photo/63becce184353.jpg"
     },
     {
       "name": "Im Jeong-yun",
       "short_description": "Estudante de educação física · nº 095",
+      "short_description_en": "Physical education student · No. 095",
+      "short_description_es": "Estudiante de educación física · n.º 095",
       "long_description": "Estudante de educação física. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Physical education student. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Estudiante de educación física. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106743/photo/63be68dca1ee2.jpg"
     },
     {
       "name": "Jo Yeon-joo",
       "short_description": "Cheerleader · nº 096",
+      "short_description_en": "Cheerleader · No. 096",
+      "short_description_es": "Animadora · n.º 096",
       "long_description": "Cheerleader. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Cheerleader. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Animadora. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106905/photo/63c2aecaf417b.jpg"
     },
     {
       "name": "Jo I-taek",
       "short_description": "Ator/Atriz · nº 097",
+      "short_description_en": "Actor/Actress · No. 097",
+      "short_description_es": "Actor/Actriz · n.º 097",
       "long_description": "Ator/Atriz. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor/Actress. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Actor/Actriz. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106810/photo/63bf13ac8eebe.jpg"
     },
     {
       "name": "Choi Sung-hyeok",
       "short_description": "Atleta de pole sports · nº 098",
+      "short_description_en": "Pole sports athlete · No. 098",
+      "short_description_es": "Atleta de pole sports · n.º 098",
       "long_description": "Atleta de pole sports. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Pole sports athlete. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de pole sports. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9107300/photo/63cd554916dcd.jpg"
     },
     {
       "name": "Ko Da-young",
       "short_description": "Instrutor(a) de pilates · nº 099",
+      "short_description_en": "Pilates instructor · No. 099",
+      "short_description_es": "Instructor/a de pilates · n.º 099",
       "long_description": "Instrutor(a) de pilates. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Pilates instructor. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Instructor/a de pilates. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106732/photo/63be5852217db.jpg"
     },
     {
       "name": "Park Ji-su",
       "short_description": "Ex-jogador de rúgbi · nº 100",
+      "short_description_en": "Former rugby player · No. 100",
+      "short_description_es": "Exjugador de rugby · n.º 100",
       "long_description": "Ex-jogador de rúgbi. Um dos cem participantes que chegam ao Physical: 100 dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former rugby player. One of the hundred contestants who arrive at Physical: 100 ready to prove they have the strongest body.",
+      "long_description_es": "Exjugador de rugby. Uno de los cien participantes que llegan a Physical: 100 dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106735/photo/63be5dd8c2cea.jpg"
     }
   ],

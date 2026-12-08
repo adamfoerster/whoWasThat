@@ -1,14 +1,22 @@
 {
   "show": {
     "name": "The Devil's Plan: Dead Again",
+    "name_en": "The Devil's Plan: Dead Again",
+    "name_es": "El plan del diablo: Dead Again",
     "slug": "the-devils-plan-3",
     "description": "Dezesseis jogadores, entre estreantes e veteranos das temporadas anteriores, disputam jogos de estratégia. Quem cai pode tentar sobreviver no Exílio e buscar uma volta ao jogo.",
+    "description_en": "Sixteen players, newcomers and veterans of previous seasons, compete in strategy games. Those who fall can try to survive in Exile and seek a way back into the game.",
+    "description_es": "Dieciséis jugadores, entre debutantes y veteranos de las temporadas anteriores, compiten en juegos de estrategia. Quien cae puede intentar sobrevivir en el Exilio y buscar la vuelta al juego.",
     "year": 2026,
     "cover_url": "https://image.tmdb.org/t/p/w500/pLchMEuUbr4sbpCSNsQXCD0l5E7.jpg",
     "series": {
       "name": "The Devil's Plan",
+      "name_en": "The Devil's Plan",
+      "name_es": "El plan del diablo",
       "slug": "the-devils-plan",
       "description": "Reality coreano da Netflix em que celebridades e especialistas disputam jogos de lógica e estratégia por um prêmio em dinheiro.",
+      "description_en": "Korean Netflix reality show in which celebrities and experts compete in logic and strategy games for a cash prize.",
+      "description_es": "Reality coreano de Netflix en el que celebridades y expertos compiten en juegos de lógica y estrategia por un premio en efectivo.",
       "year": 2023,
       "cover_url": "https://image.tmdb.org/t/p/w500/zlb4llqRtzpP7kU9X1jgyXW98rR.jpg"
     },
@@ -18,97 +26,161 @@
     {
       "name": "Ha Seok-jin",
       "short_description": "Ator, campeão da 1ª temporada",
+      "short_description_en": "Actor, Season 1 champion",
+      "short_description_es": "Actor, campeón de la 1.ª temporada",
       "long_description": "Ator que volta ao programa como vencedor da primeira temporada. Chega com a fama de jogador calculista.",
+      "long_description_en": "Actor who returns to the show as the winner of the first season. Arrives with a reputation as a calculating player.",
+      "long_description_es": "Actor que vuelve al programa como ganador de la primera temporada. Llega con fama de jugador calculador.",
       "photo_url": "https://image.tmdb.org/t/p/w500/wOt0QKqeZH4p3NV7dVyXSywgjMg.jpg"
     },
     {
       "name": "Jeong Hyun-gyu",
       "short_description": "Influenciador, campeão da 2ª temporada",
+      "short_description_en": "Influencer, Season 2 champion",
+      "short_description_es": "Influencer, campeón de la 2.ª temporada",
       "long_description": "Influenciador e universitário que retorna como vencedor da segunda temporada. Confiante e direto.",
+      "long_description_en": "Influencer and university student who returns as the winner of the second season. Confident and direct.",
+      "long_description_es": "Influencer y universitario que regresa como ganador de la segunda temporada. Seguro y directo.",
       "photo_url": "https://image.tmdb.org/t/p/w500/yNaZ9Plw6P6K0jw033Mz1vMby7M.jpg"
     },
     {
       "name": "Kim Dong-jae",
       "short_description": "Jogador profissional de pôquer, 27",
+      "short_description_en": "Professional poker player, 27",
+      "short_description_es": "Jugador profesional de póquer, 27",
       "long_description": "Jogador de pôquer e universitário que participou da primeira temporada. Volta com mais experiência em jogos de dedução.",
+      "long_description_en": "Poker player and university student who took part in the first season. Returns with more experience in deduction games.",
+      "long_description_es": "Jugador de póquer y universitario que participó en la primera temporada. Vuelve con más experiencia en juegos de deducción.",
       "photo_url": "https://image.tmdb.org/t/p/w500/txtmk5sSb7KjXSctGKkylqTtAnW.jpg"
     },
     {
       "name": "John Park",
       "short_description": "Cantor",
+      "short_description_en": "Singer",
+      "short_description_es": "Cantante",
       "long_description": "Cantor coreano-americano conhecido por programas de música. Sociável e de bom humor.",
+      "long_description_en": "Korean-American singer known for music shows. Sociable and good-humored.",
+      "long_description_es": "Cantante coreano-estadounidense conocido por programas musicales. Sociable y de buen humor.",
       "photo_url": "https://image.tmdb.org/t/p/w500/ArACNOQ5GV7kZeN5z2zymDzGRFy.jpg"
     },
     {
       "name": "Shindong",
       "short_description": "Cantor do Super Junior, 40",
+      "short_description_en": "Super Junior singer, 40",
+      "short_description_es": "Cantante de Super Junior, 40",
       "long_description": "Integrante do Super Junior e veterano de programas de jogos de fuga. Gosta de enigmas e de trabalho em equipe.",
+      "long_description_en": "Super Junior member and escape-game show veteran. Enjoys puzzles and teamwork.",
+      "long_description_es": "Integrante de Super Junior y veterano de programas de juegos de escape. Le gustan los enigmas y el trabajo en equipo.",
       "photo_url": "https://image.tmdb.org/t/p/w500/n8r2pCE2fqdxCDq4dVJBJJSs757.jpg"
     },
     {
       "name": "Jaejae",
       "short_description": "Personalidade de TV",
+      "short_description_en": "TV personality",
+      "short_description_es": "Personalidad de la televisión",
       "long_description": "Apresentadora conhecida por entrevistas descontraídas na internet. Rápida no raciocínio e na conversa.",
+      "long_description_en": "Host known for laid-back online interviews. Quick-witted in thought and conversation.",
+      "long_description_es": "Presentadora conocida por sus entrevistas distendidas en internet. Rápida de razonamiento y de palabra.",
       "photo_url": "https://image.tmdb.org/t/p/w500/f88OQwPg42DdJrS41lolpSrwo5h.jpg"
     },
     {
       "name": "Jang Dong-min",
       "short_description": "Comediante",
+      "short_description_en": "Comedian",
+      "short_description_es": "Comediante",
       "long_description": "Comediante com histórico em programas de jogos de estratégia. Sabe articular alianças e ler o grupo.",
+      "long_description_en": "Comedian with a track record on strategy game shows. Knows how to build alliances and read the group.",
+      "long_description_es": "Comediante con experiencia en programas de juegos de estrategia. Sabe articular alianzas y leer al grupo.",
       "photo_url": "https://image.tmdb.org/t/p/w500/lL2UrhCd3mBn3URsW91tlQAPrbt.jpg"
     },
     {
       "name": "Hong Jin-ho",
       "short_description": "Jogador de pôquer",
+      "short_description_en": "Poker player",
+      "short_description_es": "Jugador de póquer",
       "long_description": "Ex-jogador profissional de StarCraft que hoje joga pôquer. Competitivo e acostumado a decisões sob pressão.",
+      "long_description_en": "Former professional StarCraft player who now plays poker. Competitive and used to making decisions under pressure.",
+      "long_description_es": "Exjugador profesional de StarCraft que hoy juega al póquer. Competitivo y acostumbrado a decidir bajo presión.",
       "photo_url": "https://image.tmdb.org/t/p/w500/9wsCfs52KL5ij3170aUCsjosHG9.jpg"
     },
     {
       "name": "Nucksal",
       "short_description": "Rapper e YouTuber, 39",
+      "short_description_en": "Rapper and YouTuber, 39",
+      "short_description_es": "Rapero y YouTuber, 39",
       "long_description": "Rapper, YouTuber e entusiasta de jogos de tabuleiro. Descontraído, mas atento às regras.",
+      "long_description_en": "Rapper, YouTuber and board game enthusiast. Laid-back but attentive to the rules.",
+      "long_description_es": "Rapero, YouTuber y aficionado a los juegos de mesa. Relajado, pero atento a las reglas.",
       "photo_url": "https://image.tmdb.org/t/p/w500/cRXtPyzqymDmzK8pt6aQS76hcyR.jpg"
     },
     {
       "name": "Yi-do",
       "short_description": "Professora de estudos sociais",
+      "short_description_en": "Social studies teacher",
+      "short_description_es": "Profesora de estudios sociales",
       "long_description": "Professora de estudos sociais. Entra no jogo com curiosidade e vontade de aprender as mecânicas.",
+      "long_description_en": "Social studies teacher. Enters the game curious and eager to learn the mechanics.",
+      "long_description_es": "Profesora de estudios sociales. Entra en el juego con curiosidad y ganas de aprender las mecánicas.",
       "photo_url": "https://i.ibb.co/jvcxsN5T/yido.jpg"
     },
     {
       "name": "Stella Jang",
       "short_description": "Cantora e compositora, 34",
+      "short_description_en": "Singer-songwriter, 34",
+      "short_description_es": "Cantante y compositora, 34",
       "long_description": "Cantora e compositora fluente em quatro línguas, com mestrado em biotecnologia. Analítica e observadora.",
+      "long_description_en": "Singer-songwriter fluent in four languages, with a master's degree in biotechnology. Analytical and observant.",
+      "long_description_es": "Cantante y compositora que habla cuatro idiomas, con una maestría en biotecnología. Analítica y observadora.",
       "photo_url": "https://image.tmdb.org/t/p/w500/wGsEFHV5tMKbs4F5PSt1yUHSFae.jpg"
     },
     {
       "name": "Hyun Kyeong-ryeol",
       "short_description": "Engenheiro de software",
+      "short_description_en": "Software engineer",
+      "short_description_es": "Ingeniero de software",
       "long_description": "Engenheiro de software. Gosta de problemas lógicos e de pensar em sistemas.",
+      "long_description_en": "Software engineer. Enjoys logic problems and thinking in systems.",
+      "long_description_es": "Ingeniero de software. Le gustan los problemas lógicos y pensar en sistemas.",
       "photo_url": "https://wimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261128.4bb06e6910804d82a1e82e5200849086_P1.jpeg"
     },
     {
       "name": "Jeong Won-young",
       "short_description": "Gerente de projetos de TI",
+      "short_description_en": "IT project manager",
+      "short_description_es": "Gerente de proyectos de TI",
       "long_description": "Gerente de projetos na área de tecnologia. Discreto, prefere observar antes de se expor.",
+      "long_description_en": "Technology project manager. Reserved, he prefers to observe before showing his hand.",
+      "long_description_es": "Gerente de proyectos en el área de tecnología. Discreto, prefiere observar antes de exponerse.",
       "photo_url": "https://i.ibb.co/sdszTbbK/01p-H7-Mb-C6-Rk-Jv-IV2s1-VBZ0-B5-ZSokl-J7-R8-Sp-Vgg6-VO8-WGLQo-YAQi-LEt-Qhrw-MAV4p-Dnxlcz-Uh7-TGYtoke1-Jtj-Qp.webp"
     },
     {
       "name": "Xitsuh",
       "short_description": "Rapper, 33",
+      "short_description_en": "Rapper, 33",
+      "short_description_es": "Rapero, 33",
       "long_description": "Rapper, também conhecido como Seo Chul-gu, com passagem por vários realities de estratégia. Experiente em jogos de lógica.",
+      "long_description_en": "Rapper, also known as Seo Chul-gu, who has appeared on several strategy reality shows. Experienced in logic games.",
+      "long_description_es": "Rapero, también conocido como Seo Chul-gu, que ha pasado por varios realities de estrategia. Con experiencia en juegos de lógica.",
       "photo_url": "https://image.tmdb.org/t/p/w500/pDohAWt7MBANG9coBmdONTGfWIj.jpg"
     },
     {
       "name": "Yurisa",
       "short_description": "Modelo",
+      "short_description_en": "Model",
+      "short_description_es": "Modelo",
       "long_description": "Modelo e criadora de conteúdo. Chega disposta a surpreender quem a subestimar.",
+      "long_description_en": "Model and content creator. Arrives ready to surprise anyone who underestimates her.",
+      "long_description_es": "Modelo y creadora de contenido. Llega dispuesta a sorprender a quien la subestime.",
       "photo_url": "https://image.tmdb.org/t/p/w500/aCzJf9HlGm0wF1tsHsIH11nRTVw.jpg"
     },
     {
       "name": "Oh Hyun-min",
       "short_description": "Professor de matemática, 30",
+      "short_description_en": "Mathematics teacher, 30",
+      "short_description_es": "Profesor de matemáticas, 30",
       "long_description": "Professor de matemática formado no KAIST e veterano de vários realities de estratégia. Um dos favoritos do elenco.",
+      "long_description_en": "KAIST-educated mathematics teacher and veteran of several strategy reality shows. One of the favorites in the cast.",
+      "long_description_es": "Profesor de matemáticas formado en el KAIST y veterano de varios realities de estrategia. Uno de los favoritos del elenco.",
       "photo_url": "https://image.tmdb.org/t/p/w500/rvuiLNBlpvRrioYYvPUab0wffzx.jpg"
     }
   ],

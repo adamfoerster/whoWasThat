@@ -1,14 +1,22 @@
 {
   "show": {
     "name": "Physical: 100 – Underground",
+    "name_en": "Physical: 100 – Underground",
+    "name_es": "Physical: 100 – Underground",
     "slug": "physical-100-2",
     "description": "Cem atletas, lutadores, militares e celebridades voltam à arena para provas físicas ainda mais duras, agora em um cenário subterrâneo. A cada quest, parte do grupo vai embora.",
+    "description_en": "One hundred athletes, fighters, soldiers and celebrities return to the arena for even tougher physical quests, now in an underground setting. With each quest, part of the group goes home.",
+    "description_es": "Cien atletas, luchadores, militares y celebridades vuelven a la arena para pruebas físicas aún más duras, ahora en un escenario subterráneo. En cada quest, parte del grupo se va a casa.",
     "year": 2024,
     "cover_url": "https://artworks.thetvdb.com/banners/v4/season/2112651/posters/66787acd5a216.jpg",
     "series": {
       "name": "Physical: 100",
+      "name_en": "Physical: 100",
+      "name_es": "Physical: 100",
       "slug": "physical-100",
       "description": "Reality coreano da Netflix em que cem pessoas com físicos impressionantes disputam provas de força, resistência e estratégia.",
+      "description_en": "Korean Netflix reality show in which one hundred people with impressive physiques compete in tests of strength, endurance and strategy.",
+      "description_es": "Reality coreano de Netflix en el que cien personas con físicos impresionantes compiten en pruebas de fuerza, resistencia y estrategia.",
       "year": 2023,
       "cover_url": "https://artworks.thetvdb.com/banners/v4/series/424941/posters/63cfc65a779d0.jpg"
     },
@@ -18,601 +26,1001 @@
     {
       "name": "Kim Dong-hyun (MMA)",
       "short_description": "Lutador de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Peleador de MMA",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Hong Beom-seok",
       "short_description": "Ex-bombeiro, participante da 1ª temporada",
+      "short_description_en": "Former firefighter, Season 1 contestant",
+      "short_description_es": "Exbombero, participante de la 1.ª temporada",
       "long_description": "Ex-bombeiro, participante da 1ª temporada. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Former firefighter, Season 1 contestant. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Exbombero, participante de la 1.ª temporada. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106723/photo/63bec91ec7648.jpg"
     },
     {
       "name": "Sim Yu-ri",
       "short_description": "Lutador de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Peleador de MMA",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125104/photo/65fa352402fb9.jpg"
     },
     {
       "name": "Kang Cheong-myeong",
       "short_description": "Oficial da Guarda Costeira",
+      "short_description_en": "Coast Guard officer",
+      "short_description_es": "Oficial de la Guardia Costera",
       "long_description": "Oficial da Guarda Costeira. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Coast Guard officer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Oficial de la Guardia Costera. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125530/photo/66095a0ee3e3f.jpg"
     },
     {
       "name": "Lim Soo-jin",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125112/photo/65fa3b3a7ac5d.jpg"
     },
     {
       "name": "Ku Sung-hoe",
       "short_description": "Sargento da reserva",
+      "short_description_en": "Reserve sergeant",
+      "short_description_es": "Sargento de la reserva",
       "long_description": "Sargento da reserva. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Reserve sergeant. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Sargento de la reserva. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125531/photo/66095bdbb7be6.jpg"
     },
     {
       "name": "Ko Jong-hun",
       "short_description": "Membro de unidade de operações especiais",
+      "short_description_en": "Special operations unit member",
+      "short_description_es": "Miembro de una unidad de operaciones especiales",
       "long_description": "Membro de unidade de operações especiais. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Special operations unit member. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Miembro de una unidad de operaciones especiales. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125532/photo/66095d56e7431.jpg"
     },
     {
       "name": "Gibson",
       "short_description": "Major do Exército dos EUA",
+      "short_description_en": "US Army major",
+      "short_description_es": "Mayor del Ejército de EE. UU.",
       "long_description": "Major do Exército dos EUA. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "US Army major. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Mayor del Ejército de EE. UU.. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8145114/photo/65fa3c18efe7e.jpg"
     },
     {
       "name": "Park Woo-jin",
       "short_description": "Oficial da Guarda Costeira",
+      "short_description_en": "Coast Guard officer",
+      "short_description_es": "Oficial de la Guardia Costera",
       "long_description": "Oficial da Guarda Costeira. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Coast Guard officer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Oficial de la Guardia Costera. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Seol Young-ho",
       "short_description": "Lutador de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Peleador de MMA",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125503/photo/6607febc58a94.jpg"
     },
     {
       "name": "Jo Sung-bin",
       "short_description": "Lutador de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Peleador de MMA",
       "long_description": "Lutador de MMA. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "MMA fighter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Peleador de MMA. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125114/photo/65fa3e5a21ba2.jpg"
     },
     {
       "name": "Ham Young-jin",
       "short_description": "Policial",
+      "short_description_en": "Police officer",
+      "short_description_es": "Policía",
       "long_description": "Policial. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Police officer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Policía. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125536/photo/66096d0941e79.jpg"
     },
     {
       "name": "Hunter Lee",
       "short_description": "Diplomata do FBI",
+      "short_description_en": "FBI diplomat",
+      "short_description_es": "Diplomático del FBI",
       "long_description": "Diplomata do FBI. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "FBI diplomat. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Diplomático del FBI. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125537/photo/66096e4ada9dd.jpg"
     },
     {
       "name": "Hwang Mun-kyeong",
       "short_description": "Bombeiro e socorrista",
+      "short_description_en": "Firefighter and paramedic",
+      "short_description_es": "Bombero y socorrista",
       "long_description": "Bombeiro e socorrista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Firefighter and paramedic. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Bombero y socorrista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125514/photo/6608a3c8193dc.jpg"
     },
     {
       "name": "Jang Sung-yeop",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125502/photo/6607fc4cc415d.jpg"
     },
     {
       "name": "Lee Hyun-woo",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125538/photo/6609710ba0613.jpg"
     },
     {
       "name": "Kang Eun-hee",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125100/photo/65fa337525b96.jpg"
     },
     {
       "name": "Kim Nam-wook",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125108/photo/65fa3607bb662.jpg"
     },
     {
       "name": "Kim Min-su",
       "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
       "long_description": "Fisiculturista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125101/photo/65fa33d17589c.jpg"
     },
     {
       "name": "Jung Ji-hyun",
       "short_description": "Lutador de luta olímpica",
+      "short_description_en": "Wrestler",
+      "short_description_es": "Luchador de lucha olímpica",
       "long_description": "Lutador de luta olímpica. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Wrestler. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Luchador de lucha olímpica. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125504/photo/660806f1713e1.jpg"
     },
     {
       "name": "Jung You-in",
       "short_description": "Nadadora",
+      "short_description_en": "Swimmer",
+      "short_description_es": "Nadadora",
       "long_description": "Nadadora. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Swimmer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Nadadora. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125106/photo/65fa356a51e3e.jpg"
     },
     {
       "name": "Shin Soo-ji",
       "short_description": "Ginasta rítmica",
+      "short_description_en": "Rhythmic gymnast",
+      "short_description_es": "Gimnasta rítmica",
       "long_description": "Ginasta rítmica. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rhythmic gymnast. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Gimnasta rítmica. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8043762/photo/65fa35c180792.jpg"
     },
     {
       "name": "Lee Won-hee",
       "short_description": "Judoca",
+      "short_description_en": "Judoka",
+      "short_description_es": "Judoca",
       "long_description": "Judoca. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Judoka. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Judoca. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9120579/photo/65fa365837adf.jpg"
     },
     {
       "name": "Park Seung-hi",
       "short_description": "Patinadora de velocidade (short track)",
+      "short_description_en": "Short-track speed skater",
+      "short_description_es": "Patinadora de velocidad (short track)",
       "long_description": "Patinadora de velocidade (short track). Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Short-track speed skater. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Patinadora de velocidad (short track). Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125515/photo/6608a5d031793.jpg"
     },
     {
       "name": "Mo Tae-bum",
       "short_description": "Patinador de velocidade",
+      "short_description_en": "Speed skater",
+      "short_description_es": "Patinador de velocidad",
       "long_description": "Patinador de velocidade. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Speed skater. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Patinador de velocidad. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125539/photo/6609746f58883.jpg"
     },
     {
       "name": "Andre Jin",
       "short_description": "Jogador de rúgbi",
+      "short_description_en": "Rugby player",
+      "short_description_es": "Jugador de rugby",
       "long_description": "Jogador de rúgbi. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rugby player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de rugby. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125506/photo/66080b905af30.jpg"
     },
     {
       "name": "Kim Do-hyeon",
       "short_description": "Boxeador",
+      "short_description_en": "Boxer",
+      "short_description_es": "Boxeador",
       "long_description": "Boxeador. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Boxer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Boxeador. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125113/photo/65fa3e22f1ac0.jpg"
     },
     {
       "name": "Kim Dong-hyun (bobsled)",
       "short_description": "Atleta de bobsled",
+      "short_description_en": "Bobsleigh athlete",
+      "short_description_es": "Atleta de bobsleigh",
       "long_description": "Atleta de bobsled. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bobsleigh athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de bobsleigh. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Jee-hyuk",
       "short_description": "Remador",
+      "short_description_en": "Rower",
+      "short_description_es": "Remero",
       "long_description": "Remador. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rower. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Remero. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125507/photo/66080d51e0d8c.jpg"
     },
     {
       "name": "Kim Hyeong-kyu",
       "short_description": "Boxeador",
+      "short_description_en": "Boxer",
+      "short_description_es": "Boxeador",
       "long_description": "Boxeador. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Boxer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Boxeador. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125115/photo/65fa3e9b4579f.jpg"
     },
     {
       "name": "Kim Hye-bin",
       "short_description": "Atleta de wushu sanda",
+      "short_description_en": "Wushu sanda athlete",
+      "short_description_es": "Atleta de wushu sanda",
       "long_description": "Atleta de wushu sanda. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Wushu sanda athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de wushu sanda. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kang Min-su",
       "short_description": "Escalador esportivo",
+      "short_description_en": "Sport climber",
+      "short_description_es": "Escalador deportivo",
       "long_description": "Escalador esportivo. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Sport climber. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Escalador deportivo. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125542/photo/660977f991369.jpg"
     },
     {
       "name": "Park Da-sol",
       "short_description": "Judoca",
+      "short_description_en": "Judoka",
+      "short_description_es": "Judoca",
       "long_description": "Judoca. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Judoka. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Judoca. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125544/photo/660979a4a6208.jpg"
     },
     {
       "name": "Park Yeon-su",
       "short_description": "Atleta de powerlifting",
+      "short_description_en": "Powerlifting athlete",
+      "short_description_es": "Atleta de powerlifting",
       "long_description": "Atleta de powerlifting. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Powerlifting athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de powerlifting. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Park Hee-jun",
       "short_description": "Carateca",
+      "short_description_en": "Karateka",
+      "short_description_es": "Karateca",
       "long_description": "Carateca. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Karateka. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Karateca. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125547/photo/66097c0f15232.jpg"
     },
     {
       "name": "Seo Young-woo",
       "short_description": "Atleta de bobsled",
+      "short_description_en": "Bobsleigh athlete",
+      "short_description_es": "Atleta de bobsleigh",
       "long_description": "Atleta de bobsled. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Bobsleigh athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de bobsleigh. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125552/photo/66099472e6ba7.jpg"
     },
     {
       "name": "Kang Young-seo",
       "short_description": "Esquiador alpino",
+      "short_description_en": "Alpine skier",
+      "short_description_es": "Esquiador alpino",
       "long_description": "Esquiador alpino. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Alpine skier. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Esquiador alpino. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125553/photo/660996bb59247.jpg"
     },
     {
       "name": "Eom Dae-hyun",
       "short_description": "Atleta de parkour",
+      "short_description_en": "Parkour athlete",
+      "short_description_es": "Atleta de parkour",
       "long_description": "Atleta de parkour. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Parkour athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de parkour. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125554/photo/660997ec66109.jpg"
     },
     {
       "name": "Lee Ye-joo",
       "short_description": "Atleta de kurash",
+      "short_description_en": "Kurash athlete",
+      "short_description_es": "Atleta de kurash",
       "long_description": "Atleta de kurash. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Kurash athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de kurash. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125555/photo/660998de5effb.jpg"
     },
     {
       "name": "Lee Jang-kun",
       "short_description": "Atleta de kabaddi",
+      "short_description_en": "Kabaddi athlete",
+      "short_description_es": "Atleta de kabaddi",
       "long_description": "Atleta de kabaddi. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Kabaddi athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de kabaddi. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125556/photo/66099b2f2fce8.jpg"
     },
     {
       "name": "Chang Yong-heung",
       "short_description": "Jogador de rúgbi",
+      "short_description_en": "Rugby player",
+      "short_description_es": "Jugador de rugby",
       "long_description": "Jogador de rúgbi. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rugby player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de rugby. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125583/photo/660ac83e03e4f.jpg"
     },
     {
       "name": "Lee Hyun-jeong",
       "short_description": "Professora",
+      "short_description_en": "Teacher",
+      "short_description_es": "Profesora",
       "long_description": "Professora. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Teacher. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Profesora. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Jo Ha-rang",
       "short_description": "Jogadora de handebol",
+      "short_description_en": "Handball player",
+      "short_description_es": "Jugadora de balonmano",
       "long_description": "Jogadora de handebol. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Handball player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugadora de balonmano. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125586/photo/660accded9384.jpg"
     },
     {
       "name": "Joo Min-kyung",
       "short_description": "Atleta de queda de braço",
+      "short_description_en": "Arm wrestler",
+      "short_description_es": "Atleta de pulso",
       "long_description": "Atleta de queda de braço. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Arm wrestler. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de pulso. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Choi Won-jae",
       "short_description": "Atleta de cheerleading",
+      "short_description_en": "Cheerleading athlete",
+      "short_description_es": "Atleta de cheerleading",
       "long_description": "Atleta de cheerleading. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Cheerleading athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de cheerleading. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Heo Kyung-hee",
       "short_description": "Jogador de rúgbi",
+      "short_description_en": "Rugby player",
+      "short_description_es": "Jugador de rugby",
       "long_description": "Jogador de rúgbi. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Rugby player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de rugby. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Hwang Choong-won",
       "short_description": "Atleta profissional de CrossFit",
+      "short_description_en": "Professional CrossFit athlete",
+      "short_description_es": "Atleta profesional de CrossFit",
       "long_description": "Atleta profissional de CrossFit. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Professional CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta profesional de CrossFit. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125517/photo/6608aa545aed4.jpg"
     },
     {
       "name": "Lee Hyun-jin",
       "short_description": "Ator",
+      "short_description_en": "Actor",
+      "short_description_es": "Actor",
       "long_description": "Ator. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Actor. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Ko Hyo-joo",
       "short_description": "Skatista",
+      "short_description_en": "Skateboarder",
+      "short_description_es": "Skater",
       "long_description": "Skatista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Skateboarder. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Skater. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Hong Da-eun",
       "short_description": "Arborista",
+      "short_description_en": "Arborist",
+      "short_description_es": "Arborista",
       "long_description": "Arborista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Arborist. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Arborista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Power Who Yami",
       "short_description": "Cosplayer",
+      "short_description_en": "Cosplayer",
+      "short_description_es": "Cosplayer",
       "long_description": "Cosplayer. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Cosplayer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Cosplayer. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Ki-hyuk",
       "short_description": "Locutor",
+      "short_description_en": "Announcer",
+      "short_description_es": "Locutor",
       "long_description": "Locutor. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Announcer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Locutor. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Amugae",
       "short_description": "YouTuber",
+      "short_description_en": "YouTuber",
+      "short_description_es": "YouTuber",
       "long_description": "YouTuber. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "YouTuber. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "YouTuber. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Ahn Sung-hwan",
       "short_description": "Empresário do ramo de alimentação",
+      "short_description_en": "Food business owner",
+      "short_description_es": "Empresario del sector de la alimentación",
       "long_description": "Empresário do ramo de alimentação. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Food business owner. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Empresario del sector de la alimentación. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Sim Sung-eon",
       "short_description": "Enfermeiro",
+      "short_description_en": "Nurse",
+      "short_description_es": "Enfermero",
       "long_description": "Enfermeiro. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Nurse. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Enfermero. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Son Yeong-seok",
       "short_description": "Funcionário de escritório",
+      "short_description_en": "Office worker",
+      "short_description_es": "Oficinista",
       "long_description": "Funcionário de escritório. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Office worker. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Oficinista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Wi Sung-oh",
       "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
       "long_description": "Personal trainer. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Personal trainer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125518/photo/6608abc04e5f6.jpg"
     },
     {
       "name": "Yoon Han-jin",
       "short_description": "Universitário de educação física",
+      "short_description_en": "Physical education university student",
+      "short_description_es": "Universitario de educación física",
       "long_description": "Universitário de educação física. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Physical education university student. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Universitario de educación física. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Jang Yoon-sung",
       "short_description": "Empresário do ramo de alimentação",
+      "short_description_en": "Food business owner",
+      "short_description_es": "Empresario del sector de la alimentación",
       "long_description": "Empresário do ramo de alimentação. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Food business owner. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Empresario del sector de la alimentación. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Jeon Hee-jeong",
       "short_description": "Dublê",
+      "short_description_en": "Stunt performer",
+      "short_description_es": "Doble de acción",
       "long_description": "Dublê. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Stunt performer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Doble de acción. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Jo Han",
       "short_description": "Universitário de esporte e lazer",
+      "short_description_en": "Sport and leisure university student",
+      "short_description_es": "Universitario de deporte y ocio",
       "long_description": "Universitário de esporte e lazer. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Sport and leisure university student. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Universitario de deporte y ocio. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Ju Sung-min",
       "short_description": "Médico de medicina coreana",
+      "short_description_en": "Korean medicine doctor",
+      "short_description_es": "Médico de medicina coreana",
       "long_description": "Médico de medicina coreana. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Korean medicine doctor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Médico de medicina coreana. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Juyang",
       "short_description": "Empresário do ramo de vestuário",
+      "short_description_en": "Clothing business owner",
+      "short_description_es": "Empresario del sector de la ropa",
       "long_description": "Empresário do ramo de vestuário. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Clothing business owner. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Empresario del sector de la ropa. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Hee-hyun",
       "short_description": "Bailarino",
+      "short_description_en": "Ballet dancer",
+      "short_description_es": "Bailarín",
       "long_description": "Bailarino. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ballet dancer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Bong-yun",
       "short_description": "Carpinteiro",
+      "short_description_en": "Carpenter",
+      "short_description_es": "Carpintero",
       "long_description": "Carpinteiro. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Carpenter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Carpintero. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kang Ji-kun",
       "short_description": "Carregador de montanha (jige)",
+      "short_description_en": "Mountain porter (jige)",
+      "short_description_es": "Porteador de montaña (jige)",
       "long_description": "Carregador de montanha (jige). Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Mountain porter (jige). One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Porteador de montaña (jige). Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Park Ha-yan",
       "short_description": "Jogadora de handebol",
+      "short_description_en": "Handball player",
+      "short_description_es": "Jugadora de balonmano",
       "long_description": "Jogadora de handebol. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Handball player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugadora de balonmano. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125519/photo/6608ad35ca519.jpg"
     },
     {
       "name": "Chong Te-se",
       "short_description": "Jogador de futebol",
+      "short_description_en": "Football player",
+      "short_description_es": "Futbolista",
       "long_description": "Jogador de futebol. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Football player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Futbolista. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8043781/photo/6608b08b4de2a.jpg"
     },
     {
       "name": "Kim Ji-eun",
       "short_description": "Atleta de atletismo",
+      "short_description_en": "Track and field athlete",
+      "short_description_es": "Atleta de atletismo",
       "long_description": "Atleta de atletismo. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Track and field athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de atletismo. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Hwang Chan-seob",
       "short_description": "Atleta de ssireum",
+      "short_description_en": "Ssireum athlete",
+      "short_description_es": "Atleta de ssireum",
       "long_description": "Atleta de ssireum. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ssireum athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de ssireum. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Dam-bi",
       "short_description": "Halterofilista",
+      "short_description_en": "Weightlifter",
+      "short_description_es": "Halterófilo",
       "long_description": "Halterofilista. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Weightlifter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Halterófilo. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125520/photo/6608b1bf734ac.jpg"
     },
     {
       "name": "Go Min-jung",
       "short_description": "Atleta profissional de CrossFit",
+      "short_description_en": "Professional CrossFit athlete",
+      "short_description_es": "Atleta profesional de CrossFit",
       "long_description": "Atleta profissional de CrossFit. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Professional CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta profesional de CrossFit. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Yeong-chan",
       "short_description": "Atleta de taekkyon",
+      "short_description_en": "Taekkyon athlete",
+      "short_description_es": "Atleta de taekkyon",
       "long_description": "Atleta de taekkyon. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Taekkyon athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de taekkyon. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Ryu Si-hyun",
       "short_description": "Atleta de street lifting",
+      "short_description_en": "Street lifting athlete",
+      "short_description_es": "Atleta de street lifting",
       "long_description": "Atleta de street lifting. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Street lifting athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de street lifting. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Amber Yang",
       "short_description": "Atleta profissional de CrossFit",
+      "short_description_en": "Professional CrossFit athlete",
+      "short_description_es": "Atleta profesional de CrossFit",
       "long_description": "Atleta profissional de CrossFit. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Professional CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta profesional de CrossFit. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125521/photo/6608b2cc7e4b6.jpg"
     },
     {
       "name": "Lee Jun-ha",
       "short_description": "Jogador de futebol americano",
+      "short_description_en": "American football player",
+      "short_description_es": "Jugador de fútbol americano",
       "long_description": "Jogador de futebol americano. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "American football player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugador de fútbol americano. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Im Su-jeong",
       "short_description": "Atleta de ssireum",
+      "short_description_en": "Ssireum athlete",
+      "short_description_es": "Atleta de ssireum",
       "long_description": "Atleta de ssireum. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Ssireum athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de ssireum. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Kim Min-ho",
       "short_description": "Lutador de luta livre profissional",
+      "short_description_en": "Professional wrestler",
+      "short_description_es": "Luchador profesional",
       "long_description": "Lutador de luta livre profissional. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Professional wrestler. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Luchador profesional. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Jang Jun-hyuk",
       "short_description": "Lutador de luta olímpica",
+      "short_description_en": "Wrestler",
+      "short_description_es": "Luchador de lucha olímpica",
       "long_description": "Lutador de luta olímpica. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Wrestler. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Luchador de lucha olímpica. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Choi Soo-in",
       "short_description": "Lutadora de jiu-jítsu",
+      "short_description_en": "Jiu-jitsu fighter",
+      "short_description_es": "Luchadora de jiu-jitsu",
       "long_description": "Lutadora de jiu-jítsu. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Jiu-jitsu fighter. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Luchadora de jiu-jitsu. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Hong Hyeon-jun",
       "short_description": "Golfista de long drive",
+      "short_description_en": "Long drive golfer",
+      "short_description_es": "Golfista de long drive",
       "long_description": "Golfista de long drive. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Long drive golfer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Golfista de long drive. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Ha Moo-kyung",
       "short_description": "Jogadora de handebol",
+      "short_description_en": "Handball player",
+      "short_description_es": "Jugadora de balonmano",
       "long_description": "Jogadora de handebol. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Handball player. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Jugadora de balonmano. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Lee Jae-yoon",
       "short_description": "Ator canadense",
+      "short_description_en": "Canadian actor",
+      "short_description_es": "Actor canadiense",
       "long_description": "Ator canadense. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Canadian actor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Actor canadiense. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7864127/photo/65f9fdba9fe3c.jpg"
     },
     {
       "name": "Kang So-yeon",
       "short_description": "Personalidade de TV",
+      "short_description_en": "TV personality",
+      "short_description_es": "Personalidad de la televisión",
       "long_description": "Personalidade de TV. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "TV personality. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Personalidad de la televisión. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9087539/photo/65f9fe6e03515.jpg"
     },
     {
       "name": "Amotti",
       "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
       "long_description": "Atleta de CrossFit. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125102/photo/65fa343abd218.jpg"
     },
     {
       "name": "Knucks",
       "short_description": "Dançarino",
+      "short_description_en": "Dancer",
+      "short_description_es": "Bailarín",
       "long_description": "Dançarino. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Dancer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125111/photo/65fa3b9300608.jpg"
     },
     {
       "name": "Kwon Ga-young",
       "short_description": "Modelo fitness",
+      "short_description_en": "Fitness model",
+      "short_description_es": "Modelo fitness",
       "long_description": "Modelo fitness. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness model. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Modelo fitness. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125590/photo/660b277b712c5.jpg"
     },
     {
       "name": "Lee Jang-jun",
       "short_description": "Cantor e rapper do grupo de K-pop Golden Child",
+      "short_description_en": "Singer and rapper in K-pop group Golden Child",
+      "short_description_es": "Cantante y rapero del grupo de K-pop Golden Child",
       "long_description": "Cantor e rapper do grupo de K-pop Golden Child. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Singer and rapper in K-pop group Golden Child. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Cantante y rapero del grupo de K-pop Golden Child. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7901590/photo/65fa0025a45d6.jpg"
     },
     {
       "name": "Park Kwang-jae",
       "short_description": "Ator",
+      "short_description_en": "Actor",
+      "short_description_es": "Actor",
       "long_description": "Ator. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Actor. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Lee Kyu-ho",
       "short_description": "Ator",
+      "short_description_en": "Actor",
+      "short_description_es": "Actor",
       "long_description": "Ator. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Actor. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7943987/photo/6608bd28b7c92.jpg"
     },
     {
       "name": "GPT",
       "short_description": "YouTuber",
+      "short_description_en": "YouTuber",
+      "short_description_es": "YouTuber",
       "long_description": "YouTuber. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "YouTuber. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "YouTuber. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125588/photo/660b26030f9d9.jpg"
     },
     {
       "name": "Noh Sung-yul",
       "short_description": "Atleta de tricking",
+      "short_description_en": "Tricking athlete",
+      "short_description_es": "Atleta de tricking",
       "long_description": "Atleta de tricking. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Tricking athlete. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Atleta de tricking. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Lee Ho-yeon",
       "short_description": "Modelo",
+      "short_description_en": "Model",
+      "short_description_es": "Modelo",
       "long_description": "Modelo. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Model. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Modelo. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125110/photo/65fa3bd9cfc0a.jpg"
     },
     {
       "name": "Justin Harvey",
       "short_description": "Ator",
+      "short_description_en": "Actor",
+      "short_description_es": "Actor",
       "long_description": "Ator. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Actor. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Actor. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125103/photo/65fa34b79bb02.jpg"
     },
     {
       "name": "Jeon Jong-hyeok",
       "short_description": "Cantor",
+      "short_description_en": "Singer",
+      "short_description_es": "Cantante",
       "long_description": "Cantor. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Singer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Cantante. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125587/photo/660b23ed4d452.jpg"
     },
     {
       "name": "Jung Dae-jin",
       "short_description": "Modelo esportivo",
+      "short_description_en": "Sports model",
+      "short_description_es": "Modelo deportivo",
       "long_description": "Modelo esportivo. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Sports model. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Modelo deportivo. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125527/photo/6608c9bee83dd.jpg"
     },
     {
       "name": "Kang Seung-min",
       "short_description": "YouTuber",
+      "short_description_en": "YouTuber",
+      "short_description_es": "YouTuber",
       "long_description": "YouTuber. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "YouTuber. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "YouTuber. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125526/photo/6608c8751dc4b.jpg"
     },
     {
       "name": "Kim Woo-joo",
       "short_description": "Modelo de moda",
+      "short_description_en": "Fashion model",
+      "short_description_es": "Modelo de moda",
       "long_description": "Modelo de moda. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fashion model. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Modelo de moda. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": null
     },
     {
       "name": "Emmanuel",
       "short_description": "Modelo fitness",
+      "short_description_en": "Fitness model",
+      "short_description_es": "Modelo fitness",
       "long_description": "Modelo fitness. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Fitness model. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Modelo fitness. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125522/photo/6608c135dac62.jpg"
     },
     {
       "name": "No Seung-Hyuk",
       "short_description": "Dançarino",
+      "short_description_en": "Dancer",
+      "short_description_es": "Bailarín",
       "long_description": "Dançarino. Um dos cem participantes que chegam ao Physical: 100 Underground dispostos a provar que têm o corpo mais forte.",
+      "long_description_en": "Dancer. One of the hundred contestants who arrive at Physical: 100 Underground ready to prove they have the strongest body.",
+      "long_description_es": "Bailarín. Uno de los cien participantes que llegan a Physical: 100 Underground dispuestos a demostrar que tienen el cuerpo más fuerte.",
       "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125523/photo/6608c55bac92e.jpg"
     }
   ],
