@@ -172,4 +172,15 @@
   document.querySelectorAll("select[data-autosubmit]").forEach((s) => {
     s.addEventListener("change", () => s.form.submit());
   });
+
+  // ---------- imagens externas quebradas ----------
+  // Foto quebrada: some a <img> e ficam as iniciais. Capa quebrada: some o elemento inteiro.
+  document.addEventListener("error", (ev) => {
+    const t = ev.target;
+    if (t instanceof HTMLImageElement && t.matches("img[data-img-fallback]")) t.remove();
+  }, true);
+  // Imagens que falharam antes deste script carregar.
+  document.querySelectorAll("img[data-img-fallback]").forEach((img) => {
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) img.remove();
+  });
 })();

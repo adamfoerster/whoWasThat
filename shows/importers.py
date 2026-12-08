@@ -2,7 +2,7 @@
 
 Formato (ver docs/import_format.md):
 {
-  "show": {"name": "...", "slug": "opcional", "description": "...", "year": 2024},
+  "show": {"name": "...", "slug": "opcional", "description": "...", "year": 2024, "cover_url": "https://... (opcional)"},
   "participants": [
     {"name": "...", "short_description": "...", "long_description": "...", "photo_url": "https://... (opcional)"}
   ],
@@ -12,21 +12,20 @@ Formato (ver docs/import_format.md):
 }
 
 A importação é idempotente: show por slug, episódio por número e participante por nome.
+As imagens são URLs externas (https, até 500 caracteres) gravadas como estão — nada é baixado.
+Na reimportação, uma URL não vazia substitui a atual; null/""/ausente mantém a atual.
 """
 
 import datetime
-import urllib.request
 from dataclasses import dataclass, field
-from urllib.parse import urlparse
+from django.core.exceptions import ValidationError
 
-from django.core.files.base import ContentFile
 from django.db import transaction
 from django.utils.text import slugify
 
-from .models import Episode, Participant, RealityShow
+from .models import HTTPS_ONLY, Episode, Participant, RealityShow
 
-MAX_PHOTO_BYTES = 5 * 1024 * 1024
-PHOTO_TIMEOUT = 10
+MAX_URL_LENGTH = 500
 
 
 class ShowImportError(ValueError):
@@ -39,14 +38,14 @@ class ImportResult:
     created: bool
     episodes: int = 0
     participants: int = 0
-    photos: int = 0
+    images: int = 0
     warnings: list = field(default_factory=list)
 
     def summary(self):
         verb = "criado" if self.created else "atualizado"
         text = (
             f"{self.show.name} {verb}: {self.episodes} episódios, "
-            f"{self.participants} participantes, {self.photos} fotos baixadas."
+            f"{self.participants} participantes, {self.images} imagens."
         )
         if self.warnings:
             text += " Avisos: " + "; ".join(self.warnings)
@@ -56,6 +55,22 @@ class ImportResult:
 def _text(value, limit=None):
     value = "" if value is None else str(value).strip()
     return value[:limit] if limit else value
+
+
+def _check_image_url(value, label, errors):
+    """URL de imagem opcional: se vier, precisa ser https com host e caber em 500 caracteres."""
+    if value is None or value == "":
+        return
+    if not isinstance(value, str):
+        errors.append(f"{label} precisa ser uma URL https.")
+        return
+    try:
+        HTTPS_ONLY(value.strip())
+    except ValidationError:
+        errors.append(f"{label} precisa ser uma URL https.")
+        return
+    if len(value.strip()) > MAX_URL_LENGTH:
+        errors.append(f"{label} passa de {MAX_URL_LENGTH} caracteres.")
 
 
 def validate(data):
@@ -69,6 +84,8 @@ def validate(data):
         errors.append("'show.name' é obrigatório.")
     elif show.get("year") not in (None, "") and not str(show.get("year")).isdigit():
         errors.append("'show.year' precisa ser um número.")
+    if isinstance(show, dict):
+        _check_image_url(show.get("cover_url"), "'show.cover_url'", errors)
 
     participants = data.get("participants")
     names = set()
@@ -82,6 +99,8 @@ def validate(data):
         elif name in names:
             errors.append(f"participants[{i}]: nome repetido '{name}'.")
         names.add(name)
+        if isinstance(p, dict):
+            _check_image_url(p.get("photo_url"), f"participants[{i}]: 'photo_url'", errors)
 
     episodes = data.get("episodes")
     numbers = set()
@@ -120,25 +139,8 @@ def validate(data):
     return errors
 
 
-def _download_photo(url):
-    """Baixa uma imagem http(s) pequena. Devolve (nome, bytes) ou levanta ValueError."""
-    parsed = urlparse(url)
-    if parsed.scheme not in ("http", "https"):
-        raise ValueError("URL precisa ser http(s)")
-    request = urllib.request.Request(url, headers={"User-Agent": "whoWasThat-importer/1.0"})
-    with urllib.request.urlopen(request, timeout=PHOTO_TIMEOUT) as resp:
-        content_type = resp.headers.get("Content-Type", "")
-        if not content_type.startswith("image/"):
-            raise ValueError(f"não é imagem ({content_type or 'sem tipo'})")
-        body = resp.read(MAX_PHOTO_BYTES + 1)
-    if len(body) > MAX_PHOTO_BYTES:
-        raise ValueError("imagem maior que 5 MB")
-    extension = content_type.split("/")[-1].split(";")[0].replace("jpeg", "jpg") or "jpg"
-    return f"photo.{extension}", body
-
-
 @transaction.atomic
-def import_show(data, download_photos=True, fetch=_download_photo):
+def import_show(data, with_images=True):
     """Cria ou atualiza o show descrito em `data`. Levanta ShowImportError se o JSON for inválido."""
     errors = validate(data)
     if errors:
@@ -148,15 +150,18 @@ def import_show(data, download_photos=True, fetch=_download_photo):
     name = _text(show_data["name"], 150)
     slug = slugify(show_data.get("slug") or name)[:50]
     year = show_data.get("year")
-    show, created = RealityShow.objects.update_or_create(
-        slug=slug,
-        defaults={
-            "name": name,
-            "description": _text(show_data.get("description")),
-            "year": int(year) if year not in (None, "") else None,
-        },
-    )
+    show_defaults = {
+        "name": name,
+        "description": _text(show_data.get("description")),
+        "year": int(year) if year not in (None, "") else None,
+    }
+    cover_url = _text(show_data.get("cover_url")) if with_images else ""
+    if cover_url:
+        show_defaults["cover_url"] = cover_url
+    show, created = RealityShow.objects.update_or_create(slug=slug, defaults=show_defaults)
     result = ImportResult(show=show, created=created)
+    if cover_url:
+        result.images += 1
 
     episodes = {}
     eliminated_in = {}
@@ -177,23 +182,15 @@ def import_show(data, download_photos=True, fetch=_download_photo):
 
     for p in data["participants"]:
         person_name = _text(p["name"], 150)
-        participant, _ = Participant.objects.update_or_create(
-            show=show,
-            name=person_name,
-            defaults={
-                "short_description": _text(p.get("short_description"), 200),
-                "long_description": _text(p.get("long_description")),
-                "eliminated_in": eliminated_in.get(person_name),
-            },
-        )
+        defaults = {
+            "short_description": _text(p.get("short_description"), 200),
+            "long_description": _text(p.get("long_description")),
+            "eliminated_in": eliminated_in.get(person_name),
+        }
+        photo_url = _text(p.get("photo_url")) if with_images else ""
+        if photo_url:
+            defaults["photo_url"] = photo_url
+            result.images += 1
+        Participant.objects.update_or_create(show=show, name=person_name, defaults=defaults)
         result.participants += 1
-        url = _text(p.get("photo_url"))
-        if download_photos and url and not participant.photo:
-            try:
-                filename, body = fetch(url)
-            except Exception as exc:  # foto é opcional: não derruba a importação
-                result.warnings.append(f"foto de {person_name}: {exc}")
-            else:
-                participant.photo.save(f"{slugify(person_name)}-{filename}", ContentFile(body), save=True)
-                result.photos += 1
     return result

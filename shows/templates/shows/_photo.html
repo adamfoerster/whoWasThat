@@ -1,1 +1,1 @@
-<span class="person__photo tint-{{ p.tint }}">{% if p.photo %}<img src="{{ p.photo.url }}" alt="">{% else %}{{ p.initials }}{% endif %}</span>
+<span class="person__photo tint-{{ p.tint }}">{{ p.initials }}{% if p.photo_src %}<img src="{{ p.photo_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}</span>

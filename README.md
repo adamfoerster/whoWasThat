@@ -3,10 +3,10 @@
 Django app for keeping track of reality show contestants episode by episode, spoiler-free.
 
 ## Features
-- **Admin** (`/admin`): manage reality shows, episodes and contestants (photo, name, short and long description, episode they were eliminated in).
+- **Admin** (`/admin`): manage reality shows, episodes and contestants (photo, name, short and long description, episode they were eliminated in). Show covers and contestant photos are **external image URLs** (`cover_url`, `photo_url`), hot-linked by the browser with `referrerpolicy="no-referrer"`; uploaded files remain as a fallback when no URL is set, and a broken image falls back to the initials.
 - **Public**: list of shows → contestants for the episode + list of episodes. Moving past the episode already watched asks for confirmation (spoilers); going back doesn't ask.
 - **Progress** = the episode the user is on (going back lowers it). Saved in `localStorage` (`wwt_progress`); when logged in, also on the account (`UserShowProgress`). On login, what was watched in the browser is copied to the account (shows the account already follows keep the account's progress).
-- **JSON import**: admin → Reality shows → *Import JSON*, or `python manage.py import_show file.json`. Format in [docs/import_format.md](docs/import_format.md); prompt for generating the JSON from IMDb in [docs/imdb_scrape_prompt.md](docs/imdb_scrape_prompt.md).
+- **JSON import**: admin → Reality shows → *Import JSON*, or `python manage.py import_show file.json`. Format in [docs/import_format.md](docs/import_format.md); prompt for generating the JSON from IMDb in [docs/imdb_scrape_prompt.md](docs/imdb_scrape_prompt.md). The importer stores image URLs and never downloads anything.
 - **Languages**: PT / EN / ES via Django i18n (`locale/`). After changing texts: `python manage.py makemessages -l pt_BR -l es --ignore=.venv` and `python manage.py compilemessages --ignore=.venv` (requires gettext).
 
 ## Setup
@@ -25,7 +25,7 @@ python manage.py test
 ```
 
 ## Architecture
-- `shows/models.py` — `RealityShow`, `Episode`, `Participant` (`eliminated_in` → `Episode`), `UserShowProgress`. `RealityShow.participants_at(ep)` lists everyone, with `is_out` for those already gone (someone eliminated in ep N shows as eliminated from N+1 onward, as in the design).
+- `shows/models.py` — `RealityShow`, `Episode`, `Participant` (`eliminated_in` → `Episode`), `UserShowProgress`. `RealityShow.cover_src` / `Participant.photo_src` pick URL, else uploaded file, else nothing. `RealityShow.participants_at(ep)` lists everyone, with `is_out` for those already gone (someone eliminated in ep N shows as eliminated from N+1 onward, as in the design).
 - `shows/views.py` — public pages and the progress API.
 - `shows/static/shows/js/progress.js` — spoiler modal, contestant modal, localStorage and sync (`POST /api/progress/` and `/api/progress/sync/`). The episode view doesn't save progress; the JS only saves after the user confirms, so a single path serves both anonymous and logged-in users. When an episode ahead of the progress is opened via URL, a script in `<head>` hides the content until confirmation.
 - `shows/static/shows/css/app.css` — design theme (color tokens in `:root`).

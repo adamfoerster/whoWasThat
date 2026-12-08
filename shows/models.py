@@ -1,7 +1,10 @@
 from django.conf import settings
 from django.core.exceptions import ValidationError
+from django.core.validators import URLValidator
 from django.db import models
 from django.urls import reverse
+
+HTTPS_ONLY = URLValidator(schemes=["https"])
 
 
 class RealityShow(models.Model):
@@ -10,6 +13,7 @@ class RealityShow(models.Model):
     description = models.TextField("descrição", blank=True)
     year = models.PositiveSmallIntegerField("ano", null=True, blank=True)
     cover_image = models.ImageField("capa", upload_to="shows/", blank=True)
+    cover_url = models.URLField("capa (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -22,6 +26,13 @@ class RealityShow(models.Model):
 
     def get_absolute_url(self):
         return reverse("shows:show_detail", args=[self.slug])
+
+    @property
+    def cover_src(self):
+        """URL externa da capa; senão o arquivo enviado; senão ""."""
+        if self.cover_url:
+            return self.cover_url
+        return self.cover_image.url if self.cover_image else ""
 
     def participants_at(self, episode):
         """Todos os participantes, com quem está no jogo em `episode` primeiro.
@@ -59,8 +70,9 @@ class Episode(models.Model):
 class Participant(models.Model):
     show = models.ForeignKey(RealityShow, on_delete=models.CASCADE, related_name="participants")
     name = models.CharField("nome", max_length=150)
-    # Opcional: sem foto, o card mostra as iniciais (e a importação pode não achar foto).
+    # Opcional: sem foto, o card mostra as iniciais. photo_url (externa) tem prioridade sobre o arquivo.
     photo = models.ImageField("foto", upload_to="participants/", blank=True)
+    photo_url = models.URLField("foto (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
     short_description = models.CharField("descrição curta", max_length=200)
     long_description = models.TextField("descrição longa")
     eliminated_in = models.ForeignKey(
@@ -86,6 +98,13 @@ class Participant(models.Model):
     def is_eliminated_at(self, episode):
         """Já estava fora do jogo quando `episode` começou?"""
         return self.eliminated_in is not None and self.eliminated_in.number < episode.number
+
+    @property
+    def photo_src(self):
+        """URL externa da foto; senão o arquivo enviado; senão ""."""
+        if self.photo_url:
+            return self.photo_url
+        return self.photo.url if self.photo else ""
 
     @property
     def initials(self):

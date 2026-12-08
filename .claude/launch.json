@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "local-sqlite",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "set PYTHONPATH=C:\\Users\\Adam\\AppData\\Local\\Temp\\claude\\s\\091135680355\\scratchpad\\localrun&& set DJANGO_SETTINGS_MODULE=local_sqlite_settings&& .venv\\Scripts\\python manage.py runserver 8010 --noreload"],
+      "port": 8010,
+      "autoPort": false
+    }
+  ]
+}

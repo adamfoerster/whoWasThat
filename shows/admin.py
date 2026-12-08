@@ -14,7 +14,9 @@ from .models import Episode, Participant, RealityShow, UserShowProgress
 class ImportShowForm(forms.Form):
     file = forms.FileField(label="Arquivo JSON", required=False)
     text = forms.CharField(label="…ou cole o JSON", widget=forms.Textarea(attrs={"rows": 12}), required=False)
-    download_photos = forms.BooleanField(label="Baixar fotos de photo_url", required=False, initial=True)
+    with_images = forms.BooleanField(
+        label="Gravar URLs de imagem (cover_url / photo_url)", required=False, initial=True
+    )
 
     def clean(self):
         cleaned = super().clean()
@@ -36,7 +38,7 @@ class EpisodeInline(admin.TabularInline):
 class ParticipantInline(admin.StackedInline):
     model = Participant
     extra = 0
-    fields = ["name", "photo", "short_description", "long_description", "eliminated_in"]
+    fields = ["name", "photo", "photo_url", "short_description", "long_description", "eliminated_in"]
 
     def formfield_for_foreignkey(self, db_field, request, **kwargs):
         # Limita "eliminado no episódio" aos episódios do show sendo editado.
@@ -48,10 +50,17 @@ class ParticipantInline(admin.StackedInline):
 
 @admin.register(RealityShow)
 class RealityShowAdmin(admin.ModelAdmin):
-    list_display = ["name", "slug", "created_at"]
+    list_display = ["cover_thumb", "name", "slug", "created_at"]
+    list_display_links = ["cover_thumb", "name"]
     search_fields = ["name"]
     prepopulated_fields = {"slug": ["name"]}
     inlines = [EpisodeInline, ParticipantInline]
+
+    @admin.display(description="capa")
+    def cover_thumb(self, obj):
+        if obj.cover_src:
+            return format_html('<img src="{}" alt="" referrerpolicy="no-referrer" style="height:40px;border-radius:4px">', obj.cover_src)
+        return "—"
 
     def get_urls(self):
         custom = [
@@ -65,7 +74,7 @@ class RealityShowAdmin(admin.ModelAdmin):
         form = ImportShowForm(request.POST or None, request.FILES or None)
         if request.method == "POST" and form.is_valid():
             try:
-                result = import_show(form.cleaned_data["data"], download_photos=form.cleaned_data["download_photos"])
+                result = import_show(form.cleaned_data["data"], with_images=form.cleaned_data["with_images"])
             except ShowImportError as exc:
                 for line in str(exc).splitlines():
                     form.add_error(None, line)
@@ -92,8 +101,8 @@ class ParticipantAdmin(admin.ModelAdmin):
 
     @admin.display(description="foto")
     def thumb(self, obj):
-        if obj.photo:
-            return format_html('<img src="{}" style="height:40px;border-radius:4px">', obj.photo.url)
+        if obj.photo_src:
+            return format_html('<img src="{}" alt="" referrerpolicy="no-referrer" style="height:40px;border-radius:4px">', obj.photo_src)
         return "—"
 
     def formfield_for_foreignkey(self, db_field, request, **kwargs):

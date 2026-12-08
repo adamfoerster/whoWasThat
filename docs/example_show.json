@@ -3,7 +3,8 @@
     "name": "Ilha Zero",
     "slug": "ilha-zero",
     "description": "Doze desconhecidos isolados numa ilha sem sinal. A cada episódio, um deixa o jogo.",
-    "year": 2026
+    "year": 2026,
+    "cover_url": null
   },
   "participants": [
     {"name": "Bruna Toledo", "short_description": "Bombeira, 29, Recife", "long_description": "Entrou dizendo que sabe acender fogo com qualquer coisa. Lidera as provas físicas.", "photo_url": null},

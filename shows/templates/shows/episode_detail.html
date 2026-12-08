@@ -20,6 +20,7 @@
 <div class="stack-md">
   <div class="stack">
     <a class="link-back" href="{% url 'shows:show_list' %}">← {% translate "All shows" %}</a>
+    {% if show.cover_src %}<img class="show-cover" src="{{ show.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
     <h1 class="title">{{ show.name }}</h1>
     <p class="muted" style="max-width: 720px">{{ show.description }}</p>
   </div>
