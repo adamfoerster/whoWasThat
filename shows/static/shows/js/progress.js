@@ -185,6 +185,15 @@
   document.querySelectorAll("select[data-autosubmit]").forEach((s) => {
     s.addEventListener("change", () => s.form.submit());
   });
+  // Em telas estreitas (mesmo breakpoint do app.css) o seletor mostra só a sigla.
+  const narrow = window.matchMedia("(max-width: 600px)");
+  const langOptions = document.querySelectorAll("#lang-select option[data-short]");
+  const applyLangLabels = () => langOptions.forEach((o) => {
+    if (!o.dataset.full) o.dataset.full = o.textContent;
+    o.textContent = narrow.matches ? o.dataset.short : o.dataset.full;
+  });
+  applyLangLabels();
+  narrow.addEventListener("change", applyLangLabels);
 
   // ---------- 5) Busca nas listas (filtra no navegador) ----------
   // O texto pesquisado vem pronto do servidor em data-search; ignora maiúsculas e acentos.

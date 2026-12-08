@@ -4,6 +4,11 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-08
+
+### Fixed
+- Header on phones fits on one row: on narrow screens the language selector shows only the language code (PT / EN / ES; full name kept for screen readers) and the "Progress saved in this browser" note is hidden. Desktop is unchanged.
+
 ## [0.4.0] - 2026-12-08
 
 ### Added

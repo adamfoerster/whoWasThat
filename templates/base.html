@@ -28,7 +28,7 @@
         <select id="lang-select" name="language" data-autosubmit>
           {% get_available_languages as LANGUAGES %}
           {% for code, name in LANGUAGES %}
-            <option value="{{ code }}"{% if code == LANG %} selected{% endif %}>{{ code|slice:":2"|upper }} · {{ name }}</option>
+            <option value="{{ code }}" data-short="{{ code|slice:":2"|upper }}" aria-label="{{ name }}"{% if code == LANG %} selected{% endif %}>{{ code|slice:":2"|upper }} · {{ name }}</option>
           {% endfor %}
         </select>
         <noscript><button class="btn btn--sm">OK</button></noscript>
@@ -42,7 +42,7 @@
           <button class="btn btn--sm">{% translate "Sign out" %}</button>
         </form>
       {% else %}
-        <span class="mono muted">{% translate "Progress saved in this browser" %}</span>
+        <span class="mono muted site-nav__note">{% translate "Progress saved in this browser" %}</span>
         <a class="btn btn--sm btn--primary" href="{% url 'login' %}">{% translate "Sign in" %}</a>
       {% endif %}
     </nav>
