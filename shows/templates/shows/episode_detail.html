@@ -57,9 +57,13 @@
       </div>
       <p class="muted small">{% blocktranslate with a=in_count o=out_count %}{{ a }} in the game this episode · {{ o }} already eliminated{% endblocktranslate %}</p>
 
-      <div class="grid grid--people">
+      {% if people %}
+      <label class="visually-hidden" for="people-search">{% translate "Search participants" %}</label>
+      <input class="search" type="search" id="people-search" data-search-input aria-controls="people-grid" placeholder="{% translate 'Search by name…' %}" autocomplete="off" hidden>
+      {% endif %}
+      <div class="grid grid--people" id="people-grid">
         {% for p in people %}
-          <a class="card person{% if p.is_out %} is-out{% endif %}" href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}" data-person="{{ p.pk }}">
+          <a class="card person{% if p.is_out %} is-out{% endif %}" href="{% url 'shows:participant_detail' p.pk %}?ep={{ episode.number }}" data-person="{{ p.pk }}" data-search="{{ p.name }}{% if p.short_description %} {{ p.short_description }}{% endif %}">
             {% include "shows/_photo.html" %}
             <span class="person__body">
               <span class="person__name">{{ p.name }}</span>
@@ -83,6 +87,7 @@
           </template>
         {% endfor %}
       </div>
+      {% if people %}<p class="muted" data-search-empty hidden>{% translate "No matches." %}</p>{% endif %}
     </section>
   </div>
 </div>

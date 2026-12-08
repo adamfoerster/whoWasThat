@@ -176,3 +176,9 @@ dialog::backdrop { background: #05070CD1; }
 .field .helptext, .field .helptext ul { color: var(--muted); font-size: 12px; line-height: 16px; margin: 0; padding-left: 16px; }
 .errorlist { margin: 0; padding: 0; list-style: none; color: var(--danger); font-size: 13px; }
 .participant-page { max-width: 520px; margin: 0 auto; }
+
+/* Busca nas listas */
+.search {
+  width: 100%; max-width: 420px; height: 40px; padding: 0 12px; background: var(--bg); border: 1px solid var(--border-strong); color: var(--text); font-size: 14px;
+}
+.search::placeholder { color: var(--muted); }

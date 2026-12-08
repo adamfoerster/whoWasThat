@@ -1,6 +1,7 @@
 {% load i18n %}<a class="card show-card" href="{{ show.get_absolute_url }}"
            data-show-link="{{ show.slug }}" data-show-url="{{ show.get_absolute_url }}"
-           data-show-name="{{ show.name }}" data-total="{{ show.episode_count }}">
+           data-show-name="{{ show.name }}" data-total="{{ show.episode_count }}"
+           data-search="{{ show.name }}{% if show.description %} {{ show.description }}{% endif %}">
           {% if show.cover_src %}<img class="show-card__cover" src="{{ show.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
           <span class="show-card__body">
           {% if season_label %}<span class="eyebrow eyebrow--accent">{% blocktranslate with number=show.season_number %}Season {{ number }}{% endblocktranslate %}</span>{% endif %}

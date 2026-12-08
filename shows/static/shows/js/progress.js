@@ -186,6 +186,25 @@
     s.addEventListener("change", () => s.form.submit());
   });
 
+  // ---------- 5) Busca nas listas (filtra no navegador) ----------
+  // O texto pesquisado vem pronto do servidor em data-search; ignora maiúsculas e acentos.
+  const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  document.querySelectorAll("input[data-search-input]").forEach((input) => {
+    const list = document.getElementById(input.getAttribute("aria-controls"));
+    if (!list) return;
+    const items = [...list.querySelectorAll(":scope > [data-search]")].map((el) => [el, fold(el.dataset.search)]);
+    const empty = list.parentElement.querySelector("[data-search-empty]");
+    const apply = () => {
+      const q = fold(input.value.trim());
+      let shown = 0;
+      items.forEach(([el, text]) => { const ok = !q || text.includes(q); el.hidden = !ok; if (ok) shown++; });
+      if (empty) empty.hidden = shown > 0;
+    };
+    input.hidden = false;
+    input.addEventListener("input", apply);
+    apply(); // o navegador pode restaurar o texto ao voltar
+  });
+
   // ---------- imagens externas quebradas ----------
   // Foto quebrada: some a <img> e ficam as iniciais. Capa quebrada: some o elemento inteiro.
   document.addEventListener("error", (ev) => {

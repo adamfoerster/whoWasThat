@@ -173,3 +173,21 @@ msgstr "Elige una temporada para ver quién sigue en el juego."
 #, python-format
 msgid "Season %(number)s"
 msgstr "Temporada %(number)s"
+
+#: shows/templates/shows/show_list.html
+msgid "Search shows"
+msgstr "Buscar programas"
+
+#: shows/templates/shows/episode_detail.html
+msgid "Search participants"
+msgstr "Buscar participantes"
+
+#: shows/templates/shows/episode_detail.html
+#: shows/templates/shows/show_list.html
+msgid "Search by name…"
+msgstr "Buscar por nombre…"
+
+#: shows/templates/shows/episode_detail.html
+#: shows/templates/shows/show_list.html
+msgid "No matches."
+msgstr "Sin resultados."

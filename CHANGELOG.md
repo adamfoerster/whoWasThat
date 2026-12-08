@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-08
+
+### Added
+- Search field on the home page (shows and series) and on the episode page (participants): filters the list in the browser as you type, ignoring case and accents. Matches names and short descriptions only, so it reveals nothing beyond what the episode already shows.
+- PT-BR and ES translations for the new strings.
+
 ## [0.2.0] - 2026-12-08
 
 ### Added

@@ -31,10 +31,13 @@
 
   <section class="stack">
     <h2 class="eyebrow">{% translate "All shows" %}</h2>
-    <div class="grid grid--shows">
+    {% if entries %}
+    <label class="visually-hidden" for="show-search">{% translate "Search shows" %}</label>
+    <input class="search" type="search" id="show-search" data-search-input aria-controls="show-grid" placeholder="{% translate 'Search by name…' %}" autocomplete="off" hidden>
+    <div class="grid grid--shows" id="show-grid">
       {% for entry in entries %}
         {% if entry.is_series %}
-        <a class="card show-card" href="{{ entry.get_absolute_url }}">
+        <a class="card show-card" href="{{ entry.get_absolute_url }}" data-search="{{ entry.name }}{% if entry.description %} {{ entry.description }}{% endif %}">
           {% if entry.cover_src %}<img class="show-card__cover" src="{{ entry.cover_src }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback>{% endif %}
           <span class="show-card__body">
           <span class="mono muted">{% if entry.year %}{{ entry.year }} · {% endif %}{{ entry.season_count }} {% translate "SEASONS" %}</span>
@@ -45,10 +48,12 @@
         {% else %}
         {% include "shows/_show_card.html" with show=entry %}
         {% endif %}
-      {% empty %}
-        <p class="muted">{% translate "No reality shows yet." %}</p>
       {% endfor %}
     </div>
+    <p class="muted" data-search-empty hidden>{% translate "No matches." %}</p>
+    {% else %}
+    <p class="muted">{% translate "No reality shows yet." %}</p>
+    {% endif %}
   </section>
 </div>
 {{ show_index|json_script:"show-index" }}
