@@ -2,7 +2,10 @@
 
 Formato (ver docs/import_format.md):
 {
-  "show": {"name": "...", "slug": "opcional", "description": "...", "year": 2024, "cover_url": "https://... (opcional)"},
+  "show": {"name": "...", "slug": "opcional", "description": "...", "year": 2024, "cover_url": "https://... (opcional)",
+           "series": {"name": "...", "slug": "opcional", "description": "...", "year": 2023, "cover_url": "https://..."}
+                     (opcional),
+           "season": 2 (inteiro >= 1; obrigatório quando há "series")},
   "participants": [
     {"name": "...", "short_description": "...", "long_description": "...", "photo_url": "https://... (opcional)"}
   ],
@@ -14,6 +17,7 @@ Formato (ver docs/import_format.md):
 A importação é idempotente: show por slug, episódio por número e participante por nome.
 As imagens são URLs externas (https, até 500 caracteres) gravadas como estão — nada é baixado.
 Na reimportação, uma URL não vazia substitui a atual; null/""/ausente mantém a atual.
+A série é criada/atualizada por slug; sem "series" na reimportação, o vínculo atual é mantido.
 """
 
 import datetime
@@ -23,7 +27,7 @@ from django.core.exceptions import ValidationError
 from django.db import transaction
 from django.utils.text import slugify
 
-from .models import HTTPS_ONLY, Episode, Participant, RealityShow
+from .models import HTTPS_ONLY, Episode, Participant, RealityShow, Series
 
 MAX_URL_LENGTH = 500
 
@@ -73,6 +77,39 @@ def _check_image_url(value, label, errors):
         errors.append(f"{label} passa de {MAX_URL_LENGTH} caracteres.")
 
 
+def _validate_series(show, errors):
+    series = show.get("series")
+    season = show.get("season")
+    if series is None:
+        if season is not None:
+            errors.append("'show.season' só pode ser usado junto com 'show.series'.")
+        return
+    if not isinstance(series, dict) or not _text(series.get("name")):
+        errors.append("'show.series.name' é obrigatório.")
+    else:
+        if series.get("year") not in (None, "") and not str(series.get("year")).isdigit():
+            errors.append("'show.series.year' precisa ser um número.")
+        _check_image_url(series.get("cover_url"), "'show.series.cover_url'", errors)
+        series_slug = slugify(series.get("slug") or _text(series.get("name")))[:50]
+        if not series_slug:
+            errors.append("'show.series.slug' ficou vazio: use letras ou números no nome ou no slug.")
+    if season is None:
+        errors.append("'show.season' é obrigatório quando há 'show.series'.")
+    elif isinstance(season, bool) or not isinstance(season, int) or season < 1:
+        errors.append("'show.season' precisa ser um inteiro >= 1.")
+    elif isinstance(series, dict) and _text(series.get("name")) and series_slug:
+        show_slug = slugify(show.get("slug") or _text(show.get("name")))[:50]
+        taken = (
+            RealityShow.objects.filter(series__slug=series_slug, season_number=season)
+            .exclude(slug=show_slug)
+            .first()
+        )
+        if taken:
+            errors.append(
+                f"'show.season': a temporada {season} já existe na série '{series_slug}' (show '{taken.slug}')."
+            )
+
+
 def validate(data):
     """Confere a estrutura e devolve a lista de erros (vazia se estiver ok)."""
     errors = []
@@ -85,7 +122,10 @@ def validate(data):
     elif show.get("year") not in (None, "") and not str(show.get("year")).isdigit():
         errors.append("'show.year' precisa ser um número.")
     if isinstance(show, dict):
+        if _text(show.get("name")) and not slugify(show.get("slug") or _text(show.get("name"))):
+            errors.append("'show.slug' ficou vazio: use letras ou números no nome ou no slug.")
         _check_image_url(show.get("cover_url"), "'show.cover_url'", errors)
+        _validate_series(show, errors)
 
     participants = data.get("participants")
     names = set()
@@ -158,8 +198,28 @@ def import_show(data, with_images=True):
     cover_url = _text(show_data.get("cover_url")) if with_images else ""
     if cover_url:
         show_defaults["cover_url"] = cover_url
+    series_images = 0
+    series_data = show_data.get("series")
+    if series_data is not None:
+        series_name = _text(series_data["name"], 150)
+        series_year = series_data.get("year")
+        series_defaults = {
+            "name": series_name,
+            "description": _text(series_data.get("description")),
+            "year": int(series_year) if series_year not in (None, "") else None,
+        }
+        series_cover = _text(series_data.get("cover_url")) if with_images else ""
+        if series_cover:
+            series_defaults["cover_url"] = series_cover
+            series_images = 1
+        series, _ = Series.objects.update_or_create(
+            slug=slugify(series_data.get("slug") or series_name)[:50], defaults=series_defaults
+        )
+        show_defaults["series"] = series
+        show_defaults["season_number"] = show_data["season"]
     show, created = RealityShow.objects.update_or_create(slug=slug, defaults=show_defaults)
     result = ImportResult(show=show, created=created)
+    result.images += series_images
     if cover_url:
         result.images += 1
 

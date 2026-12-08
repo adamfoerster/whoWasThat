@@ -156,3 +156,20 @@ msgstr "Salir"
 #: templates/base.html:43
 msgid "Progress saved in this browser"
 msgstr "Progreso guardado en este navegador"
+
+#: shows/templates/shows/show_list.html
+msgid "SEASONS"
+msgstr "TEMPORADAS"
+
+#: shows/templates/shows/series_detail.html
+msgid "Seasons"
+msgstr "Temporadas"
+
+#: shows/templates/shows/series_detail.html
+msgid "Pick a season to see who is still in the game."
+msgstr "Elige una temporada para ver quién sigue en el juego."
+
+#: shows/templates/shows/_show_card.html
+#, python-format
+msgid "Season %(number)s"
+msgstr "Temporada %(number)s"

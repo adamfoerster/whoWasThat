@@ -3,11 +3,11 @@ import json
 from django.contrib.auth.decorators import login_required
 from django.db.models import Count
 from django.http import HttpResponseBadRequest, JsonResponse
-from django.shortcuts import get_object_or_404, redirect
+from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
-from django.views.generic import DetailView, ListView, TemplateView
+from django.views.generic import DetailView, TemplateView
 
-from .models import Episode, Participant, RealityShow, UserShowProgress
+from .models import Episode, Participant, RealityShow, Series, UserShowProgress
 
 
 def progress_map_for(user):
@@ -18,27 +18,61 @@ def progress_map_for(user):
     return {p.show.slug: p.current_episode.number for p in qs}
 
 
-class ShowListView(ListView):
-    template_name = "shows/show_list.html"
-    context_object_name = "shows"
+def shows_with_counts():
+    return RealityShow.objects.annotate(
+        episode_count=Count("episodes", distinct=True),
+        participant_count=Count("participants", distinct=True),
+    )
 
-    def get_queryset(self):
-        return RealityShow.objects.annotate(
-            episode_count=Count("episodes", distinct=True),
-            participant_count=Count("participants", distinct=True),
-        )
+
+class ShowListView(TemplateView):
+    """Catálogo: shows avulsos, séries de 1 temporada (como o próprio show) e séries de 2+ temporadas."""
+
+    template_name = "shows/show_list.html"
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
         progress = progress_map_for(self.request.user)
+        shows = list(shows_with_counts())
         following = []
-        for show in ctx["shows"]:
+        by_series = {}
+        for show in shows:
             show.current = progress.get(show.slug)
             if show.current:
                 show.pct = round(100 * show.current / max(1, show.episode_count))
                 following.append(show)
+            by_series.setdefault(show.series_id, []).append(show)
+        entries = list(by_series.pop(None, []))
+        series_list = Series.objects.filter(pk__in=by_series.keys())
+        for series in series_list:
+            seasons = by_series[series.pk]
+            if len(seasons) == 1:
+                entries.append(seasons[0])
+            else:
+                series.is_series = True
+                series.season_count = len(seasons)
+                entries.append(series)
+        entries.sort(key=lambda e: e.name.casefold())
+        ctx["entries"] = entries
         ctx["following"] = following
+        ctx["show_index"] = {
+            s.slug: {"name": s.name, "url": s.get_absolute_url(), "total": s.episode_count} for s in shows
+        }
         return ctx
+
+
+def series_detail(request, slug):
+    """Seletor de temporadas; com uma só temporada vai direto ao show, sem nenhuma volta ao catálogo."""
+    series = get_object_or_404(Series, slug=slug)
+    seasons = list(shows_with_counts().filter(series=series).order_by("season_number", "name"))
+    if not seasons:
+        return redirect("shows:show_list")
+    if len(seasons) == 1:
+        return redirect(seasons[0])
+    progress = progress_map_for(request.user)
+    for season in seasons:
+        season.current = progress.get(season.slug)
+    return render(request, "shows/series_detail.html", {"series": series, "seasons": seasons})
 
 
 def show_detail(request, slug):
@@ -66,7 +100,7 @@ class EpisodeDetailView(TemplateView):
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
-        show = get_object_or_404(RealityShow, slug=kwargs["slug"])
+        show = get_object_or_404(RealityShow.objects.select_related("series"), slug=kwargs["slug"])
         episode = get_object_or_404(Episode, show=show, number=kwargs["number"])
         # O progresso não é gravado aqui: o JS primeiro confirma o aviso de spoiler
         # e então grava no localStorage e (se logado) via set_progress.
@@ -74,7 +108,11 @@ class EpisodeDetailView(TemplateView):
         people = show.participants_at(episode)
         out_count = sum(p.is_out for p in people)
         index = episodes.index(episode)
+        series_link = None
+        if show.series_id and show.series.seasons.count() > 1:
+            series_link = show.series
         ctx.update(
+            series_link=series_link,
             show=show,
             episode=episode,
             episodes=episodes,

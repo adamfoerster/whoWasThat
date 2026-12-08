@@ -8,7 +8,7 @@ from django.urls import path
 from django.utils.html import format_html
 
 from .importers import ShowImportError, import_show
-from .models import Episode, Participant, RealityShow, UserShowProgress
+from .models import Episode, Participant, RealityShow, Series, UserShowProgress
 
 
 class ImportShowForm(forms.Form):
@@ -48,19 +48,54 @@ class ParticipantInline(admin.StackedInline):
         return super().formfield_for_foreignkey(db_field, request, **kwargs)
 
 
-@admin.register(RealityShow)
-class RealityShowAdmin(admin.ModelAdmin):
+def _cover_thumb(obj):
+    if obj.cover_src:
+        return format_html('<img src="{}" alt="" referrerpolicy="no-referrer" style="height:40px;border-radius:4px">', obj.cover_src)
+    return "—"
+
+
+class SeasonInline(admin.TabularInline):
+    model = RealityShow
+    fk_name = "series"
+    fields = ["name", "season_number"]
+    readonly_fields = ["name", "season_number"]
+    ordering = ["season_number"]
+    extra = 0
+    can_delete = False
+    show_change_link = True
+    verbose_name = "temporada"
+    verbose_name_plural = "temporadas"
+
+    def has_add_permission(self, request, obj=None):
+        return False
+
+
+@admin.register(Series)
+class SeriesAdmin(admin.ModelAdmin):
     list_display = ["cover_thumb", "name", "slug", "created_at"]
     list_display_links = ["cover_thumb", "name"]
+    search_fields = ["name"]
+    prepopulated_fields = {"slug": ["name"]}
+    inlines = [SeasonInline]
+
+    @admin.display(description="capa")
+    def cover_thumb(self, obj):
+        return _cover_thumb(obj)
+
+
+@admin.register(RealityShow)
+class RealityShowAdmin(admin.ModelAdmin):
+    list_display = ["cover_thumb", "name", "slug", "series", "season_number", "created_at"]
+    list_display_links = ["cover_thumb", "name"]
+    list_filter = ["series"]
+    list_select_related = ["series"]
     search_fields = ["name"]
     prepopulated_fields = {"slug": ["name"]}
     inlines = [EpisodeInline, ParticipantInline]
 
     @admin.display(description="capa")
     def cover_thumb(self, obj):
-        if obj.cover_src:
-            return format_html('<img src="{}" alt="" referrerpolicy="no-referrer" style="height:40px;border-radius:4px">', obj.cover_src)
-        return "—"
+        return _cover_thumb(obj)
 
     def get_urls(self):
         custom = [

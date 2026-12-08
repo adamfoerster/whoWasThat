@@ -137,35 +137,48 @@
     }
   }
 
-  // ---------- 3) Home: links, tags e "Acompanhando" a partir do progresso ----------
+  // ---------- 3) Home e seletor de temporadas: links, tags e "Acompanhando" ----------
+  // Os cards (a[data-show-link]) recebem link e tag; o "Acompanhando" vem do índice #show-index,
+  // que inclui temporadas sem card na home (séries com 2+ temporadas).
   const cards = document.querySelectorAll("a[data-show-link]");
-  if (cards.length) {
+  const indexEl = document.getElementById("show-index");
+  if (cards.length || indexEl) {
     const progress = progressMap();
-    const followingSection = document.getElementById("following");
-    const grid = document.getElementById("following-grid");
-    const tpl = document.getElementById("follow-card-template");
-    const rendered = new Set(grid ? [...grid.querySelectorAll("a")].map((a) => a.getAttribute("href")) : []);
 
     cards.forEach((card) => {
       const n = progress[card.dataset.showLink];
       if (!n) return;
-      const url = `${card.dataset.showUrl}ep/${n}/`;
-      card.href = url;
+      card.href = `${card.dataset.showUrl}ep/${n}/`;
       const tag = card.querySelector("[data-follow-tag]");
       tag.querySelector("[data-follow-ep]").textContent = n;
       tag.hidden = false;
+    });
 
-      if (grid && tpl && !rendered.has(card.dataset.showUrl)) {
-        const total = parseInt(card.dataset.total, 10) || 1;
+    const followingSection = document.getElementById("following");
+    const grid = document.getElementById("following-grid");
+    const tpl = document.getElementById("follow-card-template");
+    if (indexEl && grid && tpl && followingSection) {
+      let index = {};
+      try {
+        index = JSON.parse(indexEl.textContent) || {};
+      } catch (e) {
+        index = {};
+      }
+      const rendered = new Set([...grid.querySelectorAll("a")].map((a) => a.getAttribute("href")));
+      Object.keys(index).forEach((slug) => {
+        const n = progress[slug];
+        const show = index[slug];
+        if (!n || rendered.has(show.url)) return;
+        const total = parseInt(show.total, 10) || 1;
         const node = tpl.content.firstElementChild.cloneNode(true);
-        node.href = url;
-        node.querySelector(".follow-card__name").textContent = card.dataset.showName;
+        node.href = `${show.url}ep/${n}/`;
+        node.querySelector(".follow-card__name").textContent = show.name;
         node.querySelector(".mono").textContent = `EP ${n} / ${total}`;
         node.querySelector(".progress > span").style.width = Math.round((100 * n) / total) + "%";
         grid.appendChild(node);
         followingSection.hidden = false;
-      }
-    });
+      });
+    }
   }
 
   // ---------- 4) Seletor de idioma envia ao trocar ----------

@@ -1,0 +1,47 @@
+{
+  "show": {
+    "name": "The Devil's Plan: Death Room",
+    "slug": "the-devils-plan-2",
+    "description": "Catorze participantes convivem por seis dias disputando jogos de estratégia e dedução. Quem fica com poucas peças passa a noite na prisão e enfrenta partidas de eliminação na Death Room.",
+    "year": 2025,
+    "cover_url": "https://image.tmdb.org/t/p/w500/jspy65NSPzKS4S0bOAejlcWuB7P.jpg",
+    "series": {
+      "name": "The Devil's Plan",
+      "slug": "the-devils-plan",
+      "description": "Reality coreano da Netflix em que celebridades e especialistas disputam jogos de lógica e estratégia por um prêmio em dinheiro.",
+      "year": 2023,
+      "cover_url": "https://image.tmdb.org/t/p/w500/zlb4llqRtzpP7kU9X1jgyXW98rR.jpg"
+    },
+    "season": 2
+  },
+  "participants": [
+    {"name": "Lee Se-dol", "short_description": "Ex-jogador profissional de Go, 41", "long_description": "Lenda do Go conhecido mundialmente por suas partidas contra inteligência artificial. Chega como um dos nomes mais temidos do elenco.", "photo_url": "https://image.tmdb.org/t/p/w500/xUFteVo8FnmAJjy9E5IreTPMsgu.jpg"},
+    {"name": "Justin H. Min", "short_description": "Ator, 35", "long_description": "Ator americano de origem coreana. Bem-humorado e sociável, aposta na conversa para se aproximar dos outros jogadores.", "photo_url": "https://image.tmdb.org/t/p/w500/ephzwqElc1LzIDfm9fiVf38ppkK.jpg"},
+    {"name": "Kyuhyun", "short_description": "Cantor, 36", "long_description": "Cantor de K-pop e veterano de programas de variedades. Gosta de jogos de raciocínio e entra disposto a negociar.", "photo_url": "https://image.tmdb.org/t/p/w500/7fcrhuu3fffGT1P1BYf7MfkNt7c.jpg"},
+    {"name": "Kang Ji-young", "short_description": "Apresentadora de TV, 35", "long_description": "Apresentadora de telejornal. Observadora e comunicativa, procura entender as regras a fundo antes de agir.", "photo_url": "https://image.tmdb.org/t/p/w500/4bgS96mNpxTc2gUxNO6JsNuX281.jpg"},
+    {"name": "Yoon So-hee", "short_description": "Atriz, 31", "long_description": "Atriz formada em engenharia. Discreta no início, analisa os jogos com calma e fala pouco sobre os próprios planos.", "photo_url": "https://image.tmdb.org/t/p/w500/cr3PvUEb116rnH6B9nALIigQlws.jpg"},
+    {"name": "7high", "short_description": "Jogador de pôquer, DJ e produtor, 37", "long_description": "Jogador profissional de pôquer e produtor musical. Experiente em blefes e leitura de adversários.", "photo_url": "https://image.tmdb.org/t/p/w500/8cc4XvXabVEXnbIiwF4wuagzie9.jpg"},
+    {"name": "Lee Seung-hyun", "short_description": "Miss Coreia 2022, estudante de economia, 26", "long_description": "Vencedora do Miss Coreia 2022 e universitária. Curiosa, gosta de explorar o espaço em busca de vantagens.", "photo_url": "https://image.tmdb.org/t/p/w500/iteYwHcFLLccu4eVC6pUAERd9K6.jpg"},
+    {"name": "Jeong Hyun-gyu", "short_description": "Influenciador, estudante de educação física, 26", "long_description": "Influenciador digital e universitário. Confiante e direto, não tem medo de chamar atenção para si.", "photo_url": "https://image.tmdb.org/t/p/w500/yNaZ9Plw6P6K0jw033Mz1vMby7M.jpg"},
+    {"name": "Choi Hyun-joon", "short_description": "Modelo, estudante de matemática, 26", "long_description": "Modelo e estudante de matemática. Gosta de cálculos e de procurar brechas nas regras dos jogos.", "photo_url": "https://image.tmdb.org/t/p/w500/rBtDC14qLD7a3uWJMqiBa1T0Noa.jpg"},
+    {"name": "Chuu", "short_description": "Cantora, 25", "long_description": "Cantora de K-pop de personalidade alegre. Entra no programa disposta a aprender os jogos e fazer amizades.", "photo_url": "https://image.tmdb.org/t/p/w500/f2CpXiOIAAtxOH69TVpE8PPWDTy.jpg"},
+    {"name": "Kim Ha-rin", "short_description": "Cirurgiã plástica, 25", "long_description": "Médica cirurgiã plástica. Competitiva e calma sob pressão, encara cada partida como um problema a resolver.", "photo_url": "https://image.tmdb.org/t/p/w500/36MfO1pMNqInL8tsQhpaFJUEvZb.jpg"},
+    {"name": "Park Sang-yeon", "short_description": "Medalhista de ouro em olimpíada de física, 20", "long_description": "O mais novo do elenco, premiado em olimpíada internacional de física. Raciocínio rápido e jeito tímido.", "photo_url": "https://image.tmdb.org/t/p/w500/dp11lDVdKm4sCyZGNgmFMZNW9F3.jpg"},
+    {"name": "Son Eun-yoo", "short_description": "Advogada de fusões e aquisições, 29", "long_description": "Advogada da área corporativa. Metódica, prefere planejar alianças com cuidado antes de se expor.", "photo_url": "https://image.tmdb.org/t/p/w500/LSCLdHfyffvMflHP1Kmr3fmG2b.jpg"},
+    {"name": "Tinno", "short_description": "Especialista em jogos de tabuleiro e YouTuber, 42", "long_description": "Criador de conteúdo sobre jogos de tabuleiro. Conhece bem mecânicas de jogo e gosta de articular acordos com vários lados.", "photo_url": "https://image.tmdb.org/t/p/w500/cvuPfzmDYjSyfDUy9WhZlkF7abZ.jpg"}
+  ],
+  "episodes": [
+    {"number": 1, "title": null, "air_date": "2025-05-06", "eliminated": []},
+    {"number": 2, "title": null, "air_date": "2025-05-06", "eliminated": ["Chuu"]},
+    {"number": 3, "title": null, "air_date": "2025-05-06", "eliminated": []},
+    {"number": 4, "title": null, "air_date": "2025-05-06", "eliminated": ["Lee Seung-hyun"]},
+    {"number": 5, "title": null, "air_date": "2025-05-13", "eliminated": []},
+    {"number": 6, "title": null, "air_date": "2025-05-13", "eliminated": ["Lee Se-dol"]},
+    {"number": 7, "title": null, "air_date": "2025-05-13", "eliminated": ["Kim Ha-rin"]},
+    {"number": 8, "title": null, "air_date": "2025-05-13", "eliminated": ["Justin H. Min"]},
+    {"number": 9, "title": null, "air_date": "2025-05-13", "eliminated": ["Tinno"]},
+    {"number": 10, "title": null, "air_date": "2025-05-20", "eliminated": ["Kyuhyun", "Kang Ji-young"]},
+    {"number": 11, "title": null, "air_date": "2025-05-20", "eliminated": ["Son Eun-yoo", "7high"]},
+    {"number": 12, "title": null, "air_date": "2025-05-20", "eliminated": []}
+  ]
+}

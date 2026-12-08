@@ -63,6 +63,7 @@ h1, h2, h3, p { margin: 0; }
   align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px;
   color: var(--accent); font-size: 13px; text-decoration: none;
 }
+.back-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; align-self: flex-start; }
 
 /* Header */
 .site-header {

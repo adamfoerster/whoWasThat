@@ -4,6 +4,17 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-08
+
+### Added
+- Seasons: a `Series` groups reality shows as numbered seasons (`season_number`, unique per series). Home shows one card per series with the season count; a season picker at `/series/<slug>/` (one season redirects straight to it). Episode pages link back to the picker. Progress and spoiler protection stay per season.
+- Admin: Series with a read-only season list; Reality shows list and filter by series.
+- Import JSON accepts optional `show.series` and `show.season`.
+- PT-BR and ES translations for the new strings.
+
+### Changed
+- The "Following" cards on the home page are built from a show index, so they also work for anonymous progress.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

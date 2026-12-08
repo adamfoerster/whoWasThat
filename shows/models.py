@@ -7,7 +7,39 @@ from django.urls import reverse
 HTTPS_ONLY = URLValidator(schemes=["https"])
 
 
-class RealityShow(models.Model):
+class CoverMixin:
+    @property
+    def cover_src(self):
+        """URL externa da capa; senão o arquivo enviado; senão ""."""
+        if self.cover_url:
+            return self.cover_url
+        return self.cover_image.url if self.cover_image else ""
+
+
+class Series(CoverMixin, models.Model):
+    """Agrupa temporadas: cada temporada é um RealityShow com `series` e `season_number`."""
+
+    name = models.CharField("nome", max_length=150)
+    slug = models.SlugField(unique=True)
+    description = models.TextField("descrição", blank=True)
+    year = models.PositiveSmallIntegerField("ano", null=True, blank=True)
+    cover_image = models.ImageField("capa", upload_to="series/", blank=True)
+    cover_url = models.URLField("capa (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["name"]
+        verbose_name = "série"
+        verbose_name_plural = "séries"
+
+    def __str__(self):
+        return self.name
+
+    def get_absolute_url(self):
+        return reverse("shows:series_detail", args=[self.slug])
+
+
+class RealityShow(CoverMixin, models.Model):
     name = models.CharField("nome", max_length=150)
     slug = models.SlugField(unique=True)
     description = models.TextField("descrição", blank=True)
@@ -15,9 +47,16 @@ class RealityShow(models.Model):
     cover_image = models.ImageField("capa", upload_to="shows/", blank=True)
     cover_url = models.URLField("capa (URL)", max_length=500, blank=True, validators=[HTTPS_ONLY])
     created_at = models.DateTimeField(auto_now_add=True)
+    series = models.ForeignKey(
+        Series, verbose_name="série", on_delete=models.SET_NULL, null=True, blank=True, related_name="seasons"
+    )
+    season_number = models.PositiveSmallIntegerField("temporada", null=True, blank=True)
 
     class Meta:
         ordering = ["name"]
+        constraints = [
+            models.UniqueConstraint(fields=["series", "season_number"], name="unique_season_per_series"),
+        ]
         verbose_name = "reality show"
         verbose_name_plural = "reality shows"
 
@@ -27,12 +66,9 @@ class RealityShow(models.Model):
     def get_absolute_url(self):
         return reverse("shows:show_detail", args=[self.slug])
 
-    @property
-    def cover_src(self):
-        """URL externa da capa; senão o arquivo enviado; senão ""."""
-        if self.cover_url:
-            return self.cover_url
-        return self.cover_image.url if self.cover_image else ""
+    def clean(self):
+        if self.series_id and self.season_number is None:
+            raise ValidationError({"season_number": "Informe a temporada quando o show pertence a uma série."})
 
     def participants_at(self, episode):
         """Todos os participantes, com quem está no jogo em `episode` primeiro.
