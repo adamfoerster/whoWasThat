@@ -19,6 +19,7 @@ Use the browser the session prefers (Claude in Chrome if available, otherwise th
 
 Collect, in this order:
 1. **IMDb title page** (`https://www.imdb.com/title/tt.../`): name, year, synopsis, and the title's primary image (poster / key art) as the direct `https://m.media-amazon.com/images/M/...jpg` URL → `show.cover_url` (subject to the image rules in 2a).
+   **The cover must be portrait** (a vertical poster, about 2:3), since the show list displays covers in a 2:3 box. If the IMDb primary image is landscape or fails 2a (e.g. it is a later season's poster), look for the season's official vertical poster elsewhere (Brave Images: `"<show name> <season/year> poster"`, Netflix / TMDB / mydramalist poster pages) and verify its width and height.
 2. **Episode guide** for the season (`/title/tt.../episodes/?season=N`): number, title, air date and the summary of every episode.
 3. **Cast** (`/title/tt.../fullcredits/`): only the season's contestants (skip host, judges, crew). Photos come from step 2a, not from IMDb.
 4. **Eliminations**: IMDb rarely states them. Read the episode summaries, then open the season's Wikipedia page (English or the show's language) and use its elimination table / "Contestant progress" section. If IMDb and Wikipedia disagree, follow Wikipedia and note it in the report.
