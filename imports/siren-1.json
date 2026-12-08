@@ -1,0 +1,236 @@
+{
+  "show": {
+    "name": "Siren: Survive the Island",
+    "slug": "siren-1",
+    "description": "Vinte e quatro mulheres, divididas em equipes de bombeiras, policiais, guarda-costas, militares, atletas e dublês, disputam bases numa ilha isolada. Equipes que perdem suas bases deixam a competição.",
+    "year": 2023,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/429830/posters/6451d98a7e35b.jpg"
+  },
+  "participants": [
+    {
+      "name": "Kim Hyeon-ah",
+      "short_description": "Bombeira · líder da equipe",
+      "long_description": "Integrante da equipe de bombeiras, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://i.ibb.co/v4HCxKxL/PXL-20261208-194438558.jpg"
+    },
+    {
+      "name": "Jung Min-seon",
+      "short_description": "Bombeira",
+      "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://i.ibb.co/WpHq8jKh/PXL-20261208-194500199.jpg"
+    },
+    {
+      "name": "Lim Hyeon-ji",
+      "short_description": "Bombeira",
+      "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://i.ibb.co/GQF4zjFq/PXL-20261208-195138408.jpg"
+    },
+    {
+      "name": "Kim Ji-hye",
+      "short_description": "Bombeira · também fisiculturista",
+      "long_description": "Integrante da equipe de bombeiras. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://i.ibb.co/8gjcLGS8/PXL-20261208-195231896.jpg"
+    },
+    {
+      "name": "Kim Hye-ri",
+      "short_description": "Policial · líder da equipe",
+      "long_description": "Integrante da equipe de policiais, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Hae-young",
+      "short_description": "Policial · ex-lutadora de luta olímpica",
+      "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Lee Seul",
+      "short_description": "Policial",
+      "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Seo Jeong-ha",
+      "short_description": "Policial",
+      "long_description": "Integrante da equipe de policiais. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Lee Su-ryeon",
+      "short_description": "Guarda-costas · líder da equipe · primeira mulher no Serviço de Segurança Presidencial",
+      "long_description": "Integrante da equipe de guarda-costas, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/3PNyU7YJmkzgybXOZIYUyW5s4Fx.jpg"
+    },
+    {
+      "name": "Hwang Su-hyun",
+      "short_description": "Guarda-costas",
+      "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Lee Eun-jin",
+      "short_description": "Guarda-costas",
+      "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9104033/photo/6369de8f12b90.jpg"
+    },
+    {
+      "name": "Lee Ji-hyun",
+      "short_description": "Guarda-costas",
+      "long_description": "Integrante da equipe de guarda-costas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Bom-eun",
+      "short_description": "Militar · líder da equipe · ex-forças especiais",
+      "long_description": "Integrante da equipe de militares, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kang Eun-mi",
+      "short_description": "Militar · reservista das forças especiais",
+      "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106862/photo/63c162fad1c60.jpg"
+    },
+    {
+      "name": "Lee Hyun-seon",
+      "short_description": "Militar · ex-forças especiais",
+      "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Na-eun",
+      "short_description": "Militar · ex-forças especiais",
+      "long_description": "Integrante da equipe de militares. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Hee-jeong",
+      "short_description": "Atleta · líder da equipe · jogadora de kabaddi da seleção",
+      "long_description": "Integrante da equipe de atletas, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Seong-yeon",
+      "short_description": "Atleta · judoca olímpica",
+      "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://media.gettyimages.com/photos/gold-medalist-south-koreas-kim-seongyeon-pose-after-the-medal-at-the-picture-id455859524?k=20&m=455859524&s=612x612&w=0&h=qBRpKXI8osdb065-sHyEdgcwQ-PI4df6NQeOyreiCmE="
+    },
+    {
+      "name": "Kim Min-sun",
+      "short_description": "Atleta · escaladora esportiva",
+      "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Eun-byul",
+      "short_description": "Atleta · lutadora de ssireum",
+      "long_description": "Integrante da equipe de atletas. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Kim Kyung-ae",
+      "short_description": "Dublê · líder da equipe",
+      "long_description": "Integrante da equipe de dublês, que ela lidera. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Lee Seo-young",
+      "short_description": "Dublê",
+      "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Jo Hye-kyung",
+      "short_description": "Dublê",
+      "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": null
+    },
+    {
+      "name": "Ha Seul-gi",
+      "short_description": "Dublê",
+      "long_description": "Integrante da equipe de dublês. Chega à ilha disposta a mostrar do que sua profissão é capaz.",
+      "photo_url": "https://lh3.googleusercontent.com/utw7myTZeiC-ZaiPJ0QUFzX0U7asGQut75CPVs8uuAbREgo0nG-yYLg1DEtDHtBGKbSpaMt0SVVWUN_2XoUjdZN6jfqvhBw5FMamPAiF1JIokjnh=nu-e365-rj-q80"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "What I Do Isn't Easy",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Tenacity Is My Middle Name",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "None of That Matters As Long As We Win",
+      "air_date": "2023-05-30",
+      "eliminated": [
+        "Kim Hye-ri",
+        "Kim Hae-young",
+        "Lee Seul",
+        "Seo Jeong-ha"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "No Fun in an Easy Win",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 5,
+      "title": "Let's Have Faith in Our Strength",
+      "air_date": "2023-05-30",
+      "eliminated": [
+        "Kim Kyung-ae",
+        "Lee Seo-young",
+        "Jo Hye-kyung",
+        "Ha Seul-gi"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Who Could Possibly Beat Us?",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": "It Was Worth the Wait",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 8,
+      "title": "Let the Result Speak for Itself",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    },
+    {
+      "number": 9,
+      "title": "The Seasoned Warriors",
+      "air_date": "2023-05-30",
+      "eliminated": [
+        "Lee Su-ryeon",
+        "Hwang Su-hyun",
+        "Lee Eun-jin",
+        "Lee Ji-hyun",
+        "Kim Bom-eun",
+        "Kang Eun-mi",
+        "Lee Hyun-seon",
+        "Kim Na-eun"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "A Fearless Charge",
+      "air_date": "2023-05-30",
+      "eliminated": []
+    }
+  ]
+}

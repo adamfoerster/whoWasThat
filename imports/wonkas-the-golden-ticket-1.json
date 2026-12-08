@@ -1,0 +1,241 @@
+{
+  "show": {
+    "name": "Wonka's The Golden Ticket",
+    "slug": "wonkas-the-golden-ticket-1",
+    "description": "Doze duplas encontram bilhetes dourados e entram numa fábrica de chocolate retrofuturista, onde enfrentam provas físicas, testes de julgamento e tentações. Quem é \"demitido\" deixa a fábrica.",
+    "year": 2026,
+    "cover_url": "https://image.tmdb.org/t/p/w500/5padVOGD7QxyFLlTAWdCFY2FQf1.jpg"
+  },
+  "participants": [
+    {
+      "name": "Gabrielle Wright",
+      "short_description": "22 anos · dupla com Sasha (melhor amizade)",
+      "long_description": "Entra na fábrica com Sasha Brenden (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYjZlNTJjOGUtNTU5My00Nzg0LTgzYjEtMGQ3OTY2OTM3NTAwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Taylor Schilling",
+      "short_description": "23 anos · dupla com Bryce (namoro)",
+      "long_description": "Entra na fábrica com Bryce Lee (namoro). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNDJkNjQzYjEtYjkwMy00NDgwLWJhNzItMTc0ZjFmYTkxZTkzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Garrison Wilson",
+      "short_description": "30 anos · dupla com Shawn (mãe e filho)",
+      "long_description": "Entra na fábrica com Shawn Johnson (mãe e filho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYjI0MTkzZDUtMTUzMy00YWU1LTkyMDctZGVkZDZhODZmOTQyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Ziad Mansour",
+      "short_description": "32 anos · dupla com Austin (colegas de apartamento)",
+      "long_description": "Entra na fábrica com Austin Keil (colegas de apartamento). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZmJhNmZkNzItODMzYi00NDIyLWJlOTYtMjBkNDUzYWY4MTNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Bryce Lee",
+      "short_description": "22 anos · dupla com Taylor (namoro)",
+      "long_description": "Entra na fábrica com Taylor Schilling (namoro). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYTE2NzBkMDYtZjdlOC00MzNiLWFhNmItZTlmODJhYWYzM2JmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Austin Keil",
+      "short_description": "29 anos · dupla com Ziad (colegas de apartamento)",
+      "long_description": "Entra na fábrica com Ziad Mansour (colegas de apartamento). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNmQ0OWM1Y2UtZWYxNC00MThlLTk3ZDUtMTI4ZTgyODRlZTUzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Jackson Jobes",
+      "short_description": "25 anos · dupla com Ray (avô e neto)",
+      "long_description": "Entra na fábrica com Ray Jobes (avô e neto). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMTZhZDhkMTUtZDk2Ni00YmRmLWIyOGQtMzc1NWFjZGYwZTg2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Tatum Filegar",
+      "short_description": "27 anos · dupla com Kellye (mãe e filha)",
+      "long_description": "Entra na fábrica com Kellye Cash (mãe e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYzZiMDY4ZDAtZmU0ZS00MTU5LWI1ODMtOTZmZGI4ZDE1N2FmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Everett Toy",
+      "short_description": "36 anos · dupla com James (irmãos)",
+      "long_description": "Entra na fábrica com James Toy (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BM2UzMzQ4MmQtMGZjZC00ZmYwLThjNGUtMDdmODE1MDE3MzZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Ava Ganz",
+      "short_description": "25 anos · dupla com Jeff (pai e filha)",
+      "long_description": "Entra na fábrica com Jeff Ganz (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BODFmN2VlM2YtMThmZS00OTE3LWE3ZDYtMThmY2JjYTZiYjk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Sasha Brenden",
+      "short_description": "24 anos · dupla com Gabrielle (melhor amizade)",
+      "long_description": "Entra na fábrica com Gabrielle Wright (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZGZhM2FkOGEtNDk2Yy00MGQ1LWI3M2EtYTQzMzQyYmY5M2U5XkEyXkFqcGc@._V1_CR-1,0,978,1467_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Jeff Ganz",
+      "short_description": "69 anos · dupla com Ava (pai e filha)",
+      "long_description": "Entra na fábrica com Ava Ganz (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNTNiNmQyMTgtMDlkYS00MDA4LTg0MjItODUzZTBiZGZkNzVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Kellye Cash",
+      "short_description": "61 anos · dupla com Tatum (mãe e filha)",
+      "long_description": "Entra na fábrica com Tatum Filegar (mãe e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYmU5MzQzYjUtY2NjOC00NzhjLWI2YWItZmM5ZmQ1MmM5ZDlkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Hunter Church",
+      "short_description": "31 anos · dupla com Moon (irmãos)",
+      "long_description": "Entra na fábrica com Moon Lander (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNTk5NTZmNTctMTBhMS00YThmLTg4MTctMTVjODllMjMxOGY1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Kayla Henry",
+      "short_description": "34 anos · dupla com Bill (pai e filha)",
+      "long_description": "Entra na fábrica com Bill Henry (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMTFlYTlkMjQtMzAxNS00YjMxLTllZjgtMmQzNWI4MDNkOWViXkEyXkFqcGc@._V1_CR645,471,3333,5000_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Shawn Johnson",
+      "short_description": "64 anos · dupla com Garrison (mãe e filho)",
+      "long_description": "Entra na fábrica com Garrison Wilson (mãe e filho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMDZiMmI1OGUtZTMxOS00MTM0LTg4YzItOTAwZjE1ODI2N2Y3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Ray Jobes",
+      "short_description": "79 anos · dupla com Jackson (avô e neto)",
+      "long_description": "Entra na fábrica com Jackson Jobes (avô e neto). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZDU2NmE4OTQtNGZlZS00MWIyLWIxMTctYTUyYWUzZTZiY2Q5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Bill Henry",
+      "short_description": "63 anos · dupla com Kayla (pai e filha)",
+      "long_description": "Entra na fábrica com Kayla Henry (pai e filha). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BOGU2NTNjYjctZGYyMS00ZmIwLThkZGYtYmIyNzkzNDVjNDAzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Marcy Winchester",
+      "short_description": "63 anos · dupla com JoAnne (melhor amizade)",
+      "long_description": "Entra na fábrica com JoAnne Ogden Carney (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYWQwOTQ3YTctN2RlZS00NDFlLTkxNWYtN2ZjYmFjOTIzYTYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "JoAnne Ogden Carney",
+      "short_description": "60 anos · dupla com Marcy (melhor amizade)",
+      "long_description": "Entra na fábrica com Marcy Winchester (melhor amizade). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BN2M1ZWY2ODEtZmU2ZC00ZjhmLThmZTAtNDg3YTE5MmM0MDE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "James Toy",
+      "short_description": "38 anos · dupla com Everett (irmãos)",
+      "long_description": "Entra na fábrica com Everett Toy (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMzA0NDgyNzEtM2VkNi00Zjg1LWIwOGMtNTM3OGNiMzVkNDFmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Nick Spinelli",
+      "short_description": "37 anos · dupla com Jason (colegas de trabalho)",
+      "long_description": "Entra na fábrica com Jason Jani (colegas de trabalho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYTJhNjA5MmItZGYyMy00NjIyLWIwOGMtODdiNWI0MWQ1OGY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Jason Jani",
+      "short_description": "49 anos · dupla com Nick (colegas de trabalho)",
+      "long_description": "Entra na fábrica com Nick Spinelli (colegas de trabalho). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZmNkMjI1YWMtMjU0NC00YmEzLWIzMjktMzM3YTc2YmE4ODkyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Moon Lander",
+      "short_description": "29 anos · dupla com Hunter (irmãos)",
+      "long_description": "Entra na fábrica com Hunter Church (irmãos). A dupla chega disposta a encarar os desafios e as tentações do Wonka.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZWU5MmNmZjMtNDZjYi00Nzc0LWE4YjktZTdiODViYzk2YTM4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "No Turning Back Now",
+      "air_date": "2026-09-23",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "I Just Got Out Of A Gumball Dude!",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Jason Jani",
+        "Moon Lander"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Spinning Out",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "James Toy",
+        "Nick Spinelli"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Bad Dad",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Bill Henry",
+        "Marcy Winchester",
+        "JoAnne Ogden Carney"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Alligator Tears",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Kayla Henry",
+        "Shawn Johnson",
+        "Ray Jobes"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "It's Gonna Be A Bloodbath",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Ava Ganz",
+        "Sasha Brenden",
+        "Jeff Ganz",
+        "Kellye Cash",
+        "Hunter Church"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Great Divide",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Jackson Jobes",
+        "Tatum Filegar",
+        "Everett Toy"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Battle Royale",
+      "air_date": "2026-09-30",
+      "eliminated": [
+        "Bryce Lee",
+        "Austin Keil"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Wonka Loves A Twist",
+      "air_date": "2026-09-30",
+      "eliminated": [
+        "Garrison Wilson",
+        "Ziad Mansour"
+      ]
+    }
+  ]
+}

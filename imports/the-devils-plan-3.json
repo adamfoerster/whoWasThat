@@ -1,0 +1,201 @@
+{
+  "show": {
+    "name": "The Devil's Plan: Dead Again",
+    "slug": "the-devils-plan-3",
+    "description": "Dezesseis jogadores, entre estreantes e veteranos das temporadas anteriores, disputam jogos de estratégia. Quem cai pode tentar sobreviver no Exílio e buscar uma volta ao jogo.",
+    "year": 2026,
+    "cover_url": "https://image.tmdb.org/t/p/w500/pLchMEuUbr4sbpCSNsQXCD0l5E7.jpg",
+    "series": {
+      "name": "The Devil's Plan",
+      "slug": "the-devils-plan",
+      "description": "Reality coreano da Netflix em que celebridades e especialistas disputam jogos de lógica e estratégia por um prêmio em dinheiro.",
+      "year": 2023,
+      "cover_url": "https://image.tmdb.org/t/p/w500/zlb4llqRtzpP7kU9X1jgyXW98rR.jpg"
+    },
+    "season": 3
+  },
+  "participants": [
+    {
+      "name": "Ha Seok-jin",
+      "short_description": "Ator, campeão da 1ª temporada",
+      "long_description": "Ator que volta ao programa como vencedor da primeira temporada. Chega com a fama de jogador calculista.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/wOt0QKqeZH4p3NV7dVyXSywgjMg.jpg"
+    },
+    {
+      "name": "Jeong Hyun-gyu",
+      "short_description": "Influenciador, campeão da 2ª temporada",
+      "long_description": "Influenciador e universitário que retorna como vencedor da segunda temporada. Confiante e direto.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/yNaZ9Plw6P6K0jw033Mz1vMby7M.jpg"
+    },
+    {
+      "name": "Kim Dong-jae",
+      "short_description": "Jogador profissional de pôquer, 27",
+      "long_description": "Jogador de pôquer e universitário que participou da primeira temporada. Volta com mais experiência em jogos de dedução.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/txtmk5sSb7KjXSctGKkylqTtAnW.jpg"
+    },
+    {
+      "name": "John Park",
+      "short_description": "Cantor",
+      "long_description": "Cantor coreano-americano conhecido por programas de música. Sociável e de bom humor.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/ArACNOQ5GV7kZeN5z2zymDzGRFy.jpg"
+    },
+    {
+      "name": "Shindong",
+      "short_description": "Cantor do Super Junior, 40",
+      "long_description": "Integrante do Super Junior e veterano de programas de jogos de fuga. Gosta de enigmas e de trabalho em equipe.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/n8r2pCE2fqdxCDq4dVJBJJSs757.jpg"
+    },
+    {
+      "name": "Jaejae",
+      "short_description": "Personalidade de TV",
+      "long_description": "Apresentadora conhecida por entrevistas descontraídas na internet. Rápida no raciocínio e na conversa.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/f88OQwPg42DdJrS41lolpSrwo5h.jpg"
+    },
+    {
+      "name": "Jang Dong-min",
+      "short_description": "Comediante",
+      "long_description": "Comediante com histórico em programas de jogos de estratégia. Sabe articular alianças e ler o grupo.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/lL2UrhCd3mBn3URsW91tlQAPrbt.jpg"
+    },
+    {
+      "name": "Hong Jin-ho",
+      "short_description": "Jogador de pôquer",
+      "long_description": "Ex-jogador profissional de StarCraft que hoje joga pôquer. Competitivo e acostumado a decisões sob pressão.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/9wsCfs52KL5ij3170aUCsjosHG9.jpg"
+    },
+    {
+      "name": "Nucksal",
+      "short_description": "Rapper e YouTuber, 39",
+      "long_description": "Rapper, YouTuber e entusiasta de jogos de tabuleiro. Descontraído, mas atento às regras.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/cRXtPyzqymDmzK8pt6aQS76hcyR.jpg"
+    },
+    {
+      "name": "Yi-do",
+      "short_description": "Professora de estudos sociais",
+      "long_description": "Professora de estudos sociais. Entra no jogo com curiosidade e vontade de aprender as mecânicas.",
+      "photo_url": "https://i.ibb.co/jvcxsN5T/yido.jpg"
+    },
+    {
+      "name": "Stella Jang",
+      "short_description": "Cantora e compositora, 34",
+      "long_description": "Cantora e compositora fluente em quatro línguas, com mestrado em biotecnologia. Analítica e observadora.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/wGsEFHV5tMKbs4F5PSt1yUHSFae.jpg"
+    },
+    {
+      "name": "Hyun Kyeong-ryeol",
+      "short_description": "Engenheiro de software",
+      "long_description": "Engenheiro de software. Gosta de problemas lógicos e de pensar em sistemas.",
+      "photo_url": "https://wimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261128.4bb06e6910804d82a1e82e5200849086_P1.jpeg"
+    },
+    {
+      "name": "Jeong Won-young",
+      "short_description": "Gerente de projetos de TI",
+      "long_description": "Gerente de projetos na área de tecnologia. Discreto, prefere observar antes de se expor.",
+      "photo_url": "https://i.ibb.co/sdszTbbK/01p-H7-Mb-C6-Rk-Jv-IV2s1-VBZ0-B5-ZSokl-J7-R8-Sp-Vgg6-VO8-WGLQo-YAQi-LEt-Qhrw-MAV4p-Dnxlcz-Uh7-TGYtoke1-Jtj-Qp.webp"
+    },
+    {
+      "name": "Xitsuh",
+      "short_description": "Rapper, 33",
+      "long_description": "Rapper, também conhecido como Seo Chul-gu, com passagem por vários realities de estratégia. Experiente em jogos de lógica.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/pDohAWt7MBANG9coBmdONTGfWIj.jpg"
+    },
+    {
+      "name": "Yurisa",
+      "short_description": "Modelo",
+      "long_description": "Modelo e criadora de conteúdo. Chega disposta a surpreender quem a subestimar.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/aCzJf9HlGm0wF1tsHsIH11nRTVw.jpg"
+    },
+    {
+      "name": "Oh Hyun-min",
+      "short_description": "Professor de matemática, 30",
+      "long_description": "Professor de matemática formado no KAIST e veterano de vários realities de estratégia. Um dos favoritos do elenco.",
+      "photo_url": "https://image.tmdb.org/t/p/w500/rvuiLNBlpvRrioYYvPUab0wffzx.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": null,
+      "air_date": "2026-11-10",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": null,
+      "air_date": "2026-11-10",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": null,
+      "air_date": "2026-11-10",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": null,
+      "air_date": "2026-11-10",
+      "eliminated": []
+    },
+    {
+      "number": 5,
+      "title": null,
+      "air_date": "2026-11-10",
+      "eliminated": []
+    },
+    {
+      "number": 6,
+      "title": null,
+      "air_date": "2026-11-17",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": null,
+      "air_date": "2026-11-17",
+      "eliminated": []
+    },
+    {
+      "number": 8,
+      "title": null,
+      "air_date": "2026-11-17",
+      "eliminated": []
+    },
+    {
+      "number": 9,
+      "title": null,
+      "air_date": "2026-11-17",
+      "eliminated": []
+    },
+    {
+      "number": 10,
+      "title": null,
+      "air_date": "2026-11-17",
+      "eliminated": []
+    },
+    {
+      "number": 11,
+      "title": null,
+      "air_date": "2026-11-24",
+      "eliminated": []
+    },
+    {
+      "number": 12,
+      "title": null,
+      "air_date": "2026-11-24",
+      "eliminated": []
+    },
+    {
+      "number": 13,
+      "title": null,
+      "air_date": "2026-11-24",
+      "eliminated": []
+    },
+    {
+      "number": 14,
+      "title": null,
+      "air_date": "2026-11-24",
+      "eliminated": []
+    }
+  ]
+}

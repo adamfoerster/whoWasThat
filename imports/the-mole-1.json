@@ -1,0 +1,170 @@
+{
+  "show": {
+    "name": "The Mole",
+    "slug": "the-mole-1",
+    "description": "Doze jogadores cumprem missões na Austrália para aumentar o prêmio, enquanto tentam descobrir quem entre eles é o Mole, o sabotador infiltrado.",
+    "year": 2022,
+    "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg",
+    "series": {
+      "name": "The Mole",
+      "slug": "the-mole",
+      "description": "Reality da Netflix em que um grupo cumpre missões para aumentar o prêmio, enquanto um espião infiltrado, o Mole, tenta sabotá-las. A cada episódio, quem sabe menos sobre o Mole é eliminado.",
+      "year": 2022,
+      "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg"
+    },
+    "season": 1
+  },
+  "participants": [
+    {
+      "name": "William Richardson",
+      "short_description": "Gerente de marca de lifestyle, 29 · Henderson, Nevada",
+      "long_description": "Gerente de marca de lifestyle. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMmIyODA1MmEtZGVhOC00NDcyLTk2ZGEtNTA1Mzc3MjE2MDk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Kesi Neblett",
+      "short_description": "Desenvolvedora de software, 27 · Nova York",
+      "long_description": "Desenvolvedora de software. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZGEyZDgzZjktODkyYi00MzcwLWEwMGMtMjg4NGMzYzA4YzgzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Joi Schweitzer",
+      "short_description": "Piloto de avião comercial, 40 · Atlanta, Geórgia",
+      "long_description": "Piloto de avião comercial. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BODNmM2Q2NWQtZGJhNy00MjY5LWIyNzktZThmOWNjNDFjOTI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Avori Henderson",
+      "short_description": "Gamer profissional, 26 · Phoenix, Arizona",
+      "long_description": "Gamer profissional. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMTdiN2MyOWEtNzUyNi00ZTI3LWE1YmUtZTg3YWI3Njg2M2RjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Jacob Hacker",
+      "short_description": "Tenente bombeiro e socorrista, 29 · Bloomville, Ohio",
+      "long_description": "Tenente bombeiro e socorrista. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": null
+    },
+    {
+      "name": "Greg Shapiro",
+      "short_description": "Consultor de marketing, 32 · Seattle, Washington",
+      "long_description": "Consultor de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYWE3OGFjOGEtOWEzMS00NDI3LWEzYzMtY2VlYzY0MzAzMGJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Casey Lary",
+      "short_description": "Enfermeira de UTI, 39 · Chico, Califórnia",
+      "long_description": "Enfermeira de UTI. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYTY2ODMwZTMtOTQxNy00ZjVhLWJhYzItMWIxM2Q3NGQyNjJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Pranav Patel",
+      "short_description": "Advogado associado, 29 · Boston, Massachusetts",
+      "long_description": "Advogado associado. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZGFkMDRhMWUtZjM5Mi00ZTUyLTljZTctZTEwYmYyYmY5YTRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Sandy Ronquillo",
+      "short_description": "Terapeuta ABA, 26 · Fort Worth, Texas",
+      "long_description": "Terapeuta ABA. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BN2MzNDk1MTEtZjVjYS00OTdkLWFhOWItNjVlODkzNzVlOGI0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Dom Gabriel",
+      "short_description": "Operador de máquinas pesadas, 29 · Toronto, Canadá",
+      "long_description": "Operador de máquinas pesadas. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNWY5ZjM1ZjYtNzhjOC00NTg0LTkxODMtMjQ1Y2YxYzhmNDA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Samara Joy",
+      "short_description": "Conselheira de saúde mental, 25 · Atlanta, Geórgia",
+      "long_description": "Conselheira de saúde mental. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNzZkYjlhZTAtNjliNy00ZmFiLWFmMTEtYjYyMjI0MDJlZWIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Osei White",
+      "short_description": "Corretor de imóveis, 32 · Brooklyn, Nova York",
+      "long_description": "Corretor de imóveis. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYjcxYWY2NTktZTE2OS00YzdkLTgxOTktMWM4MWE2Y2Q1NDExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Are You The Mole?",
+      "air_date": "2022-10-07",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Take No Prisoners",
+      "air_date": "2022-10-07",
+      "eliminated": [
+        "Osei White"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Knowledge Is Power",
+      "air_date": "2022-10-07",
+      "eliminated": [
+        "Samara Joy"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Bank Heist",
+      "air_date": "2022-10-07",
+      "eliminated": [
+        "Dom Gabriel"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Human Lie Detector",
+      "air_date": "2022-10-07",
+      "eliminated": [
+        "Sandy Ronquillo"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Mountain Mole",
+      "air_date": "2022-10-14",
+      "eliminated": [
+        "Pranav Patel"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Spot the Fake",
+      "air_date": "2022-10-14",
+      "eliminated": [
+        "Casey Lary"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "The Bird Cage",
+      "air_date": "2022-10-14",
+      "eliminated": [
+        "Greg Shapiro"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Cold Hard Cash",
+      "air_date": "2022-10-21",
+      "eliminated": [
+        "Jacob Hacker",
+        "Avori Henderson"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Who Is The Mole?",
+      "air_date": "2022-10-21",
+      "eliminated": []
+    }
+  ]
+}

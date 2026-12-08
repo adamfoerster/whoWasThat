@@ -1,0 +1,169 @@
+{
+  "show": {
+    "name": "The Mole: Temporada 2",
+    "slug": "the-mole-2",
+    "description": "Doze novos jogadores cumprem missões na Malásia para aumentar o prêmio e tentam desmascarar o Mole antes de serem eliminados.",
+    "year": 2024,
+    "cover_url": "https://image.tmdb.org/t/p/w500/wVipX97HY7UYiWIR6BdmnQLKEXy.jpg",
+    "series": {
+      "name": "The Mole",
+      "slug": "the-mole",
+      "description": "Reality da Netflix em que um grupo cumpre missões para aumentar o prêmio, enquanto um espião infiltrado, o Mole, tenta sabotá-las. A cada episódio, quem sabe menos sobre o Mole é eliminado.",
+      "year": 2022,
+      "cover_url": "https://image.tmdb.org/t/p/w500/uhUPGELqpHJ3hoeO5DjOwlDRpwe.jpg"
+    },
+    "season": 2
+  },
+  "participants": [
+    {
+      "name": "Michael O'Brien",
+      "short_description": "Gerente de estacionamento, 30",
+      "long_description": "Gerente de estacionamento. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZTRmNmViOTQtNmZmYy00ZjY1LTliMDctZjNhZDczMTU3YTU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Sean Patrick Bryan",
+      "short_description": "Pai dono de casa e policial infiltrado aposentado, 42",
+      "long_description": "Pai dono de casa e policial infiltrado aposentado. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNDM3MDdiOTMtMThmZC00OTdjLTkzOWQtNmU0ZTEzNDNjMmVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Muna Abdulahi",
+      "short_description": "Engenheira de software, 24",
+      "long_description": "Engenheira de software. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BODMxNmFkYWQtOTk1YS00ZjYxLTlmZjMtNjA3NDNjOGQzNDYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Hannah Burns",
+      "short_description": "Consultora de marketing, 23",
+      "long_description": "Consultora de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMjUzMzQ5MjUtNGY1Zi00N2YxLTliNGYtZTA3ZTg2YmQwMzcxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Deanna Thompson",
+      "short_description": "Participante do documentário Don't F**k with Cats, 50",
+      "long_description": "Participante do documentário Don't F**k with Cats. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZGQ4YTc1YjktNTg3ZS00Y2ZkLThmOTAtZDdjMzQ0OTNhMGIzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Ryan Warner",
+      "short_description": "Técnica de vôlei, 33",
+      "long_description": "Técnica de vôlei. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZDUzZmM3OTItYmQ1Yi00NjZjLWI5YzgtOTIzNzRhZDBkYmY0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Neesh Riaz",
+      "short_description": "Profissional de marketing, 30",
+      "long_description": "Profissional de marketing. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZmRkMGMzNmItNjRlYi00YWQ1LTk4MjgtZTg1YWE3YTJmNWQwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Quaylyn Carter",
+      "short_description": "Motorista de ônibus, 41",
+      "long_description": "Motorista de ônibus. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNGYwMDFmMDctZDgwMS00YzdiLWExZTAtY2Q3MDcxOTU3NDYyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Tony Castellanos",
+      "short_description": "Host VIP, 24",
+      "long_description": "Host VIP. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BYjQ5NDA1MjItNjcwZi00MGFiLTg2NGQtOGU1NzIxZTlhZWRjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Melissa Lummus",
+      "short_description": "Jogadora de pôquer, 34",
+      "long_description": "Jogadora de pôquer. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": null
+    },
+    {
+      "name": "Andy Mintzer",
+      "short_description": "Contador forense, 65",
+      "long_description": "Contador forense. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BNjQ5OTE0MjItY2UzNy00MDc2LTk0NzUtNzhkMWE3NTJiODJlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "name": "Jennifer Dasilva-Hassiman",
+      "short_description": "Analista de programas, 28",
+      "long_description": "Analista de programas. Entra no jogo para ganhar o prêmio, desconfiando de todos, já que qualquer um pode ser o espião.",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BZDA5ZDcyMTItMmZhMi00NzMyLWIzOWEtMjliZDRmZmY3YzcyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Nobody's Safe",
+      "air_date": "2024-06-28",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Treasure Island",
+      "air_date": "2024-06-28",
+      "eliminated": [
+        "Jennifer Dasilva-Hassiman"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Money Tower",
+      "air_date": "2024-06-28",
+      "eliminated": [
+        "Andy Mintzer"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Powers of Observation",
+      "air_date": "2024-06-28",
+      "eliminated": [
+        "Melissa Lummus"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Special Delivery",
+      "air_date": "2024-06-28",
+      "eliminated": [
+        "Tony Castellanos"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Cave Raid",
+      "air_date": "2024-07-05",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": "Beat the Bomb",
+      "air_date": "2024-07-05",
+      "eliminated": [
+        "Quaylyn Carter"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Taken",
+      "air_date": "2024-07-05",
+      "eliminated": [
+        "Neesh Riaz"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Night At The Museum",
+      "air_date": "2024-07-12",
+      "eliminated": [
+        "Ryan Warner",
+        "Deanna Thompson",
+        "Hannah Burns"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Who Is The Mole?",
+      "air_date": "2024-07-12",
+      "eliminated": []
+    }
+  ]
+}

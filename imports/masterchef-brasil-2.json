@@ -1,0 +1,267 @@
+{
+  "show": {
+    "name": "MasterChef Brasil – Temporada 2",
+    "slug": "masterchef-brasil-2",
+    "description": "Dezoito cozinheiros amadores disputam provas culinárias julgadas por Érick Jacquin, Paola Carosella e Henrique Fogaça, com apresentação de Ana Paula Padrão.",
+    "year": 2015,
+    "cover_url": "https://image.tmdb.org/t/p/w500/eEKsTspLC4xszKfhDDgsTspFjCn.jpg",
+    "series": {
+      "name": "MasterChef Brasil",
+      "slug": "masterchef-brasil",
+      "description": "Versão brasileira do reality culinário em que cozinheiros amadores competem pelo título de MasterChef.",
+      "year": 2014,
+      "cover_url": "https://image.tmdb.org/t/p/w500/ub8zoWwcdXjgVlHQpPMbB6KsGnz.jpg"
+    },
+    "season": 2
+  },
+  "participants": [
+    {
+      "name": "Izabel Alvares",
+      "short_description": "Produtora de eventos, 31, Rio de Janeiro",
+      "long_description": "Produtora de eventos de Rio de Janeiro, 31 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/24/Izabel-Alvares.jpg/revision/latest"
+    },
+    {
+      "name": "Raul Lemos",
+      "short_description": "Publicitário, 34, Santos (SP)",
+      "long_description": "Publicitário de Santos (SP), 34 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/87/Raul-Lemos.jpg/revision/latest"
+    },
+    {
+      "name": "Jiang Pu",
+      "short_description": "Desempregada, 26, Yongzhou, China",
+      "long_description": "Desempregada de Yongzhou, China, 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/89/Jiang-Pu.jpg/revision/latest"
+    },
+    {
+      "name": "Cristiano Oliveira",
+      "short_description": "Agente de trânsito, 37, Porto Seguro (BA)",
+      "long_description": "Agente de trânsito de Porto Seguro (BA), 37 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/4/46/Cristiano-Oliveira.jpg/revision/latest"
+    },
+    {
+      "name": "Fernando Kawasaki",
+      "short_description": "Publicitário, 29, Parapuã (SP)",
+      "long_description": "Publicitário de Parapuã (SP), 29 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/d/d4/Fernando-Kawasaki2.jpg/revision/latest"
+    },
+    {
+      "name": "Lucas Furtado",
+      "short_description": "Estudante, 24, São Roque (SP)",
+      "long_description": "Estudante de São Roque (SP), 24 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/22/Lucas-Furtado.jpg/revision/latest"
+    },
+    {
+      "name": "Sabrina Kanai",
+      "short_description": "Microempresária, 29, Rio de Janeiro",
+      "long_description": "Microempresária de Rio de Janeiro, 29 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/e/e5/Sabrina-Kanai.jpg/revision/latest"
+    },
+    {
+      "name": "Aritana Maroni",
+      "short_description": "Administradora de empresas, 36, São Paulo",
+      "long_description": "Administradora de empresas de São Paulo, 36 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/5/56/Aritana-Maroni.jpg/revision/latest"
+    },
+    {
+      "name": "Marcos Baldassari",
+      "short_description": "Administrador de empresas, 34, São Paulo",
+      "long_description": "Administrador de empresas de São Paulo, 34 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/8/83/Marcos-Baldassari.jpeg/revision/latest"
+    },
+    {
+      "name": "Carla Correia",
+      "short_description": "Consultora de treinamento comportamental, 52, São Paulo",
+      "long_description": "Consultora de treinamento comportamental de São Paulo, 52 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/e/ec/Carla-Correia.jpeg/revision/latest"
+    },
+    {
+      "name": "Iranete Santana",
+      "short_description": "Empregada doméstica, 47, Salvador (BA)",
+      "long_description": "Empregada doméstica de Salvador (BA), 47 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/0/00/Iranete-Santana.jpeg/revision/latest"
+    },
+    {
+      "name": "Murilo de Oliveira",
+      "short_description": "Analista de marketing, 26, Londrina (PR)",
+      "long_description": "Analista de marketing de Londrina (PR), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/7/74/Murilo-de-Oliveira.jpeg/revision/latest"
+    },
+    {
+      "name": "Gustavo Bicalho",
+      "short_description": "Advogado, 26, Belo Horizonte (MG)",
+      "long_description": "Advogado de Belo Horizonte (MG), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/6/6f/Gustavo-Bicalho.jpg/revision/latest"
+    },
+    {
+      "name": "Hamilton Carvalho",
+      "short_description": "Piloto de helicóptero da polícia, 47, Distrito Federal",
+      "long_description": "Piloto de helicóptero da polícia de Distrito Federal, 47 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/b/b3/Hamilton-Carvalho.jpg/revision/latest"
+    },
+    {
+      "name": "Rodrigo Serra",
+      "short_description": "Advogado, 41, São Paulo",
+      "long_description": "Advogado de São Paulo, 41 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/6/69/Rodrigo-Serra.jpeg/revision/latest"
+    },
+    {
+      "name": "Larissa Douat",
+      "short_description": "Bacharel em relações internacionais, 26, Araguari (MG)",
+      "long_description": "Bacharel em relações internacionais de Araguari (MG), 26 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/d/d4/Larissa-Douat.jpeg/revision/latest"
+    },
+    {
+      "name": "Cássia Castro",
+      "short_description": "Estudante, 18, Cuiabá (MT)",
+      "long_description": "Estudante de Cuiabá (MT), 18 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/2/25/Cassia-Castro.jpeg/revision/latest"
+    },
+    {
+      "name": "Patrizia Martins",
+      "short_description": "Artista plástica, 41, São Paulo",
+      "long_description": "Artista plástica de São Paulo, 41 anos. Cozinheiro(a) amador(a) que chega à cozinha do MasterChef em busca do título.",
+      "photo_url": "https://static.wikia.nocookie.net/masterchef/images/3/35/Patrizia-Martins.jpeg/revision/latest"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": null,
+      "air_date": "2015-05-19",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": null,
+      "air_date": "2015-05-26",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": null,
+      "air_date": "2015-06-02",
+      "eliminated": [
+        "Patrizia Martins",
+        "Cássia Castro",
+        "Larissa Douat"
+      ]
+    },
+    {
+      "number": 4,
+      "title": null,
+      "air_date": "2015-06-09",
+      "eliminated": [
+        "Rodrigo Serra"
+      ]
+    },
+    {
+      "number": 5,
+      "title": null,
+      "air_date": "2015-06-16",
+      "eliminated": [
+        "Hamilton Carvalho"
+      ]
+    },
+    {
+      "number": 6,
+      "title": null,
+      "air_date": "2015-06-23",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": null,
+      "air_date": "2015-06-30",
+      "eliminated": [
+        "Gustavo Bicalho"
+      ]
+    },
+    {
+      "number": 8,
+      "title": null,
+      "air_date": "2015-07-07",
+      "eliminated": [
+        "Murilo de Oliveira"
+      ]
+    },
+    {
+      "number": 9,
+      "title": null,
+      "air_date": "2015-07-14",
+      "eliminated": [
+        "Iranete Santana"
+      ]
+    },
+    {
+      "number": 10,
+      "title": null,
+      "air_date": "2015-07-21",
+      "eliminated": [
+        "Carla Correia"
+      ]
+    },
+    {
+      "number": 11,
+      "title": null,
+      "air_date": "2015-07-28",
+      "eliminated": [
+        "Marcos Baldassari"
+      ]
+    },
+    {
+      "number": 12,
+      "title": null,
+      "air_date": "2015-08-04",
+      "eliminated": [
+        "Aritana Maroni"
+      ]
+    },
+    {
+      "number": 13,
+      "title": null,
+      "air_date": "2015-08-11",
+      "eliminated": [
+        "Sabrina Kanai"
+      ]
+    },
+    {
+      "number": 14,
+      "title": null,
+      "air_date": "2015-08-18",
+      "eliminated": [
+        "Lucas Furtado"
+      ]
+    },
+    {
+      "number": 15,
+      "title": null,
+      "air_date": "2015-08-25",
+      "eliminated": [
+        "Fernando Kawasaki"
+      ]
+    },
+    {
+      "number": 16,
+      "title": null,
+      "air_date": "2015-09-01",
+      "eliminated": [
+        "Cristiano Oliveira"
+      ]
+    },
+    {
+      "number": 17,
+      "title": null,
+      "air_date": "2015-09-08",
+      "eliminated": [
+        "Jiang Pu"
+      ]
+    },
+    {
+      "number": 18,
+      "title": null,
+      "air_date": "2015-09-15",
+      "eliminated": []
+    }
+  ]
+}
