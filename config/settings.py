@@ -2,6 +2,8 @@ from pathlib import Path
 
 import environ
 
+from config.email import email_settings
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 env = environ.Env(DEBUG=(bool, False))
@@ -19,6 +21,9 @@ if RENDER_EXTERNAL_HOSTNAME:
     CSRF_TRUSTED_ORIGINS.append(f"https://{RENDER_EXTERNAL_HOSTNAME}")
 
 INSTALLED_APPS = [
+    # "accounts" comes before admin so our registration/password_reset_*.html
+    # templates override the admin-styled ones in the app-dirs lookup.
+    "accounts",
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
@@ -26,7 +31,6 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "shows",
-    "accounts",
 ]
 
 MIDDLEWARE = [
@@ -112,3 +116,22 @@ if not DEBUG:
     CSRF_COOKIE_SECURE = True
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+AUTHENTICATION_BACKENDS = [
+    "accounts.backends.EmailBackend",
+    # Keeps /admin/login/ working by username; the site form only accepts emails.
+    "django.contrib.auth.backends.ModelBackend",
+]
+
+# Email: console only when EMAIL_HOST is empty. See README "Deploy (Render)".
+EMAIL_HOST = env("EMAIL_HOST", default="")
+globals().update(
+    email_settings(
+        host=EMAIL_HOST,
+        port=env.int("EMAIL_PORT", default=587),
+        user=env("EMAIL_HOST_USER", default=""),
+        password=env("EMAIL_HOST_PASSWORD", default=""),
+        from_email=env("DEFAULT_FROM_EMAIL", default="whoWasThat <noreply@reinoeterno.online>"),
+        timeout=env.int("EMAIL_TIMEOUT", default=10),
+    )
+)

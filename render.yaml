@@ -22,3 +22,13 @@ services:
         sync: false
       - key: DB_PORT
         value: "3306"
+      - key: EMAIL_HOST
+        sync: false
+      - key: EMAIL_PORT
+        value: "587"
+      - key: EMAIL_HOST_USER
+        sync: false
+      - key: EMAIL_HOST_PASSWORD
+        sync: false
+      - key: DEFAULT_FROM_EMAIL
+        value: "whoWasThat <noreply@reinoeterno.online>"

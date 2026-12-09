@@ -191,3 +191,131 @@ msgstr "Buscar por nombre…"
 #: shows/templates/shows/show_list.html
 msgid "No matches."
 msgstr "Sin resultados."
+
+#: accounts/
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: accounts/
+msgid "Shown to other users. Letters, digits and . + - _ only."
+msgstr "Visible para otros usuarios. Solo letras, números y . + - _"
+
+#: accounts/
+msgid "An account with this email already exists."
+msgstr "Ya existe una cuenta con este correo."
+
+#: accounts/
+msgid "The username cannot contain @."
+msgstr "El nombre de usuario no puede contener @."
+
+#: accounts/
+msgid "This username is already taken."
+msgstr "Este nombre de usuario ya está en uso."
+
+#: accounts/
+msgid "Confirm your email"
+msgstr "Confirma tu correo"
+
+#: accounts/
+msgid "Your email is already confirmed."
+msgstr "Tu correo ya está confirmado."
+
+#: accounts/
+msgid "Your account was created, but we could not send the confirmation email. Try again in a moment."
+msgstr "Tu cuenta fue creada, pero no pudimos enviar el correo de confirmación. Inténtalo de nuevo en un momento."
+
+#: accounts/
+msgid "We sent a confirmation link to your email. Open it to confirm your address."
+msgstr "Enviamos un enlace de confirmación a tu correo. Ábrelo para confirmar tu dirección."
+
+#: accounts/
+msgid "Send again"
+msgstr "Enviar de nuevo"
+
+#: accounts/
+msgid "Continue to the site"
+msgstr "Continuar al sitio"
+
+#: accounts/
+msgid "Email confirmed"
+msgstr "Correo confirmado"
+
+#: accounts/
+msgid "Thanks! Your email address is confirmed."
+msgstr "¡Gracias! Tu dirección de correo está confirmada."
+
+#: accounts/
+msgid "Invalid link"
+msgstr "Enlace no válido"
+
+#: accounts/
+msgid "This confirmation link is invalid or has expired."
+msgstr "Este enlace de confirmación no es válido o ha caducado."
+
+#: accounts/
+msgid "Reset password"
+msgstr "Restablecer contraseña"
+
+#: accounts/
+msgid "Enter your email and we will send you a link to choose a new password."
+msgstr "Indica tu correo y te enviaremos un enlace para elegir una nueva contraseña."
+
+#: accounts/
+msgid "Send reset link"
+msgstr "Enviar enlace de restablecimiento"
+
+#: accounts/
+msgid "Check your email"
+msgstr "Revisa tu correo"
+
+#: accounts/
+msgid "If an account exists for that email, we sent a link to reset the password."
+msgstr "Si existe una cuenta con ese correo, enviamos un enlace para restablecer la contraseña."
+
+#: accounts/
+msgid "Choose a new password"
+msgstr "Elige una nueva contraseña"
+
+#: accounts/
+msgid "Change password"
+msgstr "Cambiar contraseña"
+
+#: accounts/
+msgid "This password reset link is invalid or has expired."
+msgstr "Este enlace para restablecer la contraseña no es válido o ha caducado."
+
+#: accounts/
+msgid "Password changed"
+msgstr "Contraseña cambiada"
+
+#: accounts/
+msgid "Your password was changed. You can sign in now."
+msgstr "Tu contraseña fue cambiada. Ya puedes iniciar sesión."
+
+#: accounts/
+msgid "You asked to reset your password on whoWasThat. Open this link to choose a new one:"
+msgstr "Pediste restablecer tu contraseña en whoWasThat. Abre este enlace para elegir una nueva:"
+
+#: accounts/
+msgid "If you did not ask for this, ignore this email."
+msgstr "Si no lo pediste, ignora este correo."
+
+#: accounts/
+msgid "Reset your password on whoWasThat"
+msgstr "Restablece tu contraseña en whoWasThat"
+
+#: accounts/
+msgid "Welcome to whoWasThat! Open this link to confirm your email:"
+msgstr "¡Bienvenido a whoWasThat! Abre este enlace para confirmar tu correo:"
+
+#: accounts/
+msgid "If you did not create this account, ignore this email."
+msgstr "Si no creaste esta cuenta, ignora este correo."
+
+#: accounts/
+msgid "Confirm your email on whoWasThat"
+msgstr "Confirma tu correo en whoWasThat"
+
+#: accounts/
+msgid "Forgot your password?"
+msgstr "¿Olvidaste tu contraseña?"

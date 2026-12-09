@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block content %}
+<div class="form-card">
+  <h1 class="title">{% translate "Invalid link" %}</h1>
+  <p>{% translate "This confirmation link is invalid or has expired." %}</p>
+  <p class="muted small"><a href="{% url 'login' %}">{% translate "Sign in" %}</a></p>
+</div>
+{% endblock %}

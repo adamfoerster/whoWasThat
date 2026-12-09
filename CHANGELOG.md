@@ -4,6 +4,21 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-09
+
+### Added
+- Email sign-up with a public username (no `@`, unique ignoring case); email-only site login; a confirmation link sent after sign-up, with "Send again" (60 s throttle); password reset by email with pages in the site layout. Nothing is gated on verification yet.
+- SMTP configured through `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `EMAIL_TIMEOUT`; with no `EMAIL_HOST`, mail is only logged. `check --deploy` warns (`accounts.W001`) when it is unset.
+- `accounts.Profile` (migration `0001_initial`) and an `accounts` test package.
+- PT-BR and ES translations for the new strings.
+
+### Changed
+- Site login uses email instead of username. Admin login (`/admin/login/`) is unchanged.
+- STANDARD 1.6 now allows time-limited outbound email.
+
+### Upgrade note
+- Accounts created before 0.5.0 with no email cannot sign in on the site until an admin adds their email in Admin > Users; the same applies to accounts that share an email. Admin sign-in still uses the username.
+
 ## [0.4.1] - 2026-12-08
 
 ### Fixed

@@ -1,0 +1,8 @@
+{% load i18n %}{% autoescape off %}{% translate "Welcome to whoWasThat! Open this link to confirm your email:" %}
+
+{{ link }}
+
+{% translate "If you did not create this account, ignore this email." %}
+
+{{ site_url }}
+{% endautoescape %}

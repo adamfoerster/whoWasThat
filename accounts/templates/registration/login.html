@@ -8,6 +8,7 @@
   <input type="hidden" name="next" value="{{ next }}">
   <button class="btn btn--primary">{% translate "Sign in" %}</button>
   <p class="muted small">{% translate "Progress from this browser is copied to your account when you sign in." %}</p>
+  <p class="muted small"><a href="{% url 'password_reset' %}">{% translate "Forgot your password?" %}</a></p>
   <p class="muted small">{% translate "No account yet?" %} <a href="{% url 'signup' %}">{% translate "Create one" %}</a></p>
 </form>
 {% endblock %}
