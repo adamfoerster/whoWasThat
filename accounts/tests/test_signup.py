@@ -85,6 +85,7 @@ class SignUpTests(AccountsTestCase):
         maria = User.objects.get(username="maria")
         page = self.client.get(r["Location"])
         self.assertEqual(page.status_code, 200)
+        self.assertContains(page, "não conseguimos enviar o e-mail de confirmação")
         self.assertContains(page, 'action="/accounts/verify/resend/"')
         self.assertEqual(int(self.client.session["_auth_user_id"]), maria.pk)
 

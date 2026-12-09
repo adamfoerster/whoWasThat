@@ -55,3 +55,8 @@ class LoginTests(AccountsTestCase):
         r = self.client.post("/admin/login/?next=/admin/", {"username": "velho", "password": PASSWORD})
         self.assertEqual(r.status_code, 302)
         self.assertEqual(r["Location"], "/admin/")
+
+    def test_wrong_password_message_says_email(self):
+        r = self.login("joao@example.com", "errada")
+        self.assertContains(r, "um e-mail e uma senha corretos")
+        self.assertNotContains(r, "usuário")

@@ -318,3 +318,11 @@ msgstr "Confirme seu e-mail no whoWasThat"
 #: accounts/
 msgid "Forgot your password?"
 msgstr "Esqueceu a senha?"
+
+#: accounts/
+msgid "Please enter a correct email and password. Note that both fields may be case-sensitive."
+msgstr "Por favor, informe um e-mail e uma senha corretos. Note que ambos os campos podem diferenciar maiúsculas e minúsculas."
+
+#: accounts/
+msgid "Please wait a minute before asking for another email."
+msgstr "Aguarde um minuto antes de pedir outro e-mail."

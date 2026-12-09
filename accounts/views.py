@@ -39,6 +39,7 @@ def verify_email_sent(request):
         "registration/verify_sent.html",
         {
             "failed": request.GET.get("sent") == "0",
+            "throttled": request.GET.get("throttled") == "1",
             "verified": Profile.for_user(request.user).email_verified_at is not None,
         },
     )
@@ -65,7 +66,9 @@ def resend_verification(request):
     profile = Profile.for_user(request.user)
     sent_at = profile.verification_sent_at
     throttled = sent_at is not None and timezone.now() - sent_at < RESEND_THROTTLE
-    if profile.email_verified_at is None and request.user.email and not throttled:
+    if profile.email_verified_at is None and request.user.email:
+        if throttled:
+            return redirect(f"{reverse('verify_email_sent')}?throttled=1")
         if not send_verification_email(request, request.user):
             return redirect(f"{reverse('verify_email_sent')}?sent=0")
     return redirect("verify_email_sent")

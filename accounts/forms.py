@@ -1,6 +1,6 @@
 from django import forms
 from django.contrib.auth import authenticate
-from django.contrib.auth.forms import AuthenticationForm, UserCreationForm
+from django.contrib.auth.forms import AuthenticationForm, PasswordResetForm, UserCreationForm
 from django.contrib.auth.models import User
 from django.utils.translation import gettext_lazy as _
 
@@ -36,6 +36,11 @@ class SignUpForm(UserCreationForm):
 class EmailAuthenticationForm(AuthenticationForm):
     """Site login by email only. Admin keeps Django's username form."""
 
+    error_messages = {
+        **AuthenticationForm.error_messages,
+        "invalid_login": _("Please enter a correct email and password. Note that both fields may be case-sensitive."),
+    }
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.fields["username"] = forms.EmailField(
@@ -57,3 +62,11 @@ class EmailAuthenticationForm(AuthenticationForm):
         super().confirm_login_allowed(user)
         if getattr(user, "backend", None) != "accounts.backends.EmailBackend":
             raise self.get_invalid_login_error()
+
+
+class SingleAccountPasswordResetForm(PasswordResetForm):
+    """Refuse (silently) an email shared by more than one account."""
+
+    def get_users(self, email):
+        users = list(super().get_users(email))
+        return users if len(users) == 1 else []

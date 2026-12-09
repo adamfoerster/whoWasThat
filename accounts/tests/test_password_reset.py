@@ -27,3 +27,11 @@ class PasswordResetTests(AccountsTestCase):
         self.assertContains(
             self.client.get("/accounts/login/"), 'href="/accounts/password_reset/"'
         )
+
+    def test_shared_email_refused(self):
+        from django.contrib.auth.models import User
+
+        User.objects.create_user("outro", email="joao@example.com", password="x-y-z-12345")
+        r = self.client.post("/accounts/password_reset/", {"email": "joao@example.com"})
+        self.assertEqual(r["Location"], "/accounts/password_reset/done/")
+        self.assertEqual(len(mail.outbox), 0)

@@ -25,6 +25,7 @@ class VerifyEmailTests(AccountsTestCase):
     def test_valid_link_verifies(self):
         r = self.client.get(link(self.user))
         self.assertEqual(r.status_code, 200)
+        self.assertContains(r, "E-mail confirmado")
         self.assertIsNotNone(self.verified_at())
         self.assertNotIn("_auth_user_id", self.client.session)
 
@@ -43,7 +44,7 @@ class VerifyEmailTests(AccountsTestCase):
         token = email_verification_token.make_token(self.user)
         r = self.client.get(f"/accounts/verify/{uid}/{token}/")
         self.assertEqual(r.status_code, 400)
-        self.assertContains(r, "", status_code=400)
+        self.assertContains(r, "inválido ou expirou", status_code=400)
         self.assertIsNone(self.verified_at())
 
     def test_email_changed_400(self):
@@ -83,3 +84,26 @@ class ResendTests(AccountsTestCase):
     def test_get_405(self):
         self.client.login(username="joao", password=PASSWORD)
         self.assertEqual(self.client.get("/accounts/verify/resend/").status_code, 405)
+
+
+class ResendFollowupTests(AccountsTestCase):
+    def test_failed_send_also_throttles(self):
+        from django.test import override_settings
+
+        self.client.login(username="joao", password=PASSWORD)
+        with override_settings(EMAIL_BACKEND="accounts.tests.backends.FailingBackend"):
+            with self.assertLogs("accounts", "WARNING") as cm:
+                r = self.client.post("/accounts/verify/resend/")
+                self.assertEqual(r["Location"], "/accounts/verify/sent/?sent=0")
+                r = self.client.post("/accounts/verify/resend/")
+            self.assertEqual(len(cm.records), 1)  # second click never tried to send
+        self.assertEqual(r["Location"], "/accounts/verify/sent/?throttled=1")
+
+    def test_throttled_click_shows_message(self):
+        self.client.login(username="joao", password=PASSWORD)
+        self.client.post("/accounts/verify/resend/")
+        r = self.client.post("/accounts/verify/resend/")
+        self.assertEqual(r["Location"], "/accounts/verify/sent/?throttled=1")
+        page = self.client.get(r["Location"])
+        self.assertContains(page, "Aguarde um minuto")
+        self.assertNotContains(self.client.get("/accounts/verify/sent/"), "Aguarde um minuto")

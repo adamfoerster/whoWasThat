@@ -1,5 +1,4 @@
 from django.contrib.auth.models import User
-from django.core import mail
 
 from accounts.models import Profile
 from shows.tests.base import BaseShowTestCase

@@ -1,7 +1,7 @@
-from django.contrib.auth.views import LoginView
+from django.contrib.auth.views import LoginView, PasswordResetView
 from django.urls import include, path
 
-from .forms import EmailAuthenticationForm
+from .forms import EmailAuthenticationForm, SingleAccountPasswordResetForm
 from .views import SignUpView, resend_verification, verify_email, verify_email_sent
 
 urlpatterns = [
@@ -10,6 +10,11 @@ urlpatterns = [
         "login/",
         LoginView.as_view(authentication_form=EmailAuthenticationForm),
         name="login",
+    ),
+    path(
+        "password_reset/",
+        PasswordResetView.as_view(form_class=SingleAccountPasswordResetForm),
+        name="password_reset",
     ),
     path("verify/sent/", verify_email_sent, name="verify_email_sent"),
     path("verify/resend/", resend_verification, name="verify_email_resend"),

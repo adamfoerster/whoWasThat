@@ -10,6 +10,9 @@
   {% else %}
     <p>{% translate "We sent a confirmation link to your email. Open it to confirm your address." %}</p>
   {% endif %}
+  {% if throttled and not verified %}
+    <p class="muted">{% translate "Please wait a minute before asking for another email." %}</p>
+  {% endif %}
   {% if not verified %}
   <form method="post" action="{% url 'verify_email_resend' %}">
     {% csrf_token %}

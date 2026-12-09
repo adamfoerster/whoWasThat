@@ -16,6 +16,9 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Site login uses email instead of username. Admin login (`/admin/login/`) is unchanged.
 - STANDARD 1.6 now allows time-limited outbound email.
 
+### Fixed
+- Wrong-password message on the site login says email, not username; the 60 s resend throttle also covers failed sends and now shows a message; password reset is refused for an email shared by more than one account.
+
 ### Upgrade note
 - Accounts created before 0.5.0 with no email cannot sign in on the site until an admin adds their email in Admin > Users; the same applies to accounts that share an email. Admin sign-in still uses the username.
 
