@@ -1,0 +1,1512 @@
+{
+  "show": {
+    "name": "Beast Games",
+    "name_en": "Beast Games",
+    "name_es": "Beast Games",
+    "slug": "beast-games-1",
+    "description": "1.000 participantes disputam desafios eliminatórios criados por MrBeast, entre a Beast City e uma ilha particular, por um prêmio de US$ 5 milhões.",
+    "description_en": "1,000 contestants compete in elimination challenges created by MrBeast, between Beast City and a private island, for a US$5 million prize.",
+    "description_es": "1.000 concursantes compiten en desafíos eliminatorios creados por MrBeast, entre Beast City y una isla privada, por un premio de 5 millones de dólares.",
+    "year": 2024,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/447806/posters/6764197bb96c4.jpg",
+    "series": {
+      "name": "Beast Games",
+      "name_en": "Beast Games",
+      "name_es": "Beast Games",
+      "slug": "beast-games",
+      "description": "Reality de MrBeast no Prime Video: centenas de participantes enfrentam desafios eliminatórios, subornos e reviravoltas por um prêmio milionário.",
+      "description_en": "MrBeast's Prime Video reality show: hundreds of contestants face elimination challenges, bribes and twists for a multimillion-dollar prize.",
+      "description_es": "Reality de MrBeast en Prime Video: cientos de concursantes enfrentan desafíos eliminatorios, sobornos y giros por un premio millonario.",
+      "year": 2024,
+      "cover_url": "https://artworks.thetvdb.com/banners/v4/series/447806/posters/6913c03a0f6df.jpg"
+    },
+    "season": 1
+  },
+  "participants": [
+    {
+      "name": "201 - Robert Kim",
+      "short_description": "Jogador nº 201",
+      "short_description_en": "Player No. 201",
+      "short_description_es": "Jugador n.º 201",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "283 - Konstantin P.",
+      "short_description": "Jogador nº 283",
+      "short_description_en": "Player No. 283",
+      "short_description_es": "Jugador n.º 283",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "284 - Jackson Gutierrez",
+      "short_description": "Jogador nº 284",
+      "short_description_en": "Player No. 284",
+      "short_description_es": "Jugador n.º 284",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "367 - Julian G.",
+      "short_description": "Jogador nº 367",
+      "short_description_en": "Player No. 367",
+      "short_description_es": "Jugador n.º 367",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "462 - Jennifer Cheung",
+      "short_description": "Jogador nº 462",
+      "short_description_en": "Player No. 462",
+      "short_description_es": "Jugador n.º 462",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "33 - Braedon Sheppard",
+      "short_description": "Jogador nº 33",
+      "short_description_en": "Player No. 33",
+      "short_description_es": "Jugador n.º 33",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "39 - Phalisia Boothe",
+      "short_description": "Jogador nº 39",
+      "short_description_en": "Player No. 39",
+      "short_description_es": "Jugador n.º 39",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "64 - Sifu Alsup",
+      "short_description": "Jogador nº 64",
+      "short_description_en": "Player No. 64",
+      "short_description_es": "Jugador n.º 64",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "94 - Cece J.",
+      "short_description": "Jogador nº 94",
+      "short_description_en": "Player No. 94",
+      "short_description_es": "Jugador n.º 94",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "95 - Imani M.",
+      "short_description": "Jogador nº 95",
+      "short_description_en": "Player No. 95",
+      "short_description_es": "Jugador n.º 95",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "96 - Waziri Lawal",
+      "short_description": "Jogador nº 96",
+      "short_description_en": "Player No. 96",
+      "short_description_es": "Jugador n.º 96",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "97 - Nancy Tolbert",
+      "short_description": "Jogador nº 97",
+      "short_description_en": "Player No. 97",
+      "short_description_es": "Jugador n.º 97",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "125 - Austin Sprinz",
+      "short_description": "Jogador nº 125",
+      "short_description_en": "Player No. 125",
+      "short_description_es": "Jugador n.º 125",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "135 - Briana Sprinz",
+      "short_description": "Jogador nº 135",
+      "short_description_en": "Player No. 135",
+      "short_description_es": "Jugador n.º 135",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "160 - T-Lee McLaughlin",
+      "short_description": "Jogador nº 160",
+      "short_description_en": "Player No. 160",
+      "short_description_es": "Jugador n.º 160",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "254 - Amelia Mackey",
+      "short_description": "Jogador nº 254",
+      "short_description_en": "Player No. 254",
+      "short_description_es": "Jugador n.º 254",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "277 - Sharbel I.",
+      "short_description": "Jogador nº 277",
+      "short_description_en": "Player No. 277",
+      "short_description_es": "Jugador n.º 277",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "278 - Jason D.",
+      "short_description": "Jogador nº 278",
+      "short_description_en": "Player No. 278",
+      "short_description_es": "Jugador n.º 278",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "279 - Aranxza C.",
+      "short_description": "Jogador nº 279",
+      "short_description_en": "Player No. 279",
+      "short_description_es": "Jugador n.º 279",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "280 - Johnathan \"Johnny\" Y.",
+      "short_description": "Jogador nº 280",
+      "short_description_en": "Player No. 280",
+      "short_description_es": "Jugador n.º 280",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "281 - Brandon S.",
+      "short_description": "Jogador nº 281",
+      "short_description_en": "Player No. 281",
+      "short_description_es": "Jugador n.º 281",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "282 - Alonzo D.",
+      "short_description": "Jogador nº 282",
+      "short_description_en": "Player No. 282",
+      "short_description_es": "Jugador n.º 282",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "285 - Daniel O.",
+      "short_description": "Jogador nº 285",
+      "short_description_en": "Player No. 285",
+      "short_description_es": "Jugador n.º 285",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "286 - Michael A.",
+      "short_description": "Jogador nº 286",
+      "short_description_en": "Player No. 286",
+      "short_description_es": "Jugador n.º 286",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "287 - Aliyah E.",
+      "short_description": "Jogador nº 287",
+      "short_description_en": "Player No. 287",
+      "short_description_es": "Jugador n.º 287",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "186 - Kevin Eloy",
+      "short_description": "Jogador nº 186",
+      "short_description_en": "Player No. 186",
+      "short_description_es": "Jugador n.º 186",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "197 - Noah Martin",
+      "short_description": "Jogador nº 197",
+      "short_description_en": "Player No. 197",
+      "short_description_es": "Jugador n.º 197",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "202 - Cary Gutin",
+      "short_description": "Jogador nº 202",
+      "short_description_en": "Player No. 202",
+      "short_description_es": "Jugador n.º 202",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "203 - Jas Edo",
+      "short_description": "Jogador nº 203",
+      "short_description_en": "Player No. 203",
+      "short_description_es": "Jugador n.º 203",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "436 - Noah Sellers",
+      "short_description": "Jogador nº 436",
+      "short_description_en": "Player No. 436",
+      "short_description_es": "Jugador n.º 436",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "840 - Mya Iannuzzi",
+      "short_description": "Jogador nº 840",
+      "short_description_en": "Player No. 840",
+      "short_description_es": "Jugador n.º 840",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "170 - Alejandro Martin-Cruz",
+      "short_description": "Jogador nº 170",
+      "short_description_en": "Player No. 170",
+      "short_description_es": "Jugador n.º 170",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "196 - Walter B.",
+      "short_description": "Jogador nº 196",
+      "short_description_en": "Player No. 196",
+      "short_description_es": "Jugador n.º 196",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "232 - Elee Botani",
+      "short_description": "Jogador nº 232",
+      "short_description_en": "Player No. 232",
+      "short_description_es": "Jugador n.º 232",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "364 - Kaily Rockshead",
+      "short_description": "Jogador nº 364",
+      "short_description_en": "Player No. 364",
+      "short_description_es": "Jugador n.º 364",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "448 - Danielle C.",
+      "short_description": "Jogador nº 448",
+      "short_description_en": "Player No. 448",
+      "short_description_es": "Jugador n.º 448",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "644 - Andrew Penn",
+      "short_description": "Jogador nº 644",
+      "short_description_en": "Player No. 644",
+      "short_description_es": "Jugador n.º 644",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "646 - Kevin Downs",
+      "short_description": "Jogador nº 646",
+      "short_description_en": "Player No. 646",
+      "short_description_es": "Jugador n.º 646",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "726 - Erika Coleman",
+      "short_description": "Jogador nº 726",
+      "short_description_en": "Player No. 726",
+      "short_description_es": "Jugador n.º 726",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "814 - Lori Young",
+      "short_description": "Jogador nº 814",
+      "short_description_en": "Player No. 814",
+      "short_description_es": "Jugador n.º 814",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "898 - Davinci Crooks",
+      "short_description": "Jogador nº 898",
+      "short_description_en": "Player No. 898",
+      "short_description_es": "Jugador n.º 898",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "342 - Andrew",
+      "short_description": "Jogador nº 342",
+      "short_description_en": "Player No. 342",
+      "short_description_es": "Jugador n.º 342",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "985 - Kaden Ward",
+      "short_description": "Jogador nº 985",
+      "short_description_en": "Player No. 985",
+      "short_description_es": "Jugador n.º 985",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "719 - Katie",
+      "short_description": "Jogador nº 719",
+      "short_description_en": "Player No. 719",
+      "short_description_es": "Jugador n.º 719",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "370 - Benjamin G.",
+      "short_description": "Jogador nº 370",
+      "short_description_en": "Player No. 370",
+      "short_description_es": "Jugador n.º 370",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "374 - Cooper Fullmer",
+      "short_description": "Jogador nº 374",
+      "short_description_en": "Player No. 374",
+      "short_description_es": "Jugador n.º 374",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "405 - Samson Fullmer",
+      "short_description": "Jogador nº 405",
+      "short_description_en": "Player No. 405",
+      "short_description_es": "Jugador n.º 405",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "412 - Daniel Betts",
+      "short_description": "Jogador nº 412",
+      "short_description_en": "Player No. 412",
+      "short_description_es": "Jugador n.º 412",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "657 - Emilee",
+      "short_description": "Jogador nº 657",
+      "short_description_en": "Player No. 657",
+      "short_description_es": "Jugador n.º 657",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "660 - Chad",
+      "short_description": "Jogador nº 660",
+      "short_description_en": "Player No. 660",
+      "short_description_es": "Jugador n.º 660",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "741 - Johnathan",
+      "short_description": "Jogador nº 741",
+      "short_description_en": "Player No. 741",
+      "short_description_es": "Jugador n.º 741",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "635 - Matthew Q.",
+      "short_description": "Jogador nº 635",
+      "short_description_en": "Player No. 635",
+      "short_description_es": "Jugador n.º 635",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "601 - Nick Gray",
+      "short_description": "Jogador nº 601",
+      "short_description_en": "Player No. 601",
+      "short_description_es": "Jugador n.º 601",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "200 - Cindi Wu",
+      "short_description": "Jogador nº 200",
+      "short_description_en": "Player No. 200",
+      "short_description_es": "Jugador n.º 200",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "878 - Darrion Nguyen",
+      "short_description": "Jogador nº 878",
+      "short_description_en": "Player No. 878",
+      "short_description_es": "Jugador n.º 878",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "371 - Makayla C.",
+      "short_description": "Jogador nº 371",
+      "short_description_en": "Player No. 371",
+      "short_description_es": "Jugador n.º 371",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "451 - Bryson P.",
+      "short_description": "Jogador nº 451",
+      "short_description_en": "Player No. 451",
+      "short_description_es": "Jugador n.º 451",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "454 - Molly S.",
+      "short_description": "Jogador nº 454",
+      "short_description_en": "Player No. 454",
+      "short_description_es": "Jugador n.º 454",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "225 - Madison \"Maddie\" Lane",
+      "short_description": "Jogador nº 225",
+      "short_description_en": "Player No. 225",
+      "short_description_es": "Jugador n.º 225",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "251 - Harrison Schoen",
+      "short_description": "Jogador nº 251",
+      "short_description_en": "Player No. 251",
+      "short_description_es": "Jugador n.º 251",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "379 - Connor Dante",
+      "short_description": "Jogador nº 379",
+      "short_description_en": "Player No. 379",
+      "short_description_es": "Jugador n.º 379",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "455 - Princess K.",
+      "short_description": "Jogador nº 455",
+      "short_description_en": "Player No. 455",
+      "short_description_es": "Jugador n.º 455",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "486 - Devin Youngblood",
+      "short_description": "Jogador nº 486",
+      "short_description_en": "Player No. 486",
+      "short_description_es": "Jugador n.º 486",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "561 - Marissa",
+      "short_description": "Jogador nº 561",
+      "short_description_en": "Player No. 561",
+      "short_description_es": "Jugador n.º 561",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "573 - Canyon",
+      "short_description": "Jogador nº 573",
+      "short_description_en": "Player No. 573",
+      "short_description_es": "Jugador n.º 573",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "740 - Dylan Andrews",
+      "short_description": "Jogador nº 740",
+      "short_description_en": "Player No. 740",
+      "short_description_es": "Jugador n.º 740",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "915 - Trang Vo",
+      "short_description": "Jogador nº 915",
+      "short_description_en": "Player No. 915",
+      "short_description_es": "Jugador n.º 915",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "951 - Cassia Lyn",
+      "short_description": "Jogador nº 951",
+      "short_description_en": "Player No. 951",
+      "short_description_es": "Jugador n.º 951",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "797 - Kelly Mazzola",
+      "short_description": "Jogador nº 797",
+      "short_description_en": "Player No. 797",
+      "short_description_es": "Jugador n.º 797",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "672 - Timothy Broaddus",
+      "short_description": "Jogador nº 672",
+      "short_description_en": "Player No. 672",
+      "short_description_es": "Jugador n.º 672",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "514 - Jamal Waked",
+      "short_description": "Jogador nº 514",
+      "short_description_en": "Player No. 514",
+      "short_description_es": "Jugador n.º 514",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "895 - Laric Tolleson",
+      "short_description": "Jogador nº 895",
+      "short_description_en": "Player No. 895",
+      "short_description_es": "Jugador n.º 895",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "413 - Misha Antonov",
+      "short_description": "Jogador nº 413",
+      "short_description_en": "Player No. 413",
+      "short_description_es": "Jugador n.º 413",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "457 - Esteban Zepeda",
+      "short_description": "Jogador nº 457",
+      "short_description_en": "Player No. 457",
+      "short_description_es": "Jugador n.º 457",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "441 - Harrison Watkins",
+      "short_description": "Jogador nº 441",
+      "short_description_en": "Player No. 441",
+      "short_description_es": "Jugador n.º 441",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "711 - Brennan Moore",
+      "short_description": "Jogador nº 711",
+      "short_description_en": "Player No. 711",
+      "short_description_es": "Jugador n.º 711",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "250 - Ziad Ali",
+      "short_description": "Jogador nº 250",
+      "short_description_en": "Player No. 250",
+      "short_description_es": "Jugador n.º 250",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "784 - Dayna Flores",
+      "short_description": "Jogador nº 784",
+      "short_description_en": "Player No. 784",
+      "short_description_es": "Jugador n.º 784",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "237 - Nate Norell",
+      "short_description": "Jogador nº 237",
+      "short_description_en": "Player No. 237",
+      "short_description_es": "Jugador n.º 237",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "245 - Grayson Lewis",
+      "short_description": "Jogador nº 245",
+      "short_description_en": "Player No. 245",
+      "short_description_es": "Jugador n.º 245",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "339 - Janine Ayana Watkins",
+      "short_description": "Jogador nº 339",
+      "short_description_en": "Player No. 339",
+      "short_description_es": "Jugador n.º 339",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "361 - Justin McKendry",
+      "short_description": "Jogador nº 361",
+      "short_description_en": "Player No. 361",
+      "short_description_es": "Jugador n.º 361",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "406 - Karim Arafa",
+      "short_description": "Jogador nº 406",
+      "short_description_en": "Player No. 406",
+      "short_description_es": "Jugador n.º 406",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "409 - Ellie Joseph",
+      "short_description": "Jogador nº 409",
+      "short_description_en": "Player No. 409",
+      "short_description_es": "Jugador n.º 409",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "435 - Austin \"Auzi\" Films",
+      "short_description": "Jogador nº 435",
+      "short_description_en": "Player No. 435",
+      "short_description_es": "Jugador n.º 435",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "494 - Matthew Dallin",
+      "short_description": "Jogador nº 494",
+      "short_description_en": "Player No. 494",
+      "short_description_es": "Jugador n.º 494",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "499 - Jordan Egbert",
+      "short_description": "Jogador nº 499",
+      "short_description_en": "Player No. 499",
+      "short_description_es": "Jugador n.º 499",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "517 - Kendra Fuller",
+      "short_description": "Jogador nº 517",
+      "short_description_en": "Player No. 517",
+      "short_description_es": "Jugador n.º 517",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "527 - Hazim Arafa",
+      "short_description": "Jogador nº 527",
+      "short_description_en": "Player No. 527",
+      "short_description_es": "Jugador n.º 527",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "536 - Annie Rutman",
+      "short_description": "Jogador nº 536",
+      "short_description_en": "Player No. 536",
+      "short_description_es": "Jugador n.º 536",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "545 - Rebecca Mali",
+      "short_description": "Jogador nº 545",
+      "short_description_en": "Player No. 545",
+      "short_description_es": "Jugador n.º 545",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "554 - Arnold",
+      "short_description": "Jogador nº 554",
+      "short_description_en": "Player No. 554",
+      "short_description_es": "Jugador n.º 554",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "559 - Ava Redding",
+      "short_description": "Jogador nº 559",
+      "short_description_en": "Player No. 559",
+      "short_description_es": "Jugador n.º 559",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "616 - Natalia Abonza",
+      "short_description": "Jogador nº 616",
+      "short_description_en": "Player No. 616",
+      "short_description_es": "Jugador n.º 616",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "631 - Ke'Noah \"Keno\"",
+      "short_description": "Jogador nº 631",
+      "short_description_en": "Player No. 631",
+      "short_description_es": "Jugador n.º 631",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "696 - Julie Anaya",
+      "short_description": "Jogador nº 696",
+      "short_description_en": "Player No. 696",
+      "short_description_es": "Jugador n.º 696",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "703 - Jenicia Rios Sandoval",
+      "short_description": "Jogador nº 703",
+      "short_description_en": "Player No. 703",
+      "short_description_es": "Jugador n.º 703",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "723 - Christian Davis",
+      "short_description": "Jogador nº 723",
+      "short_description_en": "Player No. 723",
+      "short_description_es": "Jugador n.º 723",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "736 - Piper O'Donnell",
+      "short_description": "Jogador nº 736",
+      "short_description_en": "Player No. 736",
+      "short_description_es": "Jugador n.º 736",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "744 - Cornelia Barnwell",
+      "short_description": "Jogador nº 744",
+      "short_description_en": "Player No. 744",
+      "short_description_es": "Jugador n.º 744",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "781 - Ivy Odom",
+      "short_description": "Jogador nº 781",
+      "short_description_en": "Player No. 781",
+      "short_description_es": "Jugador n.º 781",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "803 - Matthew \"Matt\" Knowlton",
+      "short_description": "Jogador nº 803",
+      "short_description_en": "Player No. 803",
+      "short_description_es": "Jugador n.º 803",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "852 - Madison Yates",
+      "short_description": "Jogador nº 852",
+      "short_description_en": "Player No. 852",
+      "short_description_es": "Jugador n.º 852",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "858 - David Giorgi",
+      "short_description": "Jogador nº 858",
+      "short_description_en": "Player No. 858",
+      "short_description_es": "Jugador n.º 858",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "886 - Montse Lewin Meija",
+      "short_description": "Jogador nº 886",
+      "short_description_en": "Player No. 886",
+      "short_description_es": "Jugador n.º 886",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "976 - Daffne Cruz",
+      "short_description": "Jogador nº 976",
+      "short_description_en": "Player No. 976",
+      "short_description_es": "Jugador n.º 976",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "991 - Jeremy Grant",
+      "short_description": "Jogador nº 991",
+      "short_description_en": "Player No. 991",
+      "short_description_es": "Jugador n.º 991",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": "https://static.wikia.nocookie.net/misterbeast/images/c/c6/Jeremy.png/revision/latest?cb=20210905074031"
+    },
+    {
+      "name": "182 - Monece Starling",
+      "short_description": "Jogador nº 182",
+      "short_description_en": "Player No. 182",
+      "short_description_es": "Jugador n.º 182",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "626 - Rikeyah \"Stitch\"",
+      "short_description": "Jogador nº 626",
+      "short_description_en": "Player No. 626",
+      "short_description_es": "Jugador n.º 626",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "952 - Mia Speight",
+      "short_description": "Jogador nº 952",
+      "short_description_en": "Player No. 952",
+      "short_description_es": "Jugador n.º 952",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "351 - Johnel \"Nelly\" Crux",
+      "short_description": "Jogador nº 351",
+      "short_description_en": "Player No. 351",
+      "short_description_es": "Jugador n.º 351",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "907 - Jesica Simon",
+      "short_description": "Jogador nº 907",
+      "short_description_en": "Player No. 907",
+      "short_description_es": "Jugador n.º 907",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "990 - Eric Montanez",
+      "short_description": "Jogador nº 990",
+      "short_description_en": "Player No. 990",
+      "short_description_es": "Jugador n.º 990",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "359 - Colton Cortese",
+      "short_description": "Jogador nº 359",
+      "short_description_en": "Player No. 359",
+      "short_description_es": "Jugador n.º 359",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "539 - Akira Andrews",
+      "short_description": "Jogador nº 539",
+      "short_description_en": "Player No. 539",
+      "short_description_es": "Jugador n.º 539",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "865 - Bethany Dawson",
+      "short_description": "Jogador nº 865",
+      "short_description_en": "Player No. 865",
+      "short_description_es": "Jugador n.º 865",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "380 - Dean \"Deano\" Viana",
+      "short_description": "Jogador nº 380",
+      "short_description_en": "Player No. 380",
+      "short_description_es": "Jugador n.º 380",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "697 - Jazmine Robinson",
+      "short_description": "Jogador nº 697",
+      "short_description_en": "Player No. 697",
+      "short_description_es": "Jugador n.º 697",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "453 - Michael Robert House",
+      "short_description": "Jogador nº 453",
+      "short_description_en": "Player No. 453",
+      "short_description_es": "Jugador n.º 453",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "566 - JC Gallego Iori",
+      "short_description": "Jogador nº 566",
+      "short_description_en": "Player No. 566",
+      "short_description_es": "Jugador n.º 566",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "817 - Brittney \"Queen\" Thornton",
+      "short_description": "Jogador nº 817",
+      "short_description_en": "Player No. 817",
+      "short_description_es": "Jugador n.º 817",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "930 - Patrick Carroll Jr.",
+      "short_description": "Jogador nº 930",
+      "short_description_en": "Player No. 930",
+      "short_description_es": "Jugador n.º 930",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "424 - Courtney Ferris",
+      "short_description": "Jogador nº 424",
+      "short_description_en": "Player No. 424",
+      "short_description_es": "Jugador n.º 424",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "937 - Emma Nelson",
+      "short_description": "Jogador nº 937",
+      "short_description_en": "Player No. 937",
+      "short_description_es": "Jugador n.º 937",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "947 - Yesenia Hernandez Jaime",
+      "short_description": "Jogador nº 947",
+      "short_description_en": "Player No. 947",
+      "short_description_es": "Jugador n.º 947",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "974 - Gage Gallagher",
+      "short_description": "Jogador nº 974",
+      "short_description_en": "Player No. 974",
+      "short_description_es": "Jugador n.º 974",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "830 - Twana Barnett",
+      "short_description": "Jogador nº 830",
+      "short_description_en": "Player No. 830",
+      "short_description_es": "Jugador n.º 830",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "831 - Jeffrey Randall Allen",
+      "short_description": "Jogador nº 831",
+      "short_description_en": "Player No. 831",
+      "short_description_es": "Jugador n.º 831",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": null
+    },
+    {
+      "name": "375 - David the Baker",
+      "short_description": "Jogador nº 201",
+      "short_description_en": "Player No. 201",
+      "short_description_es": "Jugador n.º 201",
+      "long_description": "Um dos 1.000 jogadores que entram em Beast Games atrás do prêmio de US$ 5 milhões.",
+      "long_description_en": "One of the 1,000 players who enter Beast Games chasing the US$5 million prize.",
+      "long_description_es": "Uno de los 1.000 jugadores que entran en Beast Games en busca del premio de 5 millones de dólares.",
+      "photo_url": "https://static.wikia.nocookie.net/misterbeast/images/9/9f/Davidthebaker.webp/revision/latest?cb=20230712195132"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "1,000 People Fight for $5,000,000",
+      "air_date": "2024-12-19",
+      "eliminated": [
+        "201 - Robert Kim",
+        "283 - Konstantin P.",
+        "284 - Jackson Gutierrez",
+        "367 - Julian G.",
+        "462 - Jennifer Cheung",
+        "33 - Braedon Sheppard",
+        "39 - Phalisia Boothe",
+        "64 - Sifu Alsup",
+        "94 - Cece J.",
+        "95 - Imani M.",
+        "96 - Waziri Lawal",
+        "97 - Nancy Tolbert",
+        "125 - Austin Sprinz",
+        "135 - Briana Sprinz",
+        "160 - T-Lee McLaughlin",
+        "254 - Amelia Mackey",
+        "277 - Sharbel I.",
+        "278 - Jason D.",
+        "279 - Aranxza C.",
+        "280 - Johnathan \"Johnny\" Y.",
+        "281 - Brandon S.",
+        "282 - Alonzo D.",
+        "285 - Daniel O.",
+        "286 - Michael A.",
+        "186 - Kevin Eloy",
+        "197 - Noah Martin",
+        "202 - Cary Gutin",
+        "203 - Jas Edo",
+        "436 - Noah Sellers",
+        "840 - Mya Iannuzzi",
+        "170 - Alejandro Martin-Cruz",
+        "196 - Walter B.",
+        "232 - Elee Botani",
+        "364 - Kaily Rockshead",
+        "448 - Danielle C.",
+        "644 - Andrew Penn",
+        "646 - Kevin Downs",
+        "726 - Erika Coleman",
+        "814 - Lori Young",
+        "375 - David the Baker"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "493 People Trapped In My City",
+      "air_date": "2024-12-19",
+      "eliminated": [
+        "342 - Andrew",
+        "985 - Kaden Ward",
+        "719 - Katie",
+        "370 - Benjamin G.",
+        "374 - Cooper Fullmer",
+        "405 - Samson Fullmer",
+        "412 - Daniel Betts",
+        "657 - Emilee",
+        "635 - Matthew Q.",
+        "601 - Nick Gray",
+        "200 - Cindi Wu",
+        "878 - Darrion Nguyen",
+        "371 - Makayla C.",
+        "451 - Bryson P.",
+        "454 - Molly S."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "The Solitary Experiment",
+      "air_date": "2024-12-26",
+      "eliminated": [
+        "225 - Madison \"Maddie\" Lane",
+        "251 - Harrison Schoen",
+        "379 - Connor Dante",
+        "455 - Princess K."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Golden Ticket",
+      "air_date": "2025-01-02",
+      "eliminated": [
+        "486 - Devin Youngblood",
+        "561 - Marissa",
+        "573 - Canyon",
+        "740 - Dylan Andrews",
+        "915 - Trang Vo",
+        "951 - Cassia Lyn"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Fight to Win a Private Island",
+      "air_date": "2025-01-09",
+      "eliminated": [
+        "797 - Kelly Mazzola",
+        "672 - Timothy Broaddus",
+        "514 - Jamal Waked",
+        "895 - Laric Tolleson",
+        "413 - Misha Antonov",
+        "457 - Esteban Zepeda",
+        "441 - Harrison Watkins"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Physical, Mental, Chance...Your Choice",
+      "air_date": "2025-01-16",
+      "eliminated": [
+        "711 - Brennan Moore",
+        "250 - Ziad Ali",
+        "784 - Dayna Flores",
+        "237 - Nate Norell",
+        "245 - Grayson Lewis",
+        "339 - Janine Ayana Watkins",
+        "361 - Justin McKendry",
+        "406 - Karim Arafa",
+        "409 - Ellie Joseph",
+        "494 - Matthew Dallin",
+        "499 - Jordan Egbert",
+        "517 - Kendra Fuller",
+        "527 - Hazim Arafa",
+        "536 - Annie Rutman",
+        "545 - Rebecca Mali",
+        "554 - Arnold",
+        "559 - Ava Redding",
+        "616 - Natalia Abonza",
+        "631 - Ke'Noah \"Keno\"",
+        "696 - Julie Anaya",
+        "703 - Jenicia Rios Sandoval",
+        "723 - Christian Davis",
+        "736 - Piper O'Donnell",
+        "744 - Cornelia Barnwell",
+        "781 - Ivy Odom",
+        "803 - Matthew \"Matt\" Knowlton",
+        "852 - Madison Yates",
+        "858 - David Giorgi",
+        "886 - Montse Lewin Meija",
+        "976 - Daffne Cruz",
+        "991 - Jeremy Grant"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Elimination Train",
+      "air_date": "2025-01-23",
+      "eliminated": [
+        "435 - Austin \"Auzi\" Films",
+        "182 - Monece Starling",
+        "626 - Rikeyah \"Stitch\"",
+        "952 - Mia Speight",
+        "351 - Johnel \"Nelly\" Crux",
+        "907 - Jesica Simon",
+        "990 - Eric Montanez",
+        "359 - Colton Cortese",
+        "539 - Akira Andrews",
+        "865 - Bethany Dawson"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Betray Your Friend for $1,000,000",
+      "air_date": "2025-01-30",
+      "eliminated": [
+        "380 - Dean \"Deano\" Viana",
+        "697 - Jazmine Robinson"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Bribe Your Way to the Finale",
+      "air_date": "2025-02-06",
+      "eliminated": [
+        "453 - Michael Robert House",
+        "566 - JC Gallego Iori",
+        "817 - Brittney \"Queen\" Thornton",
+        "930 - Patrick Carroll Jr."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "$10,000,000 Coin Flip",
+      "air_date": "2025-02-13",
+      "eliminated": [
+        "424 - Courtney Ferris",
+        "937 - Emma Nelson",
+        "947 - Yesenia Hernandez Jaime",
+        "974 - Gage Gallagher"
+      ]
+    }
+  ]
+}

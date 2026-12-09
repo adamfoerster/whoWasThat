@@ -1,0 +1,1177 @@
+{
+  "show": {
+    "name": "Physical 100: México",
+    "name_en": "Physical 100: Mexico",
+    "name_es": "Habilidad Física 100: México",
+    "slug": "physical-100-mexico",
+    "description": "Cem atletas, lutadores, militares, celebridades e gente de todas as profissões do México entram na arena para provas extremas de força, resistência e estratégia. A cada desafio, parte do grupo vai embora, até restar o atleta definitivo do país.",
+    "description_en": "One hundred athletes, wrestlers, soldiers, celebrities and people from every walk of life in Mexico enter the arena for extreme tests of strength, endurance and strategy. After each challenge, part of the group goes home until Mexico's ultimate athlete remains.",
+    "description_es": "Cien atletas, luchadores, militares, celebridades y gente de todas las profesiones de México entran a la arena para pruebas extremas de fuerza, resistencia y estrategia. Con cada desafío, parte del grupo se va a casa, hasta que queda el atleta definitivo del país.",
+    "year": 2026,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/481514/posters/6aac56ccf3cbc.jpg"
+  },
+  "participants": [
+    {
+      "name": "Ángel Quintero",
+      "short_description": "Corredor de obstáculos de Naucalpan, com passagem por Spartan Race e HYROX",
+      "short_description_en": "Obstacle course racer from Naucalpan with a Spartan Race and HYROX background",
+      "short_description_es": "Corredor de obstáculos de Naucalpan, con trayectoria en Spartan Race y HYROX",
+      "long_description": "Corredor de obstáculos de Naucalpan, com passagem por Spartan Race e HYROX. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Obstacle course racer from Naucalpan with a Spartan Race and HYROX background. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Corredor de obstáculos de Naucalpan, con trayectoria en Spartan Race y HYROX. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/QLo5uzeycCR6WZrKYXJbSZ.jpg"
+    },
+    {
+      "name": "Jesús Cárcamo",
+      "short_description": "Integrante do Exército Mexicano",
+      "short_description_en": "Member of the Mexican Army",
+      "short_description_es": "Integrante del Ejército Mexicano",
+      "long_description": "Integrante do Exército Mexicano. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Member of the Mexican Army. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Integrante del Ejército Mexicano. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/ceZmuhmdksrgKkh98ZhfLS.jpg"
+    },
+    {
+      "name": "Aldo Gutiérrez",
+      "short_description": "Lutador olímpico de luta greco-romana",
+      "short_description_en": "Olympic Greco-Roman wrestler",
+      "short_description_es": "Luchador olímpico de lucha grecorromana",
+      "long_description": "Lutador olímpico de luta greco-romana. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic Greco-Roman wrestler. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Luchador olímpico de lucha grecorromana. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/AmtCLcwEGmKShrFbmLHSSK.jpg"
+    },
+    {
+      "name": "Mariana Khalil",
+      "short_description": "Atleta de CrossFit, treinadora e advogada",
+      "short_description_en": "CrossFit athlete, coach and lawyer",
+      "short_description_es": "Atleta de CrossFit, entrenadora y abogada",
+      "long_description": "Atleta de CrossFit, treinadora e advogada. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "CrossFit athlete, coach and lawyer. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de CrossFit, entrenadora y abogada. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/wq3QSf9hqUSitDh8Kkh4AF.jpg"
+    },
+    {
+      "name": "Jahir Ocampo",
+      "short_description": "Saltador olímpico",
+      "short_description_en": "Olympic diver",
+      "short_description_es": "Clavadista olímpico",
+      "long_description": "Saltador olímpico. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic diver. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Clavadista olímpico. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/MbBaczKFvZmo5hkQb7MdNZ.jpg"
+    },
+    {
+      "name": "Freddy Bautista",
+      "short_description": "Pedreiro e criador de conteúdo, o \"Pedreiro Lendário\"",
+      "short_description_en": "Bricklayer and content creator, \"the Legendary Bricklayer\"",
+      "short_description_es": "Albañil y creador de contenido, \"El Albañil Legendario\"",
+      "long_description": "Pedreiro e criador de conteúdo, o \"Pedreiro Lendário\". Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bricklayer and content creator, \"the Legendary Bricklayer\". One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Albañil y creador de contenido, \"El Albañil Legendario\". Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/Q46Em3ZHYetP3wiASfagrE.jpg"
+    },
+    {
+      "name": "Pascal Nadaud",
+      "short_description": "Ex-jogador de rúgbi",
+      "short_description_en": "Former rugby player",
+      "short_description_es": "Exjugador de rugby",
+      "long_description": "Ex-jogador de rúgbi. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Former rugby player. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Exjugador de rugby. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/y9xtjy9GrcamA4V4qi2f8F.jpg"
+    },
+    {
+      "name": "Iván Guerra",
+      "short_description": "Jogador de vôlei e criador de conteúdo, conhecido como \"Mestre Bloqueador\"",
+      "short_description_en": "Volleyball player and content creator known as the \"Master Blocker\"",
+      "short_description_es": "Jugador de voleibol y creador de contenido, conocido como \"Maestro Bloqueador\"",
+      "long_description": "Jogador de vôlei e criador de conteúdo, conhecido como \"Mestre Bloqueador\". Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Volleyball player and content creator known as the \"Master Blocker\". One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Jugador de voleibol y creador de contenido, conocido como \"Maestro Bloqueador\". Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/2wEYHj384gKSQQ7xtfyrxE.jpg"
+    },
+    {
+      "name": "Jazmín Lira",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/APzd594VfHymq732mnsdQZ.jpg"
+    },
+    {
+      "name": "George Herrera",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/qByD6rBbHaYo2udZyZ6y3F.jpg"
+    },
+    {
+      "name": "Dominick Ficachi",
+      "short_description": "Jogador profissional de basquete",
+      "short_description_en": "Professional basketball player",
+      "short_description_es": "Basquetbolista profesional",
+      "long_description": "Jogador profissional de basquete. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Professional basketball player. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Basquetbolista profesional. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/AvcunMppr7EDQjXsvVbqFK.jpg"
+    },
+    {
+      "name": "Paulina Haro",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Daniela Fainus",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/4q48erFi6sPKSNSg9sEmZL.jpg"
+    },
+    {
+      "name": "Daghni Fresco",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Angel Herrera",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Miguel de Lara Ojeda",
+      "short_description": "Nadador olímpico",
+      "short_description_en": "Olympic swimmer",
+      "short_description_es": "Nadador olímpico",
+      "long_description": "Nadador olímpico. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic swimmer. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Nadador olímpico. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://playersoflife.com/wp-content/uploads/2024/07/MIGUEL-LARA.jpg"
+    },
+    {
+      "name": "Juan Francisco Estrada",
+      "short_description": "Boxeador",
+      "short_description_en": "Boxer",
+      "short_description_es": "Boxeador",
+      "long_description": "Boxeador. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Boxer. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Boxeador. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/d8Ifaj1hyJAFto4Lowl3oRxdEHQ.jpg"
+    },
+    {
+      "name": "Ambar Garnica",
+      "short_description": "Lutadora olímpica",
+      "short_description_en": "Olympic wrestler",
+      "short_description_es": "Luchadora olímpica",
+      "long_description": "Lutadora olímpica. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic wrestler. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Luchadora olímpica. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/D8TFjTS62VygioCyeWJTXZ.jpg"
+    },
+    {
+      "name": "Mikel España",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Jane Valencia",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Brandon Díaz",
+      "short_description": "Lutador olímpico",
+      "short_description_en": "Olympic wrestler",
+      "short_description_es": "Luchador olímpico",
+      "long_description": "Lutador olímpico. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic wrestler. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Luchador olímpico. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luis Mora",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Yolotl Cabral",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Emmanuel Benítez",
+      "short_description": "Atleta de lutas",
+      "short_description_en": "Combat sports athlete",
+      "short_description_es": "Atleta de deportes de combate",
+      "long_description": "Atleta de lutas. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Combat sports athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de deportes de combate. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/PB8gesvRs8LHX58JVJ5ZNb.jpg"
+    },
+    {
+      "name": "Daniel Jiménez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "José Hermosillo",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Dulce Velázquez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Eduardo Ávila (Judoman)",
+      "short_description": "Judoca, ex-competidor do Exatlón México",
+      "short_description_en": "Judoka and former Exatlón México competitor",
+      "short_description_es": "Yudoca y exparticipante de Exatlón México",
+      "long_description": "Judoca, ex-competidor do Exatlón México. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Judoka and former Exatlón México competitor. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Yudoca y exparticipante de Exatlón México. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/omMTpG2nmBz1FXQXUuBiL14qPC8.jpg"
+    },
+    {
+      "name": "Elías Richo",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Omar Zamitiz",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Tony Gastelum",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/iyGqyh3ST7ZHmSY3JoGwPL.jpg"
+    },
+    {
+      "name": "Julio Córdova",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mariana Caballero",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Aldo Márquez",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Laura Burgos",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Gladys Ávila",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Marcelino Padilla",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Quique Luna",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mariana Meza",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Israel Alarcon",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Carlos Salcido",
+      "short_description": "Ex-jogador de futebol",
+      "short_description_en": "Former footballer",
+      "short_description_es": "Exfutbolista",
+      "long_description": "Ex-jogador de futebol. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Former footballer. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Exfutbolista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/4EwY2Q6r8LcopxthTsTsBF.jpg"
+    },
+    {
+      "name": "Karen Lara",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/PXrdoS6KTjuBoRNJudtLXL.jpg"
+    },
+    {
+      "name": "Francisco Bolaños",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Alonso Xopin",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Carlos Santamaría",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Marlene Coronel",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mau Otero",
+      "short_description": "Atleta",
+      "short_description_en": "Athlete",
+      "short_description_es": "Atleta",
+      "long_description": "Atleta. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/cetNUi9qeAZgLyxwaSutVL.jpg"
+    },
+    {
+      "name": "Alejandra Gamboa",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sergio González",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Fernanda Díaz",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Irma García",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Vanessa Huppenkothen",
+      "short_description": "Apresentadora esportiva",
+      "short_description_en": "Sports TV presenter",
+      "short_description_es": "Presentadora deportiva",
+      "long_description": "Apresentadora esportiva. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Sports TV presenter. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Presentadora deportiva. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/UAESZNHkyLGjLWo6QU2oTY.jpg"
+    },
+    {
+      "name": "Místico (Luis Ignacio Urive Alvirde)",
+      "short_description": "Astro da luta livre mexicana, conhecido como Místico",
+      "short_description_en": "Lucha libre star known as Místico",
+      "short_description_es": "Estrella de la lucha libre conocida como Místico",
+      "long_description": "Astro da luta livre mexicana, conhecido como Místico. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Lucha libre star known as Místico. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Estrella de la lucha libre conocida como Místico. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/VansJG6bnQfsdvnAaJPgUZ.jpg"
+    },
+    {
+      "name": "Diana Ferrer",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Javier Rojo",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Adrián Chavira",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luis Hans",
+      "short_description": "Bombeiro",
+      "short_description_en": "Firefighter",
+      "short_description_es": "Bombero",
+      "long_description": "Bombeiro. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Firefighter. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Bombero. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mónica de la Torre",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Beto Heragui",
+      "short_description": "Personal trainer e modelo",
+      "short_description_en": "Personal trainer and model",
+      "short_description_es": "Entrenador personal y modelo",
+      "long_description": "Personal trainer e modelo. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Personal trainer and model. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Entrenador personal y modelo. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Patrick Loliger",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/8AK2LQpvKXctY5hE5fLfML.jpg"
+    },
+    {
+      "name": "Kevin Palacios",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Pee Wee",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Nico Guzman",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luis Pride",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/Le3sZqi8YL6EcFo9kxHdXP.jpg"
+    },
+    {
+      "name": "Soberano Jr.",
+      "short_description": "Lutador de lucha libre",
+      "short_description_en": "Lucha libre wrestler",
+      "short_description_es": "Luchador de lucha libre",
+      "long_description": "Lutador de lucha libre. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Lucha libre wrestler. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Luchador de lucha libre. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/xe9SdpqsosDXUTDskxydmK04osz.jpg"
+    },
+    {
+      "name": "Manuel Vázquez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Michelle Guirado",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Roberto Saavedra",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Venom",
+      "short_description": "Artista e fisiculturista",
+      "short_description_en": "Performer and bodybuilder",
+      "short_description_es": "Artista y fisicoculturista",
+      "long_description": "Artista e fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Performer and bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Artista y fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Emmanuel Mejia",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Karla Torres",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "David Olvera",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Natalia González",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Victoria Reyes",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Atlantis Jr.",
+      "short_description": "Lutador de lucha libre",
+      "short_description_en": "Lucha libre wrestler",
+      "short_description_es": "Luchador de lucha libre",
+      "long_description": "Lutador de lucha libre. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Lucha libre wrestler. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Luchador de lucha libre. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/sseHBRV4dgdN9WPhMGcP2PxgifU.jpg"
+    },
+    {
+      "name": "Liliana Ibáñez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/FpHbKoFqE9bsEpvAqBmDuE.jpg"
+    },
+    {
+      "name": "Cecilia Tamayo-Garza",
+      "short_description": "Velocista olímpica",
+      "short_description_en": "Olympic sprinter",
+      "short_description_es": "Velocista olímpica",
+      "long_description": "Velocista olímpica. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Olympic sprinter. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Velocista olímpica. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Lazy Boy",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Uriel Gutiérrez",
+      "short_description": "Atleta de strongman",
+      "short_description_en": "Strongman athlete",
+      "short_description_es": "Atleta de strongman",
+      "long_description": "Atleta de strongman. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Strongman athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de strongman. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Eduardo Sánchez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Roldán Goldbaum",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Raul Flores",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Isaías Paez",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Gabriela Rodríguez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Jona Herrera",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Alberto Castañeda",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luis Hernández (El Matador)",
+      "short_description": "Ex-atacante da seleção mexicana, conhecido como El Matador, com quatro gols na Copa do Mundo de 1998",
+      "short_description_en": "Former Mexico striker known as El Matador, with four goals at the 1998 World Cup",
+      "short_description_es": "Exdelantero de la selección mexicana, conocido como El Matador, con cuatro goles en el Mundial de 1998",
+      "long_description": "Ex-atacante da seleção mexicana, conhecido como El Matador, com quatro gols na Copa do Mundo de 1998. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Former Mexico striker known as El Matador, with four goals at the 1998 World Cup. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Exdelantero de la selección mexicana, conocido como El Matador, con cuatro goles en el Mundial de 1998. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/nIJplrarh8DuyQG0zrB69ITZ8YS.jpg"
+    },
+    {
+      "name": "Marco Pardo",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Jesús Tonatiú López",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Cynthia Flores",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Elías Athié",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Anita Martínez",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mike González",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sonrix",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://cdn.mos.cms.futurecdn.net/A9yMJwPRTXToX5cCLD9nRL.jpg"
+    },
+    {
+      "name": "Jorge Cantú",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Ztimpy",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Jesús Gama Jr.",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Carmen Baqué",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": "https://image.tmdb.org/t/p/h632/tNuM47Fb5kxPYC11a72iylhHgBs.jpg"
+    },
+    {
+      "name": "Santos Gabriel",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Daniel Bernal",
+      "short_description": "Participante do Physical 100: México",
+      "short_description_en": "Physical 100: Mexico contestant",
+      "short_description_es": "Participante de Habilidad Física 100: México",
+      "long_description": "Um dos cem participantes que entram na arena do Physical 100: México em busca do título de atleta definitivo do país.",
+      "long_description_en": "One of the hundred contestants who enter the Physical 100: Mexico arena in search of the title of the country's ultimate athlete.",
+      "long_description_es": "Uno de los cien participantes que entran a la arena de Habilidad Física 100: México en busca del título de atleta definitivo del país.",
+      "photo_url": null
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "The Calling of the 100",
+      "air_date": "2026-09-16",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Natural Selection",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Patrick Loliger",
+        "Kevin Palacios",
+        "Pee Wee",
+        "Nico Guzman",
+        "Luis Pride",
+        "Soberano Jr.",
+        "Manuel Vázquez",
+        "Michelle Guirado",
+        "Roberto Saavedra",
+        "Venom",
+        "Emmanuel Mejia",
+        "Karla Torres",
+        "David Olvera",
+        "Natalia González",
+        "Victoria Reyes",
+        "Atlantis Jr.",
+        "Liliana Ibáñez",
+        "Cecilia Tamayo-Garza",
+        "Lazy Boy",
+        "Uriel Gutiérrez",
+        "Eduardo Sánchez",
+        "Roldán Goldbaum",
+        "Raul Flores",
+        "Isaías Paez",
+        "Gabriela Rodríguez",
+        "Jona Herrera",
+        "Alberto Castañeda",
+        "Luis Hernández (El Matador)",
+        "Marco Pardo",
+        "Jesús Tonatiú López",
+        "Cynthia Flores",
+        "Elías Athié",
+        "Anita Martínez",
+        "Mike González",
+        "Sonrix",
+        "Jorge Cantú",
+        "Ztimpy",
+        "Jesús Gama Jr.",
+        "Carmen Baqué",
+        "Santos Gabriel",
+        "Daniel Bernal"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Survival of the Fittest",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Vanessa Huppenkothen",
+        "Místico (Luis Ignacio Urive Alvirde)",
+        "Diana Ferrer",
+        "Javier Rojo",
+        "Adrián Chavira",
+        "Luis Hans",
+        "Mónica de la Torre",
+        "Beto Heragui"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Weight of Decisions",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Fernanda Díaz",
+        "Irma García"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Back from the Dead",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Israel Alarcon",
+        "Carlos Salcido",
+        "Karen Lara",
+        "Francisco Bolaños",
+        "Alonso Xopin",
+        "Carlos Santamaría",
+        "Marlene Coronel",
+        "Mau Otero",
+        "Alejandra Gamboa",
+        "Sergio González"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Every Second Counts",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Daniel Jiménez",
+        "José Hermosillo",
+        "Dulce Velázquez",
+        "Eduardo Ávila (Judoman)",
+        "Elías Richo",
+        "Omar Zamitiz",
+        "Tony Gastelum",
+        "Julio Córdova",
+        "Mariana Caballero",
+        "Aldo Márquez",
+        "Laura Burgos",
+        "Gladys Ávila",
+        "Marcelino Padilla",
+        "Quique Luna",
+        "Mariana Meza"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Diverging Paths",
+      "air_date": "2026-09-16",
+      "eliminated": [
+        "Paulina Haro",
+        "Daniela Fainus",
+        "Daghni Fresco",
+        "Angel Herrera",
+        "Miguel de Lara Ojeda",
+        "Juan Francisco Estrada",
+        "Ambar Garnica",
+        "Mikel España",
+        "Jane Valencia",
+        "Brandon Díaz",
+        "Luis Mora",
+        "Yolotl Cabral"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Hell or High Water",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Jahir Ocampo",
+        "Freddy Bautista",
+        "Pascal Nadaud",
+        "Iván Guerra",
+        "Jazmín Lira",
+        "George Herrera",
+        "Dominick Ficachi",
+        "Emmanuel Benítez"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "A Name for the Ages",
+      "air_date": "2026-09-23",
+      "eliminated": [
+        "Aldo Gutiérrez",
+        "Mariana Khalil"
+      ]
+    }
+  ]
+}

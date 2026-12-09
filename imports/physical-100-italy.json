@@ -1,0 +1,1171 @@
+{
+  "show": {
+    "name": "Physical 100: Itália",
+    "name_en": "Physical 100: Italy",
+    "name_es": "Physical 100: Italia",
+    "slug": "physical-100-italy",
+    "description": "Cem atletas, campeões olímpicos e personalidades italianas entram na arena para provas de força, resistência e estratégia. A cada desafio, parte do grupo vai embora, até restar apenas um.",
+    "description_en": "One hundred Italian athletes, Olympic champions and public figures enter the arena for tests of strength, endurance and strategy. After each challenge, part of the group goes home until only one remains.",
+    "description_es": "Cien atletas, campeones olímpicos y personalidades italianas entran a la arena para pruebas de fuerza, resistencia y estrategia. Tras cada desafío, parte del grupo se va a casa hasta que queda solo uno.",
+    "year": 2026,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/467412/posters/6a86698750bd5.jpg"
+  },
+  "participants": [
+    {
+      "name": "Sarah Abdessalem",
+      "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
+      "long_description": "Personal trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Personal trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://spacesports.it/wp-content/uploads/2024/08/SARAH-ABDESSALEM.jpg"
+    },
+    {
+      "name": "Jessica Allegretti",
+      "short_description": "Atleta de vôlei de praia da seleção italiana",
+      "short_description_en": "Beach volleyball player, national team",
+      "short_description_es": "Atleta de voleibol de playa de la selección italiana",
+      "long_description": "Atleta de vôlei de praia da seleção italiana. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Beach volleyball player, national team. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de voleibol de playa de la selección italiana. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.volleynews.it/wp-content/uploads/2020/12/Jessica-Allegretti-Beach-Volley.jpg"
+    },
+    {
+      "name": "Noah Asemota",
+      "short_description": "Fitness trainer",
+      "short_description_en": "Fitness trainer",
+      "short_description_es": "Entrenador fitness",
+      "long_description": "Fitness trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Marco Begalli",
+      "short_description": "Atleta de windsurf com título de campeonato",
+      "short_description_en": "Windsurfing champion",
+      "short_description_es": "Atleta de windsurf con título de campeonato",
+      "long_description": "Atleta de windsurf com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Windsurfing champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de windsurf con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Anastasia Bagaglini",
+      "short_description": "Atleta de football freestyle com título de campeonato",
+      "short_description_en": "Football freestyle champion",
+      "short_description_es": "Atleta de fútbol freestyle con título de campeonato",
+      "long_description": "Atleta de football freestyle com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Football freestyle champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de fútbol freestyle con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Benedetto Ernesto Beltrame",
+      "short_description": "Atleta de vôlei de praia",
+      "short_description_en": "Beach volleyball player",
+      "short_description_es": "Atleta de voleibol de playa",
+      "long_description": "Atleta de vôlei de praia. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Beach volleyball player. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de voleibol de playa. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Beatrice Beni",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.nbfi.it/wp-content/uploads/2023/07/Beatrice-Beni-2-683x1024.jpg"
+    },
+    {
+      "name": "Mirco Bergamasco",
+      "short_description": "Atleta de rúgbi da seleção italiana",
+      "short_description_en": "Rugby player, national team",
+      "short_description_es": "Atleta de rugby de la selección italiana",
+      "long_description": "Atleta de rúgbi da seleção italiana. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Rugby player, national team. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de rugby de la selección italiana. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Mirco_Bergamasco_2015.jpg/500px-Mirco_Bergamasco_2015.jpg"
+    },
+    {
+      "name": "Emanuele Biviano",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://crossmag.it/wp-content/uploads/2022/12/321695977_521174129981012_5312585065521168110_n-819x1024.jpg"
+    },
+    {
+      "name": "Gianmarco Bollaro",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.gonews.it/wp-content/uploads/2019/11/bollaro_gianmarco_mister_universo_livorno_2019_11_13.jpg"
+    },
+    {
+      "name": "Emanuele Bruno",
+      "short_description": "Atleta de judô com título de campeonato",
+      "short_description_en": "Judo champion",
+      "short_description_es": "Atleta de yudo con título de campeonato",
+      "long_description": "Atleta de judô com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Judo champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de yudo con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Emanuele_Bruno%2C_posing_for_a_shooting.jpg/500px-Emanuele_Bruno%2C_posing_for_a_shooting.jpg"
+    },
+    {
+      "name": "Tania Cagnotto",
+      "short_description": "Atleta de saltos ornamentais com medalha olímpica",
+      "short_description_en": "Olympic medalist in diving",
+      "short_description_es": "Atleta de clavados con medalla olímpica",
+      "long_description": "Atleta de saltos ornamentais com medalha olímpica. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic medalist in diving. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de clavados con medalla olímpica. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Tania_Cagnotto.jpg/500px-Tania_Cagnotto.jpg"
+    },
+    {
+      "name": "Giampaolo Calvaresi",
+      "short_description": "Atleta de calistenia",
+      "short_description_en": "Calisthenics athlete",
+      "short_description_es": "Atleta de calistenia",
+      "long_description": "Atleta de calistenia. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calisthenics athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calistenia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Elisabetta Canalis",
+      "short_description": "Personalidade da TV e praticante de kickboxing",
+      "short_description_en": "TV personality and kickboxer",
+      "short_description_es": "Personalidad de TV y practicante de kickboxing",
+      "long_description": "Personalidade da TV e praticante de kickboxing. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "TV personality and kickboxer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Personalidad de TV y practicante de kickboxing. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Elisabetta_Canalis_66%C3%A8me_Festival_de_Venise_%28Mostra%29.jpg/500px-Elisabetta_Canalis_66%C3%A8me_Festival_de_Venise_%28Mostra%29.jpg"
+    },
+    {
+      "name": "Francesco Casolari",
+      "short_description": "Atleta de beisebol com título olímpico",
+      "short_description_en": "Olympic baseball champion",
+      "short_description_es": "Atleta de béisbol con título olímpico",
+      "long_description": "Atleta de beisebol com título olímpico. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic baseball champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de béisbol con título olímpico. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Marco Cavanna",
+      "short_description": "Fitness trainer",
+      "short_description_en": "Fitness trainer",
+      "short_description_es": "Entrenador fitness",
+      "long_description": "Fitness trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.marcocavannacoach.it/wp-content/uploads/2026/08/IMG_4713_TIF.jpg"
+    },
+    {
+      "name": "Federica Cesarini",
+      "short_description": "Atleta de remo com ouro olímpico",
+      "short_description_en": "Olympic gold medalist in rowing",
+      "short_description_es": "Atleta de remo con oro olímpico",
+      "long_description": "Atleta de remo com ouro olímpico. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic gold medalist in rowing. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de remo con oro olímpico. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://media-assets.vanityfair.it/photos/614da768cd8b5921b9aa4526/1:1/w_640,c_limit/photo24.jpg"
+    },
+    {
+      "name": "Pietro Checchi",
+      "short_description": "Dublê e influencer",
+      "short_description_en": "Stunt performer and influencer",
+      "short_description_es": "Doble de acción e influencer",
+      "long_description": "Dublê e influencer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Stunt performer and influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Doble de acción e influencer. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Jury Chechi",
+      "short_description": "Atleta de ginástica",
+      "short_description_en": "Gymnast",
+      "short_description_es": "Atleta de gimnasia",
+      "long_description": "Atleta de ginástica. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Gymnast. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de gimnasia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Juri_Chechi.jpg/500px-Juri_Chechi.jpg"
+    },
+    {
+      "name": "Paola Ciabattoni",
+      "short_description": "Atleta de padel com título de campeonato",
+      "short_description_en": "Padel champion",
+      "short_description_es": "Atleta de pádel con título de campeonato",
+      "long_description": "Atleta de padel com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Padel champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de pádel con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Georgian Cimpeanu",
+      "short_description": "Atleta de kickboxing com título mundial",
+      "short_description_en": "Kickboxing world champion",
+      "short_description_es": "Atleta de kickboxing con título mundial",
+      "long_description": "Atleta de kickboxing com título mundial. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Kickboxing world champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de kickboxing con título mundial. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://gossipchi.it/wp-content/uploads/2023/07/Georgian-cimpeanu-02.jpg"
+    },
+    {
+      "name": "Andrea Cingolani",
+      "short_description": "Atleta de ginástica",
+      "short_description_en": "Gymnast",
+      "short_description_es": "Atleta de gimnasia",
+      "long_description": "Atleta de ginástica. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Gymnast. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de gimnasia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/European_Championships_2022-08-16_Senior_Men_Podium_training_Subdivision_3_%28Norman_Seibert%29_-_DSC_1502_%28Andrea_Cingolani%29.jpg/500px-European_Championships_2022-08-16_Senior_Men_Podium_training_Subdivision_3_%28Norman_Seibert%29_-_DSC_1502_%28Andrea_Cingolani%29.jpg"
+    },
+    {
+      "name": "Guglielmo Coiro",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://guglielmocoiro.com/assets/images/gallery03/3ad49b2d.jpg?v=633849b8"
+    },
+    {
+      "name": "Camilla Contesso",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Nicholas Cornia",
+      "short_description": "Influencer fitness",
+      "short_description_en": "Fitness influencer",
+      "short_description_es": "Influencer fitness",
+      "long_description": "Influencer fitness. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://archivio.biccy.it/wp-content/uploads/2018/11/Nicholas-Cornia-Instagram-4.jpg"
+    },
+    {
+      "name": "Sofia Costantini",
+      "short_description": "Influencer",
+      "short_description_en": "Influencer",
+      "short_description_es": "Influencer",
+      "long_description": "Influencer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Riccardo Croci",
+      "short_description": "Atleta de fisiculturismo com título de campeonato",
+      "short_description_en": "Bodybuilding champion",
+      "short_description_es": "Atleta de culturismo con título de campeonato",
+      "long_description": "Atleta de fisiculturismo com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilding champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de culturismo con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://tikkaykhan.com/wp-content/uploads/2024/03/Riccardo-Croci-Sheru-Classic-819x1024.jpg"
+    },
+    {
+      "name": "Elisabetta D'Ambruoso",
+      "short_description": "Professor de alemão e cantor lírico",
+      "short_description_en": "German teacher and opera singer",
+      "short_description_es": "Profesor de alemán y cantante lírico",
+      "long_description": "Professor de alemão e cantor lírico. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "German teacher and opera singer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Profesor de alemán y cantante lírico. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Lorenzo Dalle Piagge",
+      "short_description": "Atleta de futebol americano, ex-seleção italiana",
+      "short_description_en": "American football player, former national team",
+      "short_description_es": "Atleta de fútbol americano, exseleccionado italiano",
+      "long_description": "Atleta de futebol americano, ex-seleção italiana. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "American football player, former national team. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de fútbol americano, exseleccionado italiano. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Lorenzo_Dalle_Piagge.jpg/500px-Lorenzo_Dalle_Piagge.jpg"
+    },
+    {
+      "name": "Jobel De Castro",
+      "short_description": "Atleta de calcio storico fiorentino",
+      "short_description_en": "Calcio storico fiorentino player",
+      "short_description_es": "Atleta de calcio storico fiorentino",
+      "long_description": "Atleta de calcio storico fiorentino. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calcio storico fiorentino player. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calcio storico fiorentino. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Valentina De Gregori",
+      "short_description": "Fisiculturista e atleta de powerlifting",
+      "short_description_en": "Bodybuilder and powerlifter",
+      "short_description_es": "Fisicoculturista y atleta de powerlifting",
+      "long_description": "Fisiculturista e atleta de powerlifting. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilder and powerlifter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Fisicoculturista y atleta de powerlifting. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Raffaele Del Piano",
+      "short_description": "Influencer fitness",
+      "short_description_en": "Fitness influencer",
+      "short_description_es": "Influencer fitness",
+      "long_description": "Influencer fitness. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sara Del Prete",
+      "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
+      "long_description": "Personal trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Personal trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Manuel Di Bernardo",
+      "short_description": "Modelo",
+      "short_description_en": "Model",
+      "short_description_es": "Modelo",
+      "long_description": "Modelo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Model. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Modelo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Gabriele Di Via",
+      "short_description": "Operário de fábrica e fisiculturista",
+      "short_description_en": "Factory worker and bodybuilder",
+      "short_description_es": "Obrero de fábrica y fisicoculturista",
+      "long_description": "Operário de fábrica e fisiculturista. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Factory worker and bodybuilder. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Obrero de fábrica y fisicoculturista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Giulio Domi",
+      "short_description": "DJ",
+      "short_description_en": "DJ",
+      "short_description_es": "DJ",
+      "long_description": "DJ. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "DJ. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "DJ. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Simone Etere",
+      "short_description": "Atleta de calistenia",
+      "short_description_en": "Calisthenics athlete",
+      "short_description_es": "Atleta de calistenia",
+      "long_description": "Atleta de calistenia. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calisthenics athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calistenia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Giulia Fabbo",
+      "short_description": "Atleta de handebol",
+      "short_description_en": "Handball player",
+      "short_description_es": "Atleta de balonmano",
+      "long_description": "Atleta de handebol. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Handball player. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de balonmano. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.federhandball.it/wp-content/uploads/2025/06/giulia_fabbo.jpg"
+    },
+    {
+      "name": "Gennaro Farella",
+      "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
+      "long_description": "Personal trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Personal trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Martina Farina",
+      "short_description": "Atleta de rúgbi da seleção italiana",
+      "short_description_en": "Rugby player, national team",
+      "short_description_es": "Atleta de rugby de la selección italiana",
+      "long_description": "Atleta de rúgbi da seleção italiana. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Rugby player, national team. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de rugby de la selección italiana. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://static.grupojoly.com/clip/534cc812-45e3-40b7-aed3-f62730661cbb_source-aspect-ratio_1600w_0.jpg"
+    },
+    {
+      "name": "Alessandra Fior",
+      "short_description": "Triatleta (Ironman)",
+      "short_description_en": "Triathlete (Ironman)",
+      "short_description_es": "Triatleta (Ironman)",
+      "long_description": "Triatleta (Ironman). Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Triathlete (Ironman). One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Triatleta (Ironman). Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Rosalba Forciniti",
+      "short_description": "Atleta de judô com medalha olímpica",
+      "short_description_en": "Olympic medalist in judo",
+      "short_description_es": "Atleta de yudo con medalla olímpica",
+      "long_description": "Atleta de judô com medalha olímpica. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic medalist in judo. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de yudo con medalla olímpica. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://alchetron.com/cdn/rosalba-forciniti-712b75e4-e2a1-457b-a48f-29ab42c22f4-resize-750.jpeg"
+    },
+    {
+      "name": "Sonia Fracassi",
+      "short_description": "Atleta de boxe",
+      "short_description_en": "Boxer",
+      "short_description_es": "Atleta de boxeo",
+      "long_description": "Atleta de boxe. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Boxer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de boxeo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Tommaso Fragassi",
+      "short_description": "Fisiculturista com título de Mr. Universo",
+      "short_description_en": "Former Mr. Universe",
+      "short_description_es": "Culturista con título de Mr. Universo",
+      "long_description": "Fisiculturista com título de Mr. Universo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Former Mr. Universe. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Culturista con título de Mr. Universo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Elisa Fuliano",
+      "short_description": "Atleta de CrossFit com título italiano",
+      "short_description_en": "Italian CrossFit champion",
+      "short_description_es": "Atleta de CrossFit con título italiano",
+      "long_description": "Atleta de CrossFit com título italiano. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Italian CrossFit champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de CrossFit con título italiano. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://mensfitnessonline.com.au/wp-content/uploads/2026/10/elisa-Fuliano-01-jpg.avif"
+    },
+    {
+      "name": "Sabrina Giungi",
+      "short_description": "Atleta de judô com título de campeonato",
+      "short_description_en": "Judo champion",
+      "short_description_es": "Atleta de yudo con título de campeonato",
+      "long_description": "Atleta de judô com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Judo champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de yudo con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Paolo Innocenti",
+      "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
+      "long_description": "Personal trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Personal trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Andrea Invernizzi",
+      "short_description": "Atleta de strongman com título italiano",
+      "short_description_en": "Italian strongman champion",
+      "short_description_es": "Atleta de strongman con título italiano",
+      "long_description": "Atleta de strongman com título italiano. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Italian strongman champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de strongman con título italiano. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.strongmanitalia.com/_img/news/BODO0951.jpg"
+    },
+    {
+      "name": "Abou Kane",
+      "short_description": "Artista de dança",
+      "short_description_en": "Dancer",
+      "short_description_es": "Artista de danza",
+      "long_description": "Artista de dança. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Dancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Artista de danza. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sara Lisanti",
+      "short_description": "Artista de trapézio",
+      "short_description_en": "Trapeze artist",
+      "short_description_es": "Artista de trapecio",
+      "long_description": "Artista de trapézio. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Trapeze artist. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Artista de trapecio. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Manuel Lombardo",
+      "short_description": "Atleta de judô",
+      "short_description_en": "Judo athlete",
+      "short_description_es": "Atleta de yudo",
+      "long_description": "Atleta de judô. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Judo athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de yudo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.fijlkam.it/fvg/images/friuli_venezia_giulia/2025/medium/15062025LOMBARDO.jpg"
+    },
+    {
+      "name": "Erik Lugli",
+      "short_description": "Atleta de calistenia",
+      "short_description_en": "Calisthenics athlete",
+      "short_description_es": "Atleta de calistenia",
+      "long_description": "Atleta de calistenia. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calisthenics athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calistenia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Stefano Malaguti",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Valentina Margaglio",
+      "short_description": "Atleta de skeleton da seleção italiana",
+      "short_description_en": "Skeleton racer, national team",
+      "short_description_es": "Atleta de skeleton de la selección italiana",
+      "long_description": "Atleta de skeleton da seleção italiana. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Skeleton racer, national team. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de skeleton de la selección italiana. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Valentina_Margaglio_%28ITA%29_2020.jpg/500px-Valentina_Margaglio_%28ITA%29_2020.jpg"
+    },
+    {
+      "name": "Paolo Masella",
+      "short_description": "Açougueiro e criador de conteúdo",
+      "short_description_en": "Butcher",
+      "short_description_es": "Carnicero",
+      "long_description": "Açougueiro e criador de conteúdo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Butcher. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Carnicero. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://www.donnapop.it/wp-content/uploads/2023/09/paolo-masella-macellaio-grande-fratell.jpg"
+    },
+    {
+      "name": "Giovanni Masiero",
+      "short_description": "Influencer",
+      "short_description_en": "Influencer",
+      "short_description_es": "Influencer",
+      "long_description": "Influencer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Ithocor Meloni",
+      "short_description": "Corredor",
+      "short_description_en": "Runner",
+      "short_description_es": "Corredor",
+      "long_description": "Corredor. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Runner. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Corredor. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Andrea Miccio",
+      "short_description": "Atleta de fisiculturismo com título mundial",
+      "short_description_en": "Bodybuilding world champion",
+      "short_description_es": "Atleta de culturismo con título mundial",
+      "long_description": "Atleta de fisiculturismo com título mundial. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilding world champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de culturismo con título mundial. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Stefano Migliorini",
+      "short_description": "Atleta dos CrossFit Games",
+      "short_description_en": "CrossFit Games athlete",
+      "short_description_es": "Atleta de los CrossFit Games",
+      "long_description": "Atleta dos CrossFit Games. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "CrossFit Games athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de los CrossFit Games. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Andrea Minguzzi",
+      "short_description": "Atleta de luta greco-romana com ouro olímpico",
+      "short_description_en": "Olympic gold medalist in wrestling",
+      "short_description_es": "Atleta de lucha grecorromana con oro olímpico",
+      "long_description": "Atleta de luta greco-romana com ouro olímpico. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic gold medalist in wrestling. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de lucha grecorromana con oro olímpico. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Andrea_Minguzzi.jpg/500px-Andrea_Minguzzi.jpg"
+    },
+    {
+      "name": "Cristian Bilardi",
+      "short_description": "Breakdancer",
+      "short_description_en": "Breakdancer",
+      "short_description_es": "Breakdancer",
+      "long_description": "Breakdancer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Breakdancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Breakdancer. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Federica Murgia",
+      "short_description": "Personal trainer",
+      "short_description_en": "Personal trainer",
+      "short_description_es": "Entrenador personal",
+      "long_description": "Personal trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Personal trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador personal. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Tommaso Nisi",
+      "short_description": "Bombeiro",
+      "short_description_en": "Firefighter",
+      "short_description_es": "Bombero",
+      "long_description": "Bombeiro. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Firefighter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Bombero. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sebastiano Occhipinti",
+      "short_description": "Motorista de caminhão",
+      "short_description_en": "Truck driver",
+      "short_description_es": "Camionero",
+      "long_description": "Motorista de caminhão. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Truck driver. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Camionero. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mauro Oldani",
+      "short_description": "Atleta de powerlifting",
+      "short_description_en": "Powerlifter",
+      "short_description_es": "Atleta de powerlifting",
+      "long_description": "Atleta de powerlifting. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Powerlifter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de powerlifting. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Veronica Paladino",
+      "short_description": "Atleta de CrossFit",
+      "short_description_en": "CrossFit athlete",
+      "short_description_es": "Atleta de CrossFit",
+      "long_description": "Atleta de CrossFit. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "CrossFit athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de CrossFit. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luca Palla",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Tommaso Pampinella",
+      "short_description": "Atleta de stand-up paddle com título de campeonato",
+      "short_description_en": "Stand-up paddle champion",
+      "short_description_es": "Atleta de stand-up paddle con título de campeonato",
+      "long_description": "Atleta de stand-up paddle com título de campeonato. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Stand-up paddle champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de stand-up paddle con título de campeonato. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Edoardo Papa",
+      "short_description": "Atleta de surfe com título italiano",
+      "short_description_en": "Italian surf champion",
+      "short_description_es": "Atleta de surf con título italiano",
+      "long_description": "Atleta de surfe com título italiano. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Italian surf champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de surf con título italiano. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Federica Pellegrini",
+      "short_description": "Atleta de natação com ouro olímpico",
+      "short_description_en": "Olympic gold medalist in swimming",
+      "short_description_es": "Atleta de natación con oro olímpico",
+      "long_description": "Atleta de natação com ouro olímpico. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Olympic gold medalist in swimming. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de natación con oro olímpico. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Federica_Pellegrini_La_Gazzetta_dello_Sport%2C_June_2025.png/500px-Federica_Pellegrini_La_Gazzetta_dello_Sport%2C_June_2025.png"
+    },
+    {
+      "name": "Luca Pescollderungg",
+      "short_description": "Atleta de Spartan Race com título mundial",
+      "short_description_en": "Spartan Race world champion",
+      "short_description_es": "Atleta de Spartan Race con título mundial",
+      "long_description": "Atleta de Spartan Race com título mundial. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Spartan Race world champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de Spartan Race con título mundial. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Elisa Piccicuto",
+      "short_description": "Treinamento militar",
+      "short_description_en": "Military trainer",
+      "short_description_es": "Entrenamiento militar",
+      "long_description": "Treinamento militar. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Military trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenamiento militar. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Caterina Piccirilli",
+      "short_description": "Influencer esportivo",
+      "short_description_en": "Sports influencer",
+      "short_description_es": "Influencer deportivo",
+      "long_description": "Influencer esportivo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Sports influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer deportivo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Filippo Pici",
+      "short_description": "Atleta de calistenia e powerlifting",
+      "short_description_en": "Calisthenics and powerlifting athlete",
+      "short_description_es": "Atleta de calistenia y powerlifting",
+      "long_description": "Atleta de calistenia e powerlifting. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calisthenics and powerlifting athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calistenia y powerlifting. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Simone Ponti",
+      "short_description": "Ex-paraquedista militar",
+      "short_description_en": "Former paratrooper",
+      "short_description_es": "Exparacaidista militar",
+      "long_description": "Ex-paraquedista militar. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Former paratrooper. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Exparacaidista militar. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sofia Pronesti",
+      "short_description": "Dublê",
+      "short_description_en": "Stunt performer",
+      "short_description_es": "Doble de acción",
+      "long_description": "Dublê. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Stunt performer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Doble de acción. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Semiljana Rexhepi",
+      "short_description": "Atleta de HYROX",
+      "short_description_en": "HYROX athlete",
+      "short_description_es": "Atleta de HYROX",
+      "long_description": "Atleta de HYROX. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "HYROX athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de HYROX. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Alvise Rigo",
+      "short_description": "Ator e ex-atleta de rúgbi",
+      "short_description_en": "Actor and former rugby player",
+      "short_description_es": "Actor y exatleta de rugby",
+      "long_description": "Ator e ex-atleta de rúgbi. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Actor and former rugby player. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Actor y exatleta de rugby. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sebastian Rodwell",
+      "short_description": "Atleta de calcio storico fiorentino",
+      "short_description_en": "Calcio storico fiorentino player",
+      "short_description_es": "Atleta de calcio storico fiorentino",
+      "long_description": "Atleta de calcio storico fiorentino. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calcio storico fiorentino player. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calcio storico fiorentino. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Samuele Rossi",
+      "short_description": "Atleta de natação",
+      "short_description_en": "Swimmer",
+      "short_description_es": "Atleta de natación",
+      "long_description": "Atleta de natação. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Swimmer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de natación. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Federico Rotoni",
+      "short_description": "Atleta de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Atleta de MMA",
+      "long_description": "Atleta de MMA. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "MMA fighter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de MMA. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luis Sal",
+      "short_description": "Criador de conteúdo",
+      "short_description_en": "Content creator",
+      "short_description_es": "Creador de contenido",
+      "long_description": "Criador de conteúdo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Content creator. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Creador de contenido. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Ivano Salerno",
+      "short_description": "Atleta de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Atleta de MMA",
+      "long_description": "Atleta de MMA. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "MMA fighter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de MMA. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Giuseppe Santamaria",
+      "short_description": "Malabarista de fogo",
+      "short_description_en": "Fire juggler",
+      "short_description_es": "Malabarista de fuego",
+      "long_description": "Malabarista de fogo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fire juggler. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Malabarista de fuego. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Matteo Sartori",
+      "short_description": "Atleta de futebol",
+      "short_description_en": "Footballer",
+      "short_description_es": "Futbolista",
+      "long_description": "Atleta de futebol. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Footballer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Futbolista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Daniele Scatizzi",
+      "short_description": "Atleta de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Atleta de MMA",
+      "long_description": "Atleta de MMA. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "MMA fighter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de MMA. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Valentina Scatizzi",
+      "short_description": "Atleta de MMA",
+      "short_description_en": "MMA fighter",
+      "short_description_es": "Atleta de MMA",
+      "long_description": "Atleta de MMA. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "MMA fighter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de MMA. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mattia Schinco",
+      "short_description": "Breakdancer",
+      "short_description_en": "Breakdancer",
+      "short_description_es": "Breakdancer",
+      "long_description": "Breakdancer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Breakdancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Breakdancer. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Susy Scutto",
+      "short_description": "Atleta de judô com título mundial",
+      "short_description_en": "Judo world champion",
+      "short_description_es": "Atleta de yudo con título mundial",
+      "long_description": "Atleta de judô com título mundial. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Judo world champion. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de yudo con título mundial. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Chiara Sergi",
+      "short_description": "Artista de dança",
+      "short_description_en": "Dancer",
+      "short_description_es": "Artista de danza",
+      "long_description": "Artista de dança. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Dancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Artista de danza. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Alice Sganzerla",
+      "short_description": "Fitness trainer",
+      "short_description_en": "Fitness trainer",
+      "short_description_es": "Entrenador fitness",
+      "long_description": "Fitness trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Claudio Sona",
+      "short_description": "Influencer fitness",
+      "short_description_en": "Fitness influencer",
+      "short_description_es": "Influencer fitness",
+      "long_description": "Influencer fitness. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Sara Sordini",
+      "short_description": "Fitness trainer",
+      "short_description_en": "Fitness trainer",
+      "short_description_es": "Entrenador fitness",
+      "long_description": "Fitness trainer. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Fitness trainer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Entrenador fitness. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Stefania Susca",
+      "short_description": "Influencer esportivo",
+      "short_description_en": "Sports influencer",
+      "short_description_es": "Influencer deportivo",
+      "long_description": "Influencer esportivo. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Sports influencer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Influencer deportivo. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Matteo Tedesco",
+      "short_description": "Fisiculturista",
+      "short_description_en": "Bodybuilder",
+      "short_description_es": "Fisicoculturista",
+      "long_description": "Fisiculturista. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Bodybuilder. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Fisicoculturista. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Mauro Tommasi",
+      "short_description": "DJ",
+      "short_description_en": "DJ",
+      "short_description_es": "DJ",
+      "long_description": "DJ. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "DJ. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "DJ. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Luigi Osagie Turetti",
+      "short_description": "Artista de dança",
+      "short_description_en": "Dancer",
+      "short_description_es": "Artista de danza",
+      "long_description": "Artista de dança. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Dancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Artista de danza. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Alice Veniani",
+      "short_description": "Atleta de powerlifting",
+      "short_description_en": "Powerlifter",
+      "short_description_es": "Atleta de powerlifting",
+      "long_description": "Atleta de powerlifting. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Powerlifter. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de powerlifting. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Valentina Vernia",
+      "short_description": "Modelo e dançarino",
+      "short_description_en": "Model and dancer",
+      "short_description_es": "Modelo y bailarín",
+      "long_description": "Modelo e dançarino. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Model and dancer. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Modelo y bailarín. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    },
+    {
+      "name": "Gaggi Yatarov",
+      "short_description": "Atleta de calistenia",
+      "short_description_en": "Calisthenics athlete",
+      "short_description_es": "Atleta de calistenia",
+      "long_description": "Atleta de calistenia. Um dos cem participantes italianos que entram na arena do Physical 100: Itália em busca do título de físico mais completo do país.",
+      "long_description_en": "Calisthenics athlete. One of the hundred Italian contestants who enter the Physical 100: Italy arena in search of the title of the country's most complete physique.",
+      "long_description_es": "Atleta de calistenia. Uno de los cien participantes italianos que entran a la arena de Physical 100: Italia en busca del título del físico más completo del país.",
+      "photo_url": null
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "May Fate Be With You",
+      "air_date": "2026-09-11",
+      "eliminated": [
+        "Giulia Fabbo",
+        "Noah Asemota",
+        "Francesco Casolari",
+        "Sofia Pronesti",
+        "Andrea Invernizzi",
+        "Matteo Tedesco",
+        "Benedetto Ernesto Beltrame",
+        "Valentina Vernia",
+        "Sabrina Giungi",
+        "Mauro Oldani",
+        "Gabriele Di Via",
+        "Veronica Paladino",
+        "Jessica Allegretti",
+        "Valentina Margaglio",
+        "Sonia Fracassi",
+        "Mirco Bergamasco",
+        "Andrea Miccio",
+        "Guglielmo Coiro"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "The Last Gladiators",
+      "air_date": "2026-09-11",
+      "eliminated": [
+        "Lorenzo Dalle Piagge",
+        "Riccardo Croci",
+        "Gennaro Farella",
+        "Manuel Di Bernardo",
+        "Sebastiano Occhipinti",
+        "Giovanni Masiero",
+        "Nicholas Cornia",
+        "Raffaele Del Piano",
+        "Caterina Piccirilli",
+        "Sarah Abdessalem",
+        "Stefano Migliorini",
+        "Beatrice Beni",
+        "Luis Sal",
+        "Stefania Susca",
+        "Cristian Bilardi",
+        "Valentina De Gregori",
+        "Sofia Costantini"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "O Captain! My Captain!",
+      "air_date": "2026-09-11",
+      "eliminated": [
+        "Paola Ciabattoni",
+        "Tania Cagnotto",
+        "Luca Palla",
+        "Elisabetta Canalis",
+        "Marco Cavanna",
+        "Mauro Tommasi",
+        "Anastasia Bagaglini",
+        "Giuseppe Santamaria",
+        "Elisa Piccicuto",
+        "Jury Chechi",
+        "Simone Etere",
+        "Simone Ponti",
+        "Alice Sganzerla",
+        "Gianmarco Bollaro",
+        "Paolo Innocenti",
+        "Samuele Rossi",
+        "Elisabetta D'Ambruoso",
+        "Sara Lisanti",
+        "Giampaolo Calvaresi",
+        "Stefano Malaguti",
+        "Ithocor Meloni",
+        "Georgian Cimpeanu",
+        "Alessandra Fior",
+        "Tommaso Fragassi",
+        "Tommaso Pampinella"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Forgotten Temple",
+      "air_date": "2026-09-18",
+      "eliminated": [
+        "Filippo Pici",
+        "Andrea Cingolani",
+        "Federica Murgia",
+        "Chiara Sergi",
+        "Gaggi Yatarov",
+        "Elisa Fuliano",
+        "Camilla Contesso",
+        "Federico Rotoni",
+        "Sara Sordini",
+        "Alice Veniani",
+        "Paolo Masella",
+        "Jobel De Castro",
+        "Martina Farina",
+        "Erik Lugli",
+        "Luigi Osagie Turetti"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Hungry for Payback",
+      "air_date": "2026-09-18",
+      "eliminated": [
+        "Marco Begalli"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "The Chariot Race",
+      "air_date": "2026-09-25",
+      "eliminated": [
+        "Alvise Rigo",
+        "Federica Cesarini",
+        "Abou Kane",
+        "Federica Pellegrini",
+        "Daniele Scatizzi",
+        "Ivano Salerno",
+        "Valentina Scatizzi",
+        "Mattia Schinco",
+        "Rosalba Forciniti",
+        "Semiljana Rexhepi"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Heroes Grill",
+      "air_date": "2026-09-25",
+      "eliminated": [
+        "Sebastian Rodwell",
+        "Pietro Checchi",
+        "Sara Del Prete",
+        "Claudio Sona",
+        "Susy Scutto",
+        "Andrea Minguzzi",
+        "Luca Pescollderungg",
+        "Emanuele Biviano"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "1 in 100",
+      "air_date": "2026-10-02",
+      "eliminated": [
+        "Edoardo Papa",
+        "Giulio Domi",
+        "Manuel Lombardo",
+        "Matteo Sartori"
+      ]
+    }
+  ]
+}

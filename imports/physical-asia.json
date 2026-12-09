@@ -1,0 +1,632 @@
+{
+  "show": {
+    "name": "Physical: Asia",
+    "name_en": "Physical: Asia",
+    "name_es": "Physical: Asia",
+    "slug": "physical-asia",
+    "description": "Quarenta e oito atletas de oito países da Ásia-Pacífico formam equipes nacionais e disputam provas de força, resistência e estratégia na arena do Physical: 100. A cada quest, equipes inteiras vão embora.",
+    "description_en": "Forty-eight athletes from eight Asia-Pacific countries form national teams and compete in quests of strength, endurance and strategy in the Physical: 100 arena. After each quest, entire teams go home.",
+    "description_es": "Cuarenta y ocho atletas de ocho países de Asia-Pacífico forman equipos nacionales y compiten en pruebas de fuerza, resistencia y estrategia en la arena de Physical: 100. Tras cada quest, equipos enteros se van a casa.",
+    "year": 2025,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/season/2207257/posters/691c851e0b3b2.jpg"
+  },
+  "participants": [
+    {
+      "name": "Kim Dong-hyun",
+      "short_description": "Atleta de MMA · capitão da equipe Coreia do Sul",
+      "short_description_en": "MMA fighter · captain of Team South Korea",
+      "short_description_es": "Atleta de MMA · capitán del equipo de Corea del Sur",
+      "long_description": "Atleta de MMA e capitão da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter and captain of Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA y capitán del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7967474/photo/6903c5a3bbd10.jpg"
+    },
+    {
+      "name": "Amotti",
+      "short_description": "Atleta de CrossFit · equipe Coreia do Sul",
+      "short_description_en": "CrossFit athlete · Team South Korea",
+      "short_description_es": "Atleta de CrossFit · equipo de Corea del Sur",
+      "long_description": "Atleta de CrossFit da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "CrossFit athlete on Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de CrossFit del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9125102/photo/6924f76a900c4.jpg"
+    },
+    {
+      "name": "Choi Seung-yeon",
+      "short_description": "Atleta de CrossFit · equipe Coreia do Sul",
+      "short_description_en": "CrossFit athlete · Team South Korea",
+      "short_description_es": "Atleta de CrossFit · equipo de Corea del Sur",
+      "long_description": "Atleta de CrossFit da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "CrossFit athlete on Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de CrossFit del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149010/photo/691df349c2677.jpg"
+    },
+    {
+      "name": "Jang Eun-sil",
+      "short_description": "Atleta de luta · equipe Coreia do Sul",
+      "short_description_en": "Wrestler · Team South Korea",
+      "short_description_es": "Atleta de lucha · equipo de Corea del Sur",
+      "long_description": "Atleta de luta da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler on Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106727/photo/6924f892564bb.jpg"
+    },
+    {
+      "name": "Kim Min-jae",
+      "short_description": "Atleta de luta · equipe Coreia do Sul",
+      "short_description_en": "Wrestler · Team South Korea",
+      "short_description_es": "Atleta de lucha · equipo de Corea del Sur",
+      "long_description": "Atleta de luta da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler on Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149009/photo/691df0ba51505.jpg"
+    },
+    {
+      "name": "Yun Sung-bin",
+      "short_description": "Atleta de skeleton · equipe Coreia do Sul",
+      "short_description_en": "Skeleton racer · Team South Korea",
+      "short_description_es": "Atleta de skeleton · equipo de Corea del Sur",
+      "long_description": "Atleta de skeleton da equipe Coreia do Sul. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Skeleton racer on Team South Korea. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de skeleton del equipo de Corea del Sur. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9106712/photo/6924f91b453e6.jpg"
+    },
+    {
+      "name": "Yushin Okami",
+      "short_description": "Atleta de MMA · capitão da equipe Japão",
+      "short_description_en": "MMA fighter · captain of Team Japan",
+      "short_description_es": "Atleta de MMA · capitán del equipo de Japón",
+      "long_description": "Atleta de MMA e capitão da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter and captain of Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA y capitán del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8622894/photo/6903c7300c214.jpg"
+    },
+    {
+      "name": "Kana Watanabe",
+      "short_description": "Atleta de MMA · equipe Japão",
+      "short_description_en": "MMA fighter · Team Japan",
+      "short_description_es": "Atleta de MMA · equipo de Japón",
+      "long_description": "Atleta de MMA da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter on Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9138257/photo/6903c9c2726e1.jpg"
+    },
+    {
+      "name": "Katsumi Nakamura",
+      "short_description": "Atleta de natação · equipe Japão",
+      "short_description_en": "Swimmer · Team Japan",
+      "short_description_es": "Atleta de natación · equipo de Japón",
+      "long_description": "Atleta de natação da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Swimmer on Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de natación del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149013/photo/691df4d3a1b85.jpg"
+    },
+    {
+      "name": "Nonoka Ozaki",
+      "short_description": "Atleta de luta · equipe Japão",
+      "short_description_en": "Wrestler · Team Japan",
+      "short_description_es": "Atleta de lucha · equipo de Japón",
+      "long_description": "Atleta de luta da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler on Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149015/photo/691df6b90754c.jpg"
+    },
+    {
+      "name": "Soichi Hashimoto",
+      "short_description": "Judoca · equipe Japão",
+      "short_description_en": "Judoka · Team Japan",
+      "short_description_es": "Yudoca · equipo de Japón",
+      "long_description": "Judoca da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Judoka on Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Yudoca del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149014/photo/691df6083d900.jpg"
+    },
+    {
+      "name": "Yoshio Itoi",
+      "short_description": "Atleta de beisebol · equipe Japão",
+      "short_description_en": "Baseball player · Team Japan",
+      "short_description_es": "Atleta de béisbol · equipo de Japón",
+      "long_description": "Atleta de beisebol da equipe Japão. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Baseball player on Team Japan. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de béisbol del equipo de Japón. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://i.mydramalist.com/VXP35y_5c.jpg"
+    },
+    {
+      "name": "Superbon",
+      "short_description": "Atleta de muay thai · capitão da equipe Tailândia",
+      "short_description_en": "Muay Thai fighter · captain of Team Thailand",
+      "short_description_es": "Atleta de muay thai · capitán del equipo de Tailandia",
+      "long_description": "Atleta de muay thai e capitão da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Muay Thai fighter and captain of Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de muay thai y capitán del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": null
+    },
+    {
+      "name": "Anucha Yospanya",
+      "short_description": "Atleta de luta · equipe Tailândia",
+      "short_description_en": "Wrestler · Team Thailand",
+      "short_description_es": "Atleta de lucha · equipo de Tailandia",
+      "long_description": "Atleta de luta da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler on Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149199/photo/69250330cd2c8.jpg"
+    },
+    {
+      "name": "James Rusameekae",
+      "short_description": "Atleta de vôlei · equipe Tailândia",
+      "short_description_en": "Volleyball player · Team Thailand",
+      "short_description_es": "Atleta de voleibol · equipo de Tailandia",
+      "long_description": "Atleta de vôlei da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Volleyball player on Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de voleibol del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7966493/photo/6903cacdb1817.jpg"
+    },
+    {
+      "name": "Jar Uracha Teerawanitsan",
+      "short_description": "Atleta de CrossFit · equipe Tailândia",
+      "short_description_en": "CrossFit athlete · Team Thailand",
+      "short_description_es": "Atleta de CrossFit · equipo de Tailandia",
+      "long_description": "Atleta de CrossFit da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "CrossFit athlete on Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de CrossFit del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149200/photo/692504b9edfc9.jpg"
+    },
+    {
+      "name": "Ploy Nuannaree Olsen",
+      "short_description": "Atleta de fisiculturismo · equipe Tailândia",
+      "short_description_en": "Bodybuilder · Team Thailand",
+      "short_description_es": "Atleta de culturismo · equipo de Tailandia",
+      "long_description": "Atleta de fisiculturismo da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Bodybuilder on Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de culturismo del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149201/photo/692506170ffd8.jpg"
+    },
+    {
+      "name": "Sunny Kerdkao Wechokittikorn",
+      "short_description": "Atleta de rúgbi · equipe Tailândia",
+      "short_description_en": "Rugby player · Team Thailand",
+      "short_description_es": "Atleta de rugby · equipo de Tailandia",
+      "long_description": "Atleta de rúgbi da equipe Tailândia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Rugby player on Team Thailand. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de rugby del equipo de Tailandia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149202/photo/692506b7f093f.jpg"
+    },
+    {
+      "name": "Orkhonbayar Bayarsaikhan",
+      "short_description": "Atleta de luta · capitão da equipe Mongólia",
+      "short_description_en": "Wrestler · captain of Team Mongolia",
+      "short_description_es": "Atleta de lucha · capitán del equipo de Mongolia",
+      "long_description": "Atleta de luta e capitão da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler and captain of Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha y capitán del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149016/photo/691df8731f000.jpg"
+    },
+    {
+      "name": "Adiyasuren Amarsaikhan",
+      "short_description": "Judoca · equipe Mongólia",
+      "short_description_en": "Judoka · Team Mongolia",
+      "short_description_es": "Yudoca · equipo de Mongolia",
+      "long_description": "Judoca da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Judoka on Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Yudoca del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149203/photo/692508594d5fe.jpg"
+    },
+    {
+      "name": "Dulguun Enkhbat",
+      "short_description": "Atleta de basquete · equipe Mongólia",
+      "short_description_en": "Basketball player · Team Mongolia",
+      "short_description_es": "Atleta de baloncesto · equipo de Mongolia",
+      "long_description": "Atleta de basquete da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Basketball player on Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de baloncesto del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149017/photo/691dfa32902a4.jpg"
+    },
+    {
+      "name": "Enkh-Orgil Baatarkhuu",
+      "short_description": "Atleta de MMA · equipe Mongólia",
+      "short_description_en": "MMA fighter · Team Mongolia",
+      "short_description_es": "Atleta de MMA · equipo de Mongolia",
+      "long_description": "Atleta de MMA da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter on Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149019/photo/691dfd6d5a431.jpg"
+    },
+    {
+      "name": "Khandsuren Gantogtokh",
+      "short_description": "Atleta de vôlei · equipe Mongólia",
+      "short_description_en": "Volleyball player · Team Mongolia",
+      "short_description_es": "Atleta de voleibol · equipo de Mongolia",
+      "long_description": "Atleta de vôlei da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Volleyball player on Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de voleibol del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149204/photo/692509b62952e.jpg"
+    },
+    {
+      "name": "Lkhagva-Ochir Erdene-Ochir",
+      "short_description": "Acrobata · equipe Mongólia",
+      "short_description_en": "Acrobat · Team Mongolia",
+      "short_description_es": "Acróbata · equipo de Mongolia",
+      "long_description": "Acrobata da equipe Mongólia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Acrobat on Team Mongolia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Acróbata del equipo de Mongolia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149018/photo/691dfbdba99d5.jpg"
+    },
+    {
+      "name": "Igedz Executioner",
+      "short_description": "Atleta de fisiculturismo · capitão da equipe Indonésia",
+      "short_description_en": "Bodybuilder · captain of Team Indonesia",
+      "short_description_es": "Atleta de culturismo · capitán del equipo de Indonesia",
+      "long_description": "Atleta de fisiculturismo e capitão da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Bodybuilder and captain of Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de culturismo y capitán del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": null
+    },
+    {
+      "name": "Fina Philippe",
+      "short_description": "Atleta de jiu-jitsu · equipe Indonésia",
+      "short_description_en": "Jiu-Jitsu fighter · Team Indonesia",
+      "short_description_es": "Atleta de jiu-jitsu · equipo de Indonesia",
+      "long_description": "Atleta de jiu-jitsu da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Jiu-Jitsu fighter on Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de jiu-jitsu del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154335/photo/69f2e3afc51db.jpg"
+    },
+    {
+      "name": "Glenn Victor",
+      "short_description": "Atleta de natação · equipe Indonésia",
+      "short_description_en": "Swimmer · Team Indonesia",
+      "short_description_es": "Atleta de natación · equipo de Indonesia",
+      "long_description": "Atleta de natação da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Swimmer on Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de natación del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154336/photo/69f2e6628ddfb.jpg"
+    },
+    {
+      "name": "Jeremiah Lakhwani",
+      "short_description": "Influenciador fitness · equipe Indonésia",
+      "short_description_en": "Fitness influencer · Team Indonesia",
+      "short_description_es": "Influencer fitness · equipo de Indonesia",
+      "long_description": "Influenciador fitness da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Fitness influencer on Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Influencer fitness del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": null
+    },
+    {
+      "name": "Marcus Gideon",
+      "short_description": "Atleta de badminton · equipe Indonésia",
+      "short_description_en": "Badminton player · Team Indonesia",
+      "short_description_es": "Atleta de bádminton · equipo de Indonesia",
+      "long_description": "Atleta de badminton da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Badminton player on Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de bádminton del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154338/photo/69f2e824c2fbf.jpg"
+    },
+    {
+      "name": "Maria Selena",
+      "short_description": "Atleta de basquete · equipe Indonésia",
+      "short_description_en": "Basketball player · Team Indonesia",
+      "short_description_es": "Atleta de baloncesto · equipo de Indonesia",
+      "long_description": "Atleta de basquete da equipe Indonésia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Basketball player on Team Indonesia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de baloncesto del equipo de Indonesia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154339/photo/69f2e9f3172ae.jpg"
+    },
+    {
+      "name": "Isai Kesek",
+      "short_description": "Reserva da equipe Indonésia",
+      "short_description_en": "Substitute for Team Indonesia",
+      "short_description_es": "Suplente del equipo de Indonesia",
+      "long_description": "Reserva que entra na equipe Indonésia. Um dos competidores de oito países do Physical: Asia.",
+      "long_description_en": "A substitute who joins Team Indonesia. One of the competitors from eight countries in Physical: Asia.",
+      "long_description_es": "Suplente que se une al equipo de Indonesia. Uno de los competidores de ocho países de Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154340/photo/69f2ecc95f638.jpg"
+    },
+    {
+      "name": "Recep Kara",
+      "short_description": "Atleta de luta · capitão da equipe Turquia",
+      "short_description_en": "Wrestler · captain of Team Turkey",
+      "short_description_es": "Atleta de lucha · capitán del equipo de Turquía",
+      "long_description": "Atleta de luta e capitão da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler and captain of Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha y capitán del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154341/photo/69f2ef301b388.jpg"
+    },
+    {
+      "name": "Ali Sofuoğlu",
+      "short_description": "Atleta de caratê · equipe Turquia",
+      "short_description_en": "Karate fighter · Team Turkey",
+      "short_description_es": "Atleta de kárate · equipo de Turquía",
+      "long_description": "Atleta de caratê da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Karate fighter on Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de kárate del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154342/photo/69f2f005a87e7.jpg"
+    },
+    {
+      "name": "Anıl Berk Baki",
+      "short_description": "Atleta de vela · equipe Turquia",
+      "short_description_en": "Sailor · Team Turkey",
+      "short_description_es": "Atleta de vela · equipo de Turquía",
+      "long_description": "Atleta de vela da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Sailor on Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de vela del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154343/photo/69f2f0cac18bd.jpg"
+    },
+    {
+      "name": "Nefise Karatay",
+      "short_description": "Atleta de atletismo · equipe Turquia",
+      "short_description_en": "Track athlete · Team Turkey",
+      "short_description_es": "Atleta de atletismo · equipo de Turquía",
+      "long_description": "Atleta de atletismo da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Track athlete on Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de atletismo del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154344/photo/69f2f1ae60190.jpg"
+    },
+    {
+      "name": "Ogeday Girişken",
+      "short_description": "Atleta de remo · equipe Turquia",
+      "short_description_en": "Rower · Team Turkey",
+      "short_description_es": "Atleta de remo · equipo de Turquía",
+      "long_description": "Atleta de remo da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Rower on Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de remo del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8070248/photo/691dea9fb769c.jpg"
+    },
+    {
+      "name": "Yasemin Adar Yiğit",
+      "short_description": "Atleta de luta · equipe Turquia",
+      "short_description_en": "Wrestler · Team Turkey",
+      "short_description_es": "Atleta de lucha · equipo de Turquía",
+      "long_description": "Atleta de luta da equipe Turquia. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Wrestler on Team Turkey. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de lucha del equipo de Turquía. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9148459/photo/6918fd384a38e.jpg"
+    },
+    {
+      "name": "Robert Whittaker",
+      "short_description": "Atleta de MMA · capitão da equipe Austrália",
+      "short_description_en": "MMA fighter · captain of Team Australia",
+      "short_description_es": "Atleta de MMA · capitán del equipo de Australia",
+      "long_description": "Atleta de MMA e capitão da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter and captain of Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA y capitán del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8866831/photo/6903c86adcca7.jpg"
+    },
+    {
+      "name": "Alexandra Milne",
+      "short_description": "Treinadora fitness · equipe Austrália",
+      "short_description_en": "Fitness coach · Team Australia",
+      "short_description_es": "Entrenadora fitness · equipo de Australia",
+      "long_description": "Treinadora fitness da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Fitness coach on Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Entrenadora fitness del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154345/photo/69f2f95a8d14f.jpg"
+    },
+    {
+      "name": "Dom Tomato",
+      "short_description": "Atleta de parkour · equipe Austrália",
+      "short_description_en": "Traceur · Team Australia",
+      "short_description_es": "Atleta de parkour · equipo de Australia",
+      "long_description": "Atleta de parkour da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Traceur on Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de parkour del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154346/photo/69f2fb1ac64f4.jpg"
+    },
+    {
+      "name": "Eddie Williams",
+      "short_description": "Atleta de strongman · equipe Austrália",
+      "short_description_en": "Strongman · Team Australia",
+      "short_description_es": "Atleta de strongman · equipo de Australia",
+      "long_description": "Atleta de strongman da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Strongman on Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de strongman del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/279320/photo/6924f1280c495.jpg"
+    },
+    {
+      "name": "Eloni Vunakece",
+      "short_description": "Atleta de rúgbi · equipe Austrália",
+      "short_description_en": "Rugby player · Team Australia",
+      "short_description_es": "Atleta de rugby · equipo de Australia",
+      "long_description": "Atleta de rúgbi da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Rugby player on Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de rugby del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154347/photo/69f2fc73e5d4e.jpg"
+    },
+    {
+      "name": "Katelin van Zyl",
+      "short_description": "Atleta de hóquei e CrossFit · equipe Austrália",
+      "short_description_en": "Hockey player and CrossFitter · Team Australia",
+      "short_description_es": "Atleta de hockey y CrossFit · equipo de Australia",
+      "long_description": "Atleta de hóquei e CrossFit da equipe Austrália. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Hockey player and CrossFitter on Team Australia. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de hockey y CrossFit del equipo de Australia. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154348/photo/69f2fe6ec6a01.jpg"
+    },
+    {
+      "name": "Manny Pacquiao",
+      "short_description": "Boxeador · capitão da equipe Filipinas",
+      "short_description_en": "Boxer · captain of Team Philippines",
+      "short_description_es": "Boxeador · capitán del equipo de Filipinas",
+      "long_description": "Boxeador e capitão da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Boxer and captain of Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Boxeador y capitán del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/327312/photo/6903c8f05b802.jpg"
+    },
+    {
+      "name": "Justin Coveney",
+      "short_description": "Atleta de rúgbi · equipe Filipinas",
+      "short_description_en": "Rugby player · Team Philippines",
+      "short_description_es": "Atleta de rugby · equipo de Filipinas",
+      "long_description": "Atleta de rúgbi da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Rugby player on Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de rugby del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154350/photo/69f3011c05289.jpg"
+    },
+    {
+      "name": "Lara Lorraine Deang Liwanag",
+      "short_description": "Atleta de CrossFit · equipe Filipinas",
+      "short_description_en": "CrossFit athlete · Team Philippines",
+      "short_description_es": "Atleta de CrossFit · equipo de Filipinas",
+      "long_description": "Atleta de CrossFit da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "CrossFit athlete on Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de CrossFit del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154351/photo/69fc5786c437c.jpg"
+    },
+    {
+      "name": "Mark Mugen",
+      "short_description": "Atleta de MMA · equipe Filipinas",
+      "short_description_en": "MMA fighter · Team Philippines",
+      "short_description_es": "Atleta de MMA · equipo de Filipinas",
+      "long_description": "Atleta de MMA da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "MMA fighter on Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de MMA del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154352/photo/69f303630c473.jpg"
+    },
+    {
+      "name": "Ray Jefferson Querubin",
+      "short_description": "Atleta de strongman · equipe Filipinas",
+      "short_description_en": "Strongman · Team Philippines",
+      "short_description_es": "Atleta de strongman · equipo de Filipinas",
+      "long_description": "Atleta de strongman da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Strongman on Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de strongman del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154353/photo/69f304e79c09c.jpg"
+    },
+    {
+      "name": "Robyn Lauren Brown",
+      "short_description": "Atleta de barreiras · equipe Filipinas",
+      "short_description_en": "Hurdler · Team Philippines",
+      "short_description_es": "Atleta de vallas · equipo de Filipinas",
+      "long_description": "Atleta de barreiras da equipe Filipinas. Um dos 48 competidores de oito países que disputam o título de melhor físico do Physical: Asia.",
+      "long_description_en": "Hurdler on Team Philippines. One of the 48 competitors from eight countries vying for the title of best physique in Physical: Asia.",
+      "long_description_es": "Atleta de vallas del equipo de Filipinas. Uno de los 48 competidores de ocho países que luchan por el título de mejor físico en Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154354/photo/69f305b0eec62.jpg"
+    },
+    {
+      "name": "Justin Hernandez",
+      "short_description": "Reserva da equipe Filipinas",
+      "short_description_en": "Substitute for Team Philippines",
+      "short_description_es": "Suplente del equipo de Filipinas",
+      "long_description": "Reserva que entra na equipe Filipinas. Um dos competidores de oito países do Physical: Asia.",
+      "long_description_en": "A substitute who joins Team Philippines. One of the competitors from eight countries in Physical: Asia.",
+      "long_description_es": "Suplente que se une al equipo de Filipinas. Uno de los competidores de ocho países de Physical: Asia.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9154355/photo/69f3095c3f142.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Where the Sun Rises",
+      "air_date": "2025-10-28",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "On The Brink",
+      "air_date": "2025-10-28",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "Shipwreck",
+      "air_date": "2025-10-28",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": "Desperate Prayer",
+      "air_date": "2025-10-28",
+      "eliminated": [
+        "Marcus Gideon"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Mysterious Village",
+      "air_date": "2025-11-04",
+      "eliminated": [
+        "Superbon",
+        "Anucha Yospanya",
+        "James Rusameekae",
+        "Jar Uracha Teerawanitsan",
+        "Ploy Nuannaree Olsen",
+        "Sunny Kerdkao Wechokittikorn",
+        "Igedz Executioner",
+        "Fina Philippe",
+        "Glenn Victor",
+        "Jeremiah Lakhwani",
+        "Maria Selena",
+        "Isai Kesek",
+        "Manny Pacquiao"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Insurmountable Wall",
+      "air_date": "2025-11-04",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": "For the Homeland",
+      "air_date": "2025-11-11",
+      "eliminated": []
+    },
+    {
+      "number": 8,
+      "title": "Formidable Foe",
+      "air_date": "2025-11-11",
+      "eliminated": [
+        "Justin Coveney",
+        "Lara Lorraine Deang Liwanag",
+        "Mark Mugen",
+        "Ray Jefferson Querubin",
+        "Robyn Lauren Brown",
+        "Justin Hernandez",
+        "Recep Kara",
+        "Ali Sofuoğlu",
+        "Anıl Berk Baki",
+        "Nefise Karatay",
+        "Ogeday Girişken",
+        "Yasemin Adar Yiğit"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Inescapable Hell",
+      "air_date": "2025-11-11",
+      "eliminated": []
+    },
+    {
+      "number": 10,
+      "title": "Charge",
+      "air_date": "2025-11-18",
+      "eliminated": [
+        "Robert Whittaker",
+        "Alexandra Milne",
+        "Dom Tomato",
+        "Eddie Williams",
+        "Eloni Vunakece",
+        "Katelin van Zyl"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Impenetrable Fortress",
+      "air_date": "2025-11-18",
+      "eliminated": [
+        "Yushin Okami",
+        "Kana Watanabe",
+        "Katsumi Nakamura",
+        "Nonoka Ozaki",
+        "Soichi Hashimoto",
+        "Yoshio Itoi"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "All-Out Battle",
+      "air_date": "2025-11-18",
+      "eliminated": []
+    }
+  ]
+}
