@@ -23,8 +23,9 @@ The rules every pipeline agent applies. What is specific to commands, paths and 
    one importer (`shows/importers.py`); bad input reports errors and writes nothing.
 6. **No external calls at request time.** The app does not fetch IMDb or any other data while
    serving a page. Scraping is an offline step (`imdb-show-scrape` skill) that produces JSON. The
-   one exception is outbound email (verification, password reset). It goes over SMTP, is bounded by
-   `EMAIL_TIMEOUT`, and a failed send never fails the request.
+   one exception is outbound email (verification, password reset). It goes over HTTPS to the
+   owner's emailrelay API (`config/emailrelay.py`), is bounded by `EMAIL_TIMEOUT`, and a failed
+   send never fails the request.
 7. **Never touch production data when verifying.** Tests use Django's `test_<DB_NAME>` database
    and a temporary `MEDIA_ROOT`; manual checks use a local/dev database, never production.
 

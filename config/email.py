@@ -1,25 +1,40 @@
-"""Email settings derived from plain values (kept pure so it can be tested)."""
+"""Email settings derived from plain values (kept pure so it can be tested).
+
+Both relay values set -> emailrelay HTTPS backend; both empty -> console; one -> error.
+"""
+
+import re
+from email.utils import parseaddr
+from urllib.parse import urlsplit
+
+from django.core.exceptions import ImproperlyConfigured
 
 CONSOLE_BACKEND = "django.core.mail.backends.console.EmailBackend"
-SMTP_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+RELAY_BACKEND = "config.emailrelay.EmailRelayBackend"
+_LOCAL_HOSTS = {"localhost", "127.0.0.1", "::1"}
 
 
-def email_settings(host, port, user, password, from_email, timeout=10):
-    cfg = {"DEFAULT_FROM_EMAIL": from_email, "SERVER_EMAIL": from_email}
-    if not host:
-        # No SMTP host: messages are only printed to the console/log, never sent.
-        cfg["EMAIL_BACKEND"] = CONSOLE_BACKEND
+def email_settings(from_email, relay_url="", relay_key="", timeout=10):
+    if "@" not in parseaddr(from_email)[1]:
+        raise ImproperlyConfigured("DEFAULT_FROM_EMAIL has no valid address.")
+    if bool(relay_url) != bool(relay_key):
+        raise ImproperlyConfigured("Set both EMAILRELAY_URL and EMAILRELAY_KEY, or neither.")
+    if relay_key and not re.fullmatch(r"[\x21-\x7e]+", relay_key):
+        # Never echo the key.
+        raise ImproperlyConfigured("EMAILRELAY_KEY contains invalid characters.")
+    cfg = {
+        "DEFAULT_FROM_EMAIL": from_email,
+        "SERVER_EMAIL": from_email,
+        "EMAILRELAY_URL": relay_url,
+        "EMAILRELAY_KEY": relay_key,
+        "EMAIL_TIMEOUT": timeout,
+        "EMAIL_BACKEND": CONSOLE_BACKEND,
+    }
+    if not relay_url:
+        # No relay: messages are only printed to the console/log, never sent.
         return cfg
-    # Port 465 is implicit TLS (SSL); 587 and others use STARTTLS. A wrong pairing
-    # hangs until the timeout.
-    cfg.update(
-        EMAIL_BACKEND=SMTP_BACKEND,
-        EMAIL_HOST=host,
-        EMAIL_PORT=port,
-        EMAIL_HOST_USER=user,
-        EMAIL_HOST_PASSWORD=password,
-        EMAIL_USE_SSL=port == 465,
-        EMAIL_USE_TLS=port != 465,
-        EMAIL_TIMEOUT=timeout,
-    )
+    parts = urlsplit(relay_url)
+    if not parts.hostname or not (parts.scheme == "https" or (parts.scheme == "http" and parts.hostname in _LOCAL_HOSTS)):
+        raise ImproperlyConfigured("EMAILRELAY_URL must use https://")
+    cfg["EMAIL_BACKEND"] = RELAY_BACKEND
     return cfg

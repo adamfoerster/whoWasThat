@@ -4,6 +4,14 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-10
+
+### Fixed
+- Verification and password-reset emails are now sent through the owner's emailrelay HTTPS API, because Render's free plan blocks SMTP. Set `EMAILRELAY_URL` and `EMAILRELAY_KEY`. If neither is set, mail is only logged and `check --deploy` warns (`accounts.W001`). Setting only one of them, using a non-https URL or a URL with no host, or a key containing whitespace or non-ASCII characters (for example a trailing newline pasted into Render), stops startup. A relay failure or timeout (`EMAIL_TIMEOUT`) never fails sign-up or password reset.
+
+### Removed
+- SMTP settings `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` (SMTP never worked on Render). No new dependency.
+
 ## [0.5.0] - 2026-12-09
 
 ### Added

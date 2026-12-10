@@ -35,3 +35,13 @@ class PasswordResetTests(AccountsTestCase):
         r = self.client.post("/accounts/password_reset/", {"email": "joao@example.com"})
         self.assertEqual(r["Location"], "/accounts/password_reset/done/")
         self.assertEqual(len(mail.outbox), 0)
+
+    def test_provider_failure_still_redirects(self):
+        from django.test import override_settings
+
+        with override_settings(EMAIL_BACKEND="accounts.tests.backends.RelayFailingBackend"):
+            with self.assertLogs("django.contrib.auth", "ERROR") as cm:
+                r = self.client.post("/accounts/password_reset/", {"email": "joao@example.com"})
+        self.assertEqual(r.status_code, 302)
+        self.assertEqual(r["Location"], "/accounts/password_reset/done/")
+        self.assertEqual(len(cm.records), 1)

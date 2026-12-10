@@ -107,3 +107,17 @@ class ResendFollowupTests(AccountsTestCase):
         page = self.client.get(r["Location"])
         self.assertContains(page, "Aguarde um minuto")
         self.assertNotContains(self.client.get("/accounts/verify/sent/"), "Aguarde um minuto")
+
+
+class ProviderFailureThrottleTests(AccountsTestCase):
+    def test_relay_failed_send_also_throttles(self):
+        from django.test import override_settings
+
+        self.client.login(username="joao", password=PASSWORD)
+        with override_settings(EMAIL_BACKEND="accounts.tests.backends.RelayFailingBackend"):
+            with self.assertLogs("accounts", "WARNING") as cm:
+                r = self.client.post("/accounts/verify/resend/")
+                self.assertEqual(r["Location"], "/accounts/verify/sent/?sent=0")
+                r = self.client.post("/accounts/verify/resend/")
+            self.assertEqual(len(cm.records), 1)
+        self.assertEqual(r["Location"], "/accounts/verify/sent/?throttled=1")

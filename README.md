@@ -10,13 +10,13 @@ Django app for keeping track of reality show contestants episode by episode, spo
 - **JSON import**: admin → Reality shows → *Import JSON*, or `python manage.py import_show file.json`. Format in [docs/import_format.md](docs/import_format.md); prompt for generating the JSON from IMDb in [docs/imdb_scrape_prompt.md](docs/imdb_scrape_prompt.md). The importer stores image URLs and never downloads anything. `python manage.py fill_translations imports [--check]` fills missing EN/ES texts on shows, series and contestants that already exist, without touching episodes or eliminations, and reports what is still missing.
 - **Languages**: PT / EN / ES via Django i18n (`locale/`). Show, series and contestant texts are stored in PT, EN and ES; English falls back to PT, Spanish to EN and then PT. After changing texts: `python manage.py makemessages -l pt_BR -l es --ignore=.venv` and `python manage.py compilemessages --ignore=.venv` (requires gettext).
 
-- **Accounts**: sign-up with email + public username, email-only login at `/accounts/login/` (admin still uses the username), a confirmation link (not required for anything yet) and password reset by email. Without `EMAIL_HOST`, emails are only printed to the console/log.
+- **Accounts**: sign-up with email + public username, email-only login at `/accounts/login/` (admin still uses the username), a confirmation link (not required for anything yet) and password reset by email. Without `EMAILRELAY_URL`/`EMAILRELAY_KEY`, emails are only printed to the console/log.
 
 ## Setup
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # fill in the MySQL details (and EMAIL_* to send real email)
+cp .env.example .env   # fill in the MySQL details (and EMAILRELAY_* to send real email)
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
@@ -33,20 +33,18 @@ python manage.py test
 - `shows/static/shows/js/progress.js` — spoiler modal, contestant modal, localStorage and sync (`POST /api/progress/` and `/api/progress/sync/`), and the client-side list search. The episode view doesn't save progress; the JS only saves after the user confirms, so a single path serves both anonymous and logged-in users. When an episode ahead of the progress is opened via URL, a script in `<head>` hides the content until confirmation.
 - `shows/static/shows/css/app.css` — design theme (color tokens in `:root`).
 - Database via PyMySQL (`pymysql.install_as_MySQLdb()` in `config/__init__.py`), no need for the MySQL C libraries.
-- `accounts/` — `Profile` (email verification state), email-only `EmailBackend` and login form, sign-up, verification link and resend, password reset pages (`registration/`). `config/email.py` turns `EMAIL_*` env values into Django settings (port 465 = implicit TLS, otherwise STARTTLS; 10 s timeout).
+- `accounts/` — `Profile` (email verification state), email-only `EmailBackend` and login form, sign-up, verification link and resend, password reset pages (`registration/`). `config/email.py` turns env values into Django settings: the emailrelay backend (`config/emailrelay.py`, stdlib HTTPS client) if both relay values are set, else console.
 
 ## Deploy (Render)
-Set these in the Render dashboard (`render.yaml` declares them):
+`render.yaml` declares `EMAILRELAY_URL`, `EMAILRELAY_KEY`, `DEFAULT_FROM_EMAIL` and `EMAIL_TIMEOUT`. Mail goes over HTTPS to the owner's emailrelay API (Render's free plan blocks SMTP). Set the secrets in the dashboard:
 
 | Name | Purpose |
 |---|---|
-| `EMAIL_HOST` | SMTP server (e.g. `smtp.dreamhost.com`). Empty: mail is only logged, never sent. |
-| `EMAIL_PORT` | `587` (STARTTLS, default) or `465` (implicit TLS). |
-| `EMAIL_HOST_USER` | SMTP login (the mailbox address). |
-| `EMAIL_HOST_PASSWORD` | SMTP password. **Secret**: dashboard only, never in git. |
-| `DEFAULT_FROM_EMAIL` | From header, default `whoWasThat <noreply@reinoeterno.online>`. The domain must be authorized at the provider. |
-| `EMAIL_TIMEOUT` | Optional, seconds, default `10`. |
+| `EMAILRELAY_URL` | Full https URL of the relay, **with trailing slash** (redirects are not followed). |
+| `EMAILRELAY_KEY` | Relay API key. **Secret**: dashboard only, never in git. |
+| `DEFAULT_FROM_EMAIL` | From header, default `whoWasThat <noreply@reinoeterno.online>`. The address must equal the relay source's `from_email`. |
+| `EMAIL_TIMEOUT` | Optional, seconds, default `10` (`render.yaml` sets `15`). |
 
-Render's free plan may block outbound SMTP; if mail does not arrive, check the logs for the `accounts` warning.
+Set both relay variables or neither: with only one, or a non-https URL, startup fails. With neither, mail is only logged. If mail does not arrive, check the logs for the `Could not send verification email` warning, which is followed by `emailrelay HTTP <status>: <error> (<detail>)` (401 bad key, 403 sender not allowed, 429 rate limit, 502 SMTP refused). A successful send logs `emailrelay accepted <message_id>`.
 
 **Legacy accounts**: users created before 0.5.0 have no email and cannot sign in on the site. After deploying, sign in at `/admin/` with username + password, open Users, and fill in the missing emails (also resolve any shared email). Then they sign in by email, or use "Forgot your password?".

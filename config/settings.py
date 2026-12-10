@@ -123,15 +123,12 @@ AUTHENTICATION_BACKENDS = [
     "django.contrib.auth.backends.ModelBackend",
 ]
 
-# Email: console only when EMAIL_HOST is empty. See README "Deploy (Render)".
-EMAIL_HOST = env("EMAIL_HOST", default="")
+# Email: the emailrelay HTTPS API if EMAILRELAY_URL + EMAILRELAY_KEY, else console. See README "Deploy (Render)".
 globals().update(
     email_settings(
-        host=EMAIL_HOST,
-        port=env.int("EMAIL_PORT", default=587),
-        user=env("EMAIL_HOST_USER", default=""),
-        password=env("EMAIL_HOST_PASSWORD", default=""),
         from_email=env("DEFAULT_FROM_EMAIL", default="whoWasThat <noreply@reinoeterno.online>"),
+        relay_url=env("EMAILRELAY_URL", default=""),
+        relay_key=env("EMAILRELAY_KEY", default=""),
         timeout=env.int("EMAIL_TIMEOUT", default=10),
     )
 )
