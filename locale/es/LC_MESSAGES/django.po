@@ -327,3 +327,124 @@ msgstr "Introduce un correo y una contraseña correctos. Ten en cuenta que ambos
 #: accounts/
 msgid "Please wait a minute before asking for another email."
 msgstr "Espera un minuto antes de pedir otro correo."
+
+#: templates/base.html shows/templates/shows/photo_review.html
+msgid "Review photos"
+msgstr "Revisar fotos"
+
+#: shows/templates/shows/_photo_suggest.html
+msgid "Suggest a photo"
+msgstr "Sugerir una foto"
+
+#: shows/templates/shows/suggest_photo.html
+msgid "Current photo"
+msgstr "Foto actual"
+
+#: shows/templates/shows/suggest_photo.html
+msgid "Paste a link (https://) to a photo of this person. Other users vote on it for at least 3 days before it replaces the current photo."
+msgstr "Pega un enlace (https://) a una foto de esta persona. Otros usuarios la votan durante al menos 3 días antes de que reemplace la foto actual."
+
+#: shows/templates/shows/suggest_photo.html
+msgid "Send suggestion"
+msgstr "Enviar sugerencia"
+
+#: shows/templates/shows/photo_review.html
+msgid "Other users suggested these photos. Is each one really the person named?"
+msgstr "Otros usuarios sugirieron estas fotos. ¿Cada una es realmente la persona indicada?"
+
+#: shows/templates/shows/photo_review.html
+#, python-format
+msgid "Is this really %(name)s?"
+msgstr "¿Es realmente %(name)s?"
+
+#: shows/templates/shows/photo_review.html
+msgid "Suggested photo"
+msgstr "Foto sugerida"
+
+#: shows/templates/shows/photo_review.html
+msgid "Yes, it's them"
+msgstr "Sí, es la persona"
+
+#: shows/templates/shows/photo_review.html
+msgid "No, it isn't"
+msgstr "No, no es"
+
+#: shows/templates/shows/photo_review.html
+msgid "Nothing to review right now."
+msgstr "Nada que revisar por ahora."
+
+#: shows/templates/shows/confirm_required.html
+msgid "Confirm your email to suggest and review photos."
+msgstr "Confirma tu correo para sugerir y revisar fotos."
+
+#: accounts/templates/accounts/profile.html
+msgid "Profile"
+msgstr "Perfil"
+
+#: accounts/templates/accounts/profile.html
+msgid "Email confirmed."
+msgstr "Correo confirmado."
+
+#: accounts/templates/accounts/profile.html
+msgid "Email not confirmed yet."
+msgstr "Correo aún sin confirmar."
+
+#: accounts/templates/accounts/profile.html
+msgid "Score"
+msgstr "Puntuación"
+
+#: accounts/templates/accounts/profile.html
+msgid "Your suggestions"
+msgstr "Tus sugerencias"
+
+#: accounts/templates/accounts/profile.html
+msgid "You have not suggested any photo yet."
+msgstr "Aún no has sugerido ninguna foto."
+
+#: shows/models.py
+msgid "Pending"
+msgstr "Pendiente"
+
+#: shows/models.py
+msgid "Published"
+msgstr "Publicada"
+
+#: shows/models.py
+msgid "Rejected"
+msgstr "Rechazada"
+
+#: shows/forms.py
+msgid "Photo URL"
+msgstr "URL de la foto"
+
+#: shows/forms.py
+msgid "Enter an https:// link to an image."
+msgstr "Introduce un enlace https:// a una imagen."
+
+#: shows/forms.py
+msgid "This is already the current photo."
+msgstr "Esta ya es la foto actual."
+
+#: shows/forms.py
+msgid "This photo is already waiting for votes."
+msgstr "Esta foto ya está esperando votos."
+
+#: shows/forms.py
+msgid "You already have a photo waiting for votes for this person."
+msgstr "Ya tienes una foto esperando votos para esta persona."
+
+#: shows/views.py
+msgid "Thanks! Other users will review your photo for at least 3 days."
+msgstr "¡Gracias! Otros usuarios revisarán tu foto durante al menos 3 días."
+
+#: shows/views.py
+msgid "You can't vote on your own suggestion."
+msgstr "No puedes votar tu propia sugerencia."
+
+#: shows/views.py
+msgid "Voting on this photo is closed."
+msgstr "La votación de esta foto está cerrada."
+
+#: shows/views.py
+msgid "You already voted on this photo."
+msgstr "Ya votaste esta foto."

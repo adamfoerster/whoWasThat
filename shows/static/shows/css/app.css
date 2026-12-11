@@ -88,6 +88,7 @@ h1, h2, h3, p { margin: 0; }
   .brand { padding: 6px 0; }
   .lang svg { display: none; }
   .site-nav__note { display: none; }
+  .site-nav__review { display: none; } /* keeps the header on one row; the profile page links to the review */
 }
 
 .spoiler-guard main { visibility: hidden; }
@@ -188,3 +189,33 @@ dialog::backdrop { background: #05070CD1; }
   width: 100%; max-width: 420px; height: 40px; padding: 0 12px; background: var(--bg); border: 1px solid var(--border-strong); color: var(--text); font-size: 14px;
 }
 .search::placeholder { color: var(--muted); }
+
+/* Mensagens */
+.messages { list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.message { padding: 12px 16px; background: var(--surface-2); border: 1px solid var(--border-strong); }
+.message--success { border-color: var(--success); }
+.message--warning { border-color: var(--warning); }
+.message--error { border-color: var(--danger); }
+.site-nav__user { display: inline-flex; align-items: center; min-height: 40px; text-decoration: none; }
+.site-nav__user:hover { color: var(--accent); }
+
+/* Sugestões de foto */
+.photo-suggest { position: relative; display: block; color: var(--text); text-decoration: none; }
+.photo-suggest__caption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px; background: color-mix(in srgb, var(--bg) 80%, transparent);
+  font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent);
+}
+.photo-suggest:hover .photo-suggest__caption, .photo-suggest:focus-visible .photo-suggest__caption { color: var(--accent-hover); }
+.review-list, .profile__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+.review { display: flex; flex-direction: column; gap: 12px; max-width: 640px; }
+.review__title { font-family: var(--font-display); font-size: 20px; font-weight: 600; }
+.review__photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.review__photo { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.review__photo .person__photo { border: 1px solid var(--border); }
+.review__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.review__actions .btn { flex: 1 1 160px; }
+.profile { max-width: 640px; margin: 0 auto; }
+.profile__score { font-family: var(--font-display); font-size: 20px; font-weight: 600; color: var(--accent); }
+.profile__review { align-self: flex-start; }
+.profile__item { display: flex; gap: 12px; align-items: center; }
+.profile__item .person__photo { width: 64px; flex: none; font-size: 20px; }

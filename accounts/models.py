@@ -16,3 +16,10 @@ class Profile(models.Model):
     def for_user(cls, user):
         # Accounts created before 0.5.0 have no row.
         return cls.objects.get_or_create(user=user)[0]
+
+
+def user_is_confirmed(user):
+    """Logged in and the email is confirmed. Staff get no bypass."""
+    if not getattr(user, "is_authenticated", False):
+        return False
+    return Profile.objects.filter(user=user, email_verified_at__isnull=False).exists()

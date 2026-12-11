@@ -400,3 +400,16 @@ class TranslatedAdminTests(BaseShowTestCase):
         Series.objects.create(name="Ilhas", slug="ilhas", name_es="Islas")
         resp = self.client.get(reverse("admin:shows_series_changelist"), {"q": "Islas"})
         self.assertContains(resp, ">Ilhas<")
+
+
+# --- Sugestões de foto (plano 20261210-feature-photo-url-suggestions-voting, AC37) ---
+class PhotoSuggestionTranslationTests(TestCase):
+    def test_photo_strings_translated(self):
+        for msgid, pt, es in (
+            ("Suggest a photo", "Sugerir uma foto", "Sugerir una foto"),
+            ("Review photos", "Revisar fotos", "Revisar fotos"),
+            ("Score", "Pontuação", "Puntuación"),
+        ):
+            for lang, text in (("pt-br", pt), ("es", es), ("en", msgid)):
+                with self.subTest(msgid=msgid, lang=lang), translation.override(lang):
+                    self.assertEqual(translation.gettext(msgid), text)

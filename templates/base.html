@@ -37,7 +37,10 @@
         <a class="btn btn--sm btn--secondary" href="{% url 'admin:index' %}">{% translate "Admin" %}</a>
       {% endif %}
       {% if user.is_authenticated %}
-        <span class="mono muted">{{ user.username }}</span>
+        {% if can_suggest_photos %}
+          <a class="btn btn--sm btn--secondary site-nav__review" href="{% url 'shows:photo_review' %}">{% translate "Review photos" %}</a>
+        {% endif %}
+        <a class="mono muted site-nav__user" href="{% url 'profile' %}">{{ user.username }}</a>
         <form method="post" action="{% url 'logout' %}">{% csrf_token %}
           <button class="btn btn--sm">{% translate "Sign out" %}</button>
         </form>
@@ -48,7 +51,14 @@
     </nav>
   </header>
 
-  <main>{% block content %}{% endblock %}</main>
+  <main>
+    {% if messages %}
+      <ul class="messages" role="status">
+        {% for message in messages %}<li class="message message--{{ message.tags }}">{{ message }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
 
   {% block dialogs %}{% endblock %}
   <script src="{% static 'shows/js/progress.js' %}"></script>

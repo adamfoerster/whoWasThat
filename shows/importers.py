@@ -2,6 +2,7 @@
 
 Formato (ver docs/import_format.md):
 {
+  "overwrite_photos": false (opcional; true substitui as fotos já gravadas),
   "show": {"name": "...", "slug": "opcional", "description": "...", "year": 2024, "cover_url": "https://... (opcional)",
            "series": {"name": "...", "slug": "opcional", "description": "...", "year": 2023, "cover_url": "https://..."}
                      (opcional),
@@ -16,7 +17,10 @@ Formato (ver docs/import_format.md):
 
 A importação é idempotente: show por slug, episódio por número e participante por nome.
 As imagens são URLs externas (https, até 500 caracteres) gravadas como estão — nada é baixado.
-Na reimportação, uma URL não vazia substitui a atual; null/""/ausente mantém a atual.
+Na reimportação, "cover_url" não vazio substitui a capa atual. "photo_url" não vazio só é gravado em
+participante novo ou sem foto; uma foto já gravada (por exemplo, publicada pela votação da comunidade)
+é mantida, a não ser que o JSON tenha "overwrite_photos": true. Em todos os casos null/""/ausente
+mantém o valor atual, e with_images=False (--no-photos) ignora todas as imagens, mesmo com o flag.
 A série é criada/atualizada por slug; sem "series" na reimportação, o vínculo atual é mantido.
 
 Traduções (opcionais): "name_en", "name_es", "description_en", "description_es" em "show" e em
@@ -52,6 +56,7 @@ class ImportResult:
     episodes: int = 0
     participants: int = 0
     images: int = 0
+    photos_kept: int = 0
     warnings: list = field(default_factory=list)
 
     def summary(self):
@@ -60,6 +65,8 @@ class ImportResult:
             f"{self.show.name} {verb}: {self.episodes} episódios, "
             f"{self.participants} participantes, {self.images} imagens."
         )
+        if self.photos_kept:
+            text += f' Fotos mantidas: {self.photos_kept} (use "overwrite_photos": true para substituir).'
         if self.warnings:
             text += " Avisos: " + "; ".join(self.warnings)
         return text
@@ -153,6 +160,10 @@ def validate(data):
     errors = []
     if not isinstance(data, dict):
         return ["O JSON precisa ser um objeto com 'show', 'participants' e 'episodes'."]
+
+    overwrite = data.get("overwrite_photos")
+    if overwrite is not None and not isinstance(overwrite, bool):
+        errors.append("'overwrite_photos' precisa ser true ou false.")
 
     show = data.get("show")
     if not isinstance(show, dict) or not _text(show.get("name")):
@@ -265,6 +276,9 @@ def import_show(data, with_images=True):
     if cover_url:
         result.images += 1
 
+    overwrite_photos = data.get("overwrite_photos") is True
+    stored_photos = dict(Participant.objects.filter(show=show).values_list("name", "photo_url"))
+
     episodes = {}
     eliminated_in = {}
     for e in sorted(data["episodes"], key=lambda e: e["number"]):
@@ -291,9 +305,12 @@ def import_show(data, with_images=True):
             **_translations(p, PARTICIPANT_TRANSLATED, PARTICIPANT_LIMITS),
         }
         photo_url = _text(p.get("photo_url")) if with_images else ""
-        if photo_url:
+        stored = stored_photos.get(person_name, "")
+        if photo_url and (overwrite_photos or not stored):
             defaults["photo_url"] = photo_url
             result.images += 1
+        elif photo_url and photo_url != stored:
+            result.photos_kept += 1
         Participant.objects.update_or_create(show=show, name=person_name, defaults=defaults)
         result.participants += 1
     return result

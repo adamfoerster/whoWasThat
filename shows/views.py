@@ -1,13 +1,21 @@
 import json
+from functools import wraps
 
+from django.contrib import messages
 from django.contrib.auth.decorators import login_required
-from django.db.models import Count
+from django.db import IntegrityError, transaction
+from django.db.models import Count, Exists, OuterRef
 from django.http import HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
+from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 from django.views.generic import DetailView, TemplateView
 
-from .models import Episode, Participant, RealityShow, Series, UserShowProgress
+from accounts.models import user_is_confirmed
+
+from .forms import PhotoSuggestionForm
+from .models import Episode, Participant, PhotoSuggestion, PhotoVote, RealityShow, Series, UserShowProgress
 
 
 def progress_map_for(user):
@@ -100,6 +108,7 @@ class EpisodeDetailView(TemplateView):
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
+        PhotoSuggestion.objects.resolve_due()
         show = get_object_or_404(RealityShow.objects.select_related("series"), slug=kwargs["slug"])
         episode = get_object_or_404(Episode, show=show, number=kwargs["number"])
         # O progresso não é gravado aqui: o JS primeiro confirma o aviso de spoiler
@@ -131,6 +140,11 @@ class ParticipantDetailView(DetailView):
     model = Participant
     template_name = "shows/participant_detail.html"
     context_object_name = "participant"
+
+    def get(self, request, *args, **kwargs):
+        # Antes de carregar o participante, para a foto recém-publicada já aparecer.
+        PhotoSuggestion.objects.resolve_due()
+        return super().get(request, *args, **kwargs)
 
     def get_context_data(self, **kwargs):
         ctx = super().get_context_data(**kwargs)
@@ -196,3 +210,84 @@ def sync_progress(request):
         if episode:
             UserShowProgress.objects.create(user=request.user, show=episode.show, current_episode=episode)
     return JsonResponse({"progress": progress_map_for(request.user)})
+
+
+# --- Sugestões de foto -------------------------------------------------------------------------
+
+
+def _episode_number(request):
+    """`?ep=N` só se for um número; senão None."""
+    value = request.GET.get("ep", "")
+    return int(value) if value.isdigit() else None
+
+
+def confirmed_required(view):
+    """Login obrigatório (302 para o login) e e-mail confirmado (senão 403 com o link de confirmação)."""
+
+    @login_required
+    @wraps(view)
+    def wrapper(request, *args, **kwargs):
+        if not user_is_confirmed(request.user):
+            return render(request, "shows/confirm_required.html", status=403)
+        return view(request, *args, **kwargs)
+
+    return wrapper
+
+
+@confirmed_required
+def suggest_photo(request, pk):
+    participant = get_object_or_404(Participant.objects.select_related("show"), pk=pk)
+    ep = _episode_number(request)
+    back = reverse("shows:participant_detail", args=[participant.pk]) + (f"?ep={ep}" if ep else "")
+    form = PhotoSuggestionForm(request.POST or None, participant=participant, user=request.user)
+    if request.method == "POST":
+        if form.is_valid() and form.save():
+            messages.success(request, _("Thanks! Other users will review your photo for at least 3 days."))
+            return redirect(back)
+        status = 400
+    else:
+        status = 200
+    return render(
+        request, "shows/suggest_photo.html", {"p": participant, "form": form, "back": back}, status=status
+    )
+
+
+@confirmed_required
+def photo_review(request):
+    PhotoSuggestion.objects.resolve_due()
+    voted = PhotoVote.objects.filter(suggestion=OuterRef("pk"), user=request.user)
+    suggestions = (
+        PhotoSuggestion.objects.filter(status=PhotoSuggestion.PENDING)
+        .exclude(user=request.user)
+        .exclude(Exists(voted))
+        .select_related("participant__show")
+        .order_by("created_at", "pk")
+    )
+    return render(request, "shows/photo_review.html", {"suggestions": suggestions})
+
+
+def _vote_error(request, message, status):
+    return render(request, "shows/photo_message.html", {"message": message}, status=status)
+
+
+@require_POST
+@confirmed_required
+def vote_photo(request, pk):
+    suggestion = get_object_or_404(PhotoSuggestion, pk=pk)
+    if suggestion.user_id == request.user.pk:
+        return _vote_error(request, _("You can't vote on your own suggestion."), 403)
+    if suggestion.status != PhotoSuggestion.PENDING:
+        return _vote_error(request, _("Voting on this photo is closed."), 409)
+    choice = request.POST.get("vote")
+    if choice not in ("yes", "no"):
+        return HttpResponseBadRequest("vote precisa ser yes ou no")
+    try:
+        with transaction.atomic():
+            # Trava a sugestão para não votar numa que está sendo resolvida agora.
+            locked = PhotoSuggestion.objects.select_for_update().get(pk=pk)
+            if locked.status != PhotoSuggestion.PENDING:
+                return _vote_error(request, _("Voting on this photo is closed."), 409)
+            PhotoVote.objects.create(suggestion=locked, user=request.user, is_real=choice == "yes")
+    except IntegrityError:
+        return _vote_error(request, _("You already voted on this photo."), 409)
+    return redirect("shows:photo_review")

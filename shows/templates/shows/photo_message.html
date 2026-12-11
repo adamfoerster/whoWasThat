@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block content %}
+<div class="form-card">
+  <p>{{ message }}</p>
+  <p><a class="link-back" href="{% url 'shows:photo_review' %}">← {% translate "Review photos" %}</a></p>
+</div>
+{% endblock %}

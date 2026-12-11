@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Review photos" %}{% endblock %}
+{% block content %}
+{# Sem status, episódio ou eliminação: só nome, show e fotos (sem spoilers). #}
+<div class="stack-md">
+  <div class="stack">
+    <h1 class="title">{% translate "Review photos" %}</h1>
+    <p class="lead">{% translate "Other users suggested these photos. Is each one really the person named?" %}</p>
+  </div>
+  {% if suggestions %}
+  <ul class="review-list">
+    {% for s in suggestions %}{% with p=s.participant %}
+    <li class="review panel">
+      <h2 class="review__title">{% blocktranslate with name=p.name %}Is this really {{ name }}?{% endblocktranslate %}</h2>
+      <p class="muted small">{{ p.show.localized_name }}</p>
+      <div class="review__photos">
+        <figure class="review__photo">
+          {% include "shows/_photo.html" %}
+          <figcaption class="eyebrow">{% translate "Current photo" %}</figcaption>
+        </figure>
+        <figure class="review__photo">
+          <span class="person__photo tint-{{ p.tint }}">{{ p.initials }}<img src="{{ s.url }}" alt="" referrerpolicy="no-referrer" data-img-fallback></span>
+          <figcaption class="eyebrow eyebrow--accent">{% translate "Suggested photo" %}</figcaption>
+        </figure>
+      </div>
+      <form class="review__actions" method="post" action="{% url 'shows:vote_photo' s.pk %}">{% csrf_token %}
+        <button class="btn btn--primary" name="vote" value="yes">{% translate "Yes, it's them" %}</button>
+        <button class="btn" name="vote" value="no">{% translate "No, it isn't" %}</button>
+      </form>
+    </li>
+    {% endwith %}{% endfor %}
+  </ul>
+  {% else %}
+  <p class="muted">{% translate "Nothing to review right now." %}</p>
+  {% endif %}
+</div>
+{% endblock %}

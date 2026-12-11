@@ -2,20 +2,22 @@ import json
 
 from django import forms
 from django.contrib import admin, messages
+from django.db.models import Count, Q
 from django.shortcuts import redirect
 from django.template.response import TemplateResponse
 from django.urls import path
 from django.utils.html import format_html
 
 from .importers import ShowImportError, import_show
-from .models import Episode, Participant, RealityShow, Series, UserShowProgress
+from .models import Episode, Participant, PhotoSuggestion, PhotoVote, RealityShow, ScoreEvent, Series, UserShowProgress
 
 
 class ImportShowForm(forms.Form):
     file = forms.FileField(label="Arquivo JSON", required=False)
     text = forms.CharField(label="…ou cole o JSON", widget=forms.Textarea(attrs={"rows": 12}), required=False)
     with_images = forms.BooleanField(
-        label="Gravar URLs de imagem (cover_url / photo_url)", required=False, initial=True
+        label="Gravar URLs de imagem (cover_url / photo_url)", required=False, initial=True,
+        help_text='Fotos já gravadas só são substituídas se o JSON tiver "overwrite_photos": true.',
     )
 
     def clean(self):
@@ -167,4 +169,68 @@ class UserShowProgressAdmin(admin.ModelAdmin):
     readonly_fields = ["user", "show", "current_episode", "updated_at"]
 
     def has_add_permission(self, request):
+        return False
+
+
+class PhotoVoteInline(admin.TabularInline):
+    model = PhotoVote
+    fields = ["user", "is_real", "created_at"]
+    readonly_fields = fields
+    extra = 0
+    can_delete = False
+
+    def has_add_permission(self, request, obj=None):
+        return False
+
+
+@admin.register(PhotoSuggestion)
+class PhotoSuggestionAdmin(admin.ModelAdmin):
+    """Apagar uma sugestão apaga também os votos e os pontos dela (CASCADE)."""
+
+    list_display = ["thumb", "participant", "show", "user", "status", "yes_votes", "no_votes", "created_at"]
+    list_display_links = ["thumb", "participant"]
+    list_filter = ["status"]
+    list_select_related = ["participant__show", "user"]
+    search_fields = ["participant__name", "user__username", "url"]
+    readonly_fields = ["participant", "user", "url", "status", "created_at", "resolved_at", "previous_photo_url"]
+    inlines = [PhotoVoteInline]
+
+    def has_add_permission(self, request):
+        return False
+
+    def get_queryset(self, request):
+        return super().get_queryset(request).annotate(
+            yes_count=Count("votes", filter=Q(votes__is_real=True)),
+            no_count=Count("votes", filter=Q(votes__is_real=False)),
+        )
+
+    @admin.display(description="foto")
+    def thumb(self, obj):
+        return format_html('<img src="{}" alt="" referrerpolicy="no-referrer" style="height:40px;border-radius:4px">', obj.url)
+
+    @admin.display(description="show", ordering="participant__show__name")
+    def show(self, obj):
+        return obj.participant.show
+
+    @admin.display(description="sim", ordering="yes_count")
+    def yes_votes(self, obj):
+        return obj.yes_count
+
+    @admin.display(description="não", ordering="no_count")
+    def no_votes(self, obj):
+        return obj.no_count
+
+
+@admin.register(ScoreEvent)
+class ScoreEventAdmin(admin.ModelAdmin):
+    list_display = ["user", "points", "reason", "suggestion", "created_at"]
+    list_filter = ["reason"]
+    list_select_related = ["user", "suggestion__participant"]
+    search_fields = ["user__username"]
+    readonly_fields = ["user", "points", "reason", "suggestion", "created_at"]
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
         return False

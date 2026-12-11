@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Profile" %}{% endblock %}
+{% block content %}
+{# Privado: só os dados do próprio usuário. Sem status, episódio ou eliminação (sem spoilers). #}
+<div class="profile stack-md">
+  <div class="stack">
+    <span class="eyebrow">{% translate "Profile" %}</span>
+    <h1 class="title">{{ user.username }}</h1>
+    {% if verified %}
+      <p class="muted">{% translate "Email confirmed." %}</p>
+    {% else %}
+      <p class="muted">{% translate "Email not confirmed yet." %} <a href="{% url 'verify_email_sent' %}">{% translate "Confirm your email" %}</a></p>
+    {% endif %}
+    <p class="profile__score">{% translate "Score" %}: {{ score }}</p>
+    {% if verified %}<a class="btn btn--secondary profile__review" href="{% url 'shows:photo_review' %}">{% translate "Review photos" %}</a>{% endif %}
+  </div>
+  <section class="stack">
+    <h2 class="eyebrow">{% translate "Your suggestions" %}</h2>
+    {% if suggestions %}
+    <ul class="profile__list">
+      {% for s in suggestions %}
+      <li class="profile__item panel">
+        <span class="person__photo tint-{{ s.participant.tint }}">{{ s.participant.initials }}<img src="{{ s.url }}" alt="" loading="lazy" referrerpolicy="no-referrer" data-img-fallback></span>
+        <span class="stack">
+          <span class="person__name">{{ s.participant.name }}</span>
+          <span class="muted small">{{ s.participant.show.localized_name }}</span>
+          <span class="tag">{{ s.get_status_display }}</span>
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+      <p class="muted">{% translate "You have not suggested any photo yet." %}</p>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block content %}
+<div class="form-card">
+  <h1 class="title">{% translate "Confirm your email" %}</h1>
+  <p>{% translate "Confirm your email to suggest and review photos." %}</p>
+  <p><a class="btn btn--primary" href="{% url 'verify_email_sent' %}">{% translate "Confirm your email" %}</a></p>
+</div>
+{% endblock %}

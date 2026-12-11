@@ -67,13 +67,13 @@ Fix every reported error (usually name mismatches or someone eliminated twice) a
 ```bash
 $PY manage.py import_show imports/<slug>.json
 ```
-Report the summary line it prints. Images are stored as URLs; nothing is downloaded. The import is idempotent, so re-running after a fix is safe.
+Report the summary line it prints. Images are stored as URLs; nothing is downloaded. The import is idempotent, so re-running after a fix is safe. By default a re-import keeps participant photos already stored (the summary says `Fotos mantidas: N`); only a file with `"overwrite_photos": true` replaces them.
 
 ## Refresh images only (`--images-only`, "buscar as imagens de novo")
 For `imports/<slug>.json` (or every `imports/*.json` when the user asks for all):
 1. Read the JSON. If there is no `imports/<slug>.json` but the show is in the database, export it first (show, series/season, participants, episodes with `eliminated` from `Participant.eliminated_in`) into that format. Re-find the cover (step 2.1) and **every** participant photo (step 2.5) following 2a, **ignoring the current values**.
 2. Change only `show.cover_url` and `participants[].photo_url`; leave everything else untouched. When no new safe image is found, keep the current value (and say so).
-3. Validate with `--check` (step 4); import only if asked (step 5). On re-import a non-empty URL replaces the stored one; `null` keeps it.
+3. Add top-level `"overwrite_photos": true` to the refreshed JSON (next to `show`). Without it, re-import keeps every participant `photo_url` already stored (including photos published by community voting) and only fills participants that have none; with it, a non-empty URL replaces the stored one. `null` always keeps it; covers are always replaced by a non-empty URL. Validate with `--check` (step 4); import only if asked (step 5).
 
 ## 6. Report to the user
 - Path of the JSON and whether it was imported.

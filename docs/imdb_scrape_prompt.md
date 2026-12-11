@@ -34,6 +34,7 @@ Responda com **um único bloco de código `json`** neste formato exato, sem come
 
 ```json
 {
+  "overwrite_photos": false,
   "show": {"name": "", "name_en": "", "name_es": "", "slug": "", "description": "", "description_en": "", "description_es": "", "year": 2024, "cover_url": null},
   "participants": [
     {"name": "", "short_description": "", "short_description_en": "", "short_description_es": "", "long_description": "", "long_description_en": "", "long_description_es": "", "photo_url": null}
@@ -44,6 +45,7 @@ Responda com **um único bloco de código `json`** neste formato exato, sem come
 }
 ```
 
+- `overwrite_photos`: opcional; numa coleta nova deixe `false` (ou omita). Só `true` faz a reimportação substituir fotos de participantes já gravadas.
 - `slug`: nome em minúsculas, sem acentos, com hífens, mais a temporada (ex.: `survivor-45`).
 - `description`: 1 a 2 frases suas sobre o formato do programa e da temporada, sem spoilers.
 

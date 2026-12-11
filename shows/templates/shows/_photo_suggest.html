@@ -1,0 +1,5 @@
+{% load i18n %}{# Foto com link para sugerir outra (só para contas com e-mail confirmado). Usa `p` e `episode`. #}
+<a class="photo-suggest" href="{% url 'shows:suggest_photo' p.pk %}{% if episode %}?ep={{ episode.number }}{% endif %}">
+  {% include "shows/_photo.html" %}
+  <span class="photo-suggest__caption">{% translate "Suggest a photo" %}</span>
+</a>

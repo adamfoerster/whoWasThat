@@ -358,7 +358,7 @@ class ImportShowTests(TestCase):
             result = import_show(self.data_with_images())
         self.assertEqual(result.images, 2)
 
-    def test_reimport_overwrites_url_and_keeps_on_null(self):
+    def test_reimport_with_overwrite_flag_replaces_url_and_keeps_on_null(self):
         from shows.importers import import_show
 
         data = self.data()
@@ -367,6 +367,7 @@ class ImportShowTests(TestCase):
         data["participants"][1]["photo_url"] = "https://img.example.com/caio-1.jpg"
         import_show(data)
         data = self.data()
+        data["overwrite_photos"] = True
         data["participants"][0]["photo_url"] = "https://img.example.com/bruna-2.jpg"
         data["participants"][1]["photo_url"] = None
         result = import_show(data)

@@ -9,6 +9,8 @@ from django.utils.http import urlsafe_base64_decode
 from django.views.decorators.http import require_GET, require_POST
 from django.views.generic import CreateView
 
+from shows.models import PhotoSuggestion, ScoreEvent
+
 from .emails import send_verification_email
 from .forms import SignUpForm
 from .models import Profile
@@ -72,3 +74,23 @@ def resend_verification(request):
         if not send_verification_email(request, request.user):
             return redirect(f"{reverse('verify_email_sent')}?sent=0")
     return redirect("verify_email_sent")
+
+
+@login_required
+def profile(request):
+    """Private: only the signed-in user's own data (D13)."""
+    PhotoSuggestion.objects.resolve_due()
+    suggestions = (
+        PhotoSuggestion.objects.filter(user=request.user)
+        .select_related("participant__show")
+        .order_by("-created_at", "-pk")
+    )
+    return render(
+        request,
+        "accounts/profile.html",
+        {
+            "verified": Profile.for_user(request.user).email_verified_at is not None,
+            "score": ScoreEvent.total_for(request.user),
+            "suggestions": suggestions,
+        },
+    )

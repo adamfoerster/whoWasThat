@@ -6,7 +6,7 @@
 <div class="participant-page stack">
   {% if episode %}<a class="link-back" href="{{ episode.get_absolute_url }}">← EP {{ episode.number }}</a>{% endif %}
   <div class="detail">
-    {% include "shows/_photo.html" %}
+    {% if can_suggest_photos %}{% include "shows/_photo_suggest.html" %}{% else %}{% include "shows/_photo.html" %}{% endif %}
     <div class="detail__body">
       <h1 class="detail__name">{{ p.name }}</h1>
       <p class="detail__short">{{ p.localized_short_description }}</p>

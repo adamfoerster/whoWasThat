@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Suggest a photo" %} — {{ p.name }}{% endblock %}
+{% block content %}
+{# Sem status, episódio ou eliminação: só nome, show e fotos (sem spoilers). #}
+<div class="participant-page stack">
+  <a class="link-back" href="{{ back }}">← {{ p.name }}</a>
+  <div class="detail">
+    {% include "shows/_photo.html" %}
+    <div class="detail__body">
+      <span class="eyebrow">{% translate "Current photo" %}</span>
+      <h1 class="detail__name">{{ p.name }}</h1>
+      <p class="muted small">{{ p.show.localized_name }}</p>
+      <form method="post" class="stack">
+        {% include "registration/_form.html" %}
+        <p class="muted small">{% translate "Paste a link (https://) to a photo of this person. Other users vote on it for at least 3 days before it replaces the current photo." %}</p>
+        <button class="btn btn--primary">{% translate "Send suggestion" %}</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

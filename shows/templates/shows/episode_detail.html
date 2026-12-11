@@ -73,7 +73,7 @@
           </a>
           <template id="person-{{ p.pk }}">
             <div class="detail">
-              {% include "shows/_photo.html" %}
+              {% if can_suggest_photos %}{% include "shows/_photo_suggest.html" %}{% else %}{% include "shows/_photo.html" %}{% endif %}
               <div class="detail__body">
                 <h2 class="detail__name" id="detail-title">{{ p.name }}</h2>
                 <p class="detail__short">{{ p.localized_short_description }}</p>

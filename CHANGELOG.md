@@ -4,6 +4,21 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-10
+
+### Added
+- Confirmed users can suggest a photo URL for a participant (from the participant window or page) and vote on other users' suggestions at `/photos/review/`. After 3 days, a suggestion with at least 4 votes and at least 75 % "yes" replaces the participant's photo. Points: submitter +5 or -5, voters +1 or -1. Each user can have one pending suggestion per participant, and a URL can be pending only once; both rules are checked again under a row lock when the suggestion is saved, so a double-click does not create duplicates. The new private profile page (`/accounts/profile/`) shows the score. Suggestions are resolved during page views; `manage.py resolve_photo_suggestions` resolves them on demand. Migration `shows/0007_photo_suggestions`. No new dependency.
+- The optional import key `"overwrite_photos": true`.
+- Site pages now show Django messages (for example the confirmation after suggesting a photo); the username in the header links to the profile, and confirmed users get a "Review photos" link.
+- PT-BR and ES translations for the new strings.
+
+### Changed
+- Re-importing a show no longer replaces a participant's stored `photo_url` unless the JSON has `"overwrite_photos": true`. New participants and participants without a photo still get the URL. The import summary reports how many photos were kept. Covers are unchanged.
+
+### Upgrade note
+- Scripts or files that relied on re-import to refresh photos must add `"overwrite_photos": true`.
+- Run `python manage.py migrate` (`shows/0007_photo_suggestions`).
+
 ## [0.5.1] - 2026-12-10
 
 ### Fixed
