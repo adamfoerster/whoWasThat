@@ -278,6 +278,26 @@ class PhotoSuggestionQuerySet(models.QuerySet):
                 rejected += 1
         return published, rejected
 
+    def pending_urls_for(self, user, participant_ids):
+        """{participant_id: URL} das sugestões pendentes do próprio usuário (uma consulta; {} sem consulta
+        para anônimos ou lista vazia). Ordenado por criação: se houver duas, vale a mais nova."""
+        ids = list(participant_ids)
+        if not user.is_authenticated or not ids:
+            return {}
+        qs = self.filter(status=PhotoSuggestion.PENDING, user=user, participant_id__in=ids).order_by("created_at", "pk")
+        return dict(qs.values_list("participant_id", "url"))
+
+
+def attach_pending_photos(user, participants):
+    """Marca em cada participante `my_pending_photo_url`: a foto que o próprio usuário sugeriu e ainda
+    está em votação (mostrada esmaecida só para ele), ou "" se não houver ou se já for a foto atual."""
+    participants = list(participants)
+    urls = PhotoSuggestion.objects.pending_urls_for(user, [p.pk for p in participants])
+    for p in participants:
+        url = urls.get(p.pk, "")
+        p.my_pending_photo_url = "" if url == p.photo_url else url
+    return participants
+
 
 class PhotoSuggestion(models.Model):
     PENDING = "pending"

@@ -413,3 +413,25 @@ class PhotoSuggestionTranslationTests(TestCase):
             for lang, text in (("pt-br", pt), ("es", es), ("en", msgid)):
                 with self.subTest(msgid=msgid, lang=lang), translation.override(lang):
                     self.assertEqual(translation.gettext(msgid), text)
+
+
+# --- Pré-visualização e foto pendente esmaecida (plano 20261211-feature-photo-suggestion-preview-ghost, AC18) ---
+class PhotoGhostTranslationTests(TestCase):
+    def test_preview_and_ghost_strings_translated(self):
+        for msgid, pt, es in (
+            ("Your suggestion", "Sua sugestão", "Tu sugerencia"),
+            ("Preview", "Pré-visualização", "Vista previa"),
+            (
+                "This link didn't load an image. Check that it is a direct link to a photo.",
+                "Este link não carregou uma imagem. Confira se é o link direto de uma foto.",
+                "Este enlace no cargó una imagen. Comprueba que sea el enlace directo a una foto.",
+            ),
+            (
+                "Until then, only you will see it, faded, on the episode pages.",
+                "Até lá, só você a verá, esmaecida, nas páginas dos episódios.",
+                "Hasta entonces, solo tú la verás, atenuada, en las páginas de los episodios.",
+            ),
+        ):
+            for lang, text in (("pt-br", pt), ("es", es), ("en", msgid)):
+                with self.subTest(msgid=msgid, lang=lang), translation.override(lang):
+                    self.assertEqual(translation.gettext(msgid), text)

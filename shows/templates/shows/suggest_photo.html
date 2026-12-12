@@ -6,14 +6,24 @@
 <div class="participant-page stack">
   <a class="link-back" href="{{ back }}">← {{ p.name }}</a>
   <div class="detail">
-    {% include "shows/_photo.html" %}
+    {# Atual | pré-visualização. A pré-visualização é carregada pelo navegador (progress.js); o servidor nunca busca a URL. #}
+    <div class="photo-compare" data-photo-preview>
+      <figure class="review__photo">
+        {% include "shows/_photo.html" %}
+        <figcaption class="eyebrow">{% translate "Current photo" %}</figcaption>
+      </figure>
+      <figure class="review__photo" data-preview-figure hidden>
+        <span class="person__photo tint-{{ p.tint }}">{{ p.initials }}<img data-preview-img alt="" referrerpolicy="no-referrer" hidden></span>
+        <figcaption class="eyebrow">{% translate "Preview" %}</figcaption>
+      </figure>
+      <p class="errorlist small photo-compare__error" data-preview-error role="status" hidden>{% translate "This link didn't load an image. Check that it is a direct link to a photo." %}</p>
+    </div>
     <div class="detail__body">
-      <span class="eyebrow">{% translate "Current photo" %}</span>
       <h1 class="detail__name">{{ p.name }}</h1>
       <p class="muted small">{{ p.show.localized_name }}</p>
       <form method="post" class="stack">
         {% include "registration/_form.html" %}
-        <p class="muted small">{% translate "Paste a link (https://) to a photo of this person. Other users vote on it for at least 3 days before it replaces the current photo." %}</p>
+        <p class="muted small">{% translate "Paste a link (https://) to a photo of this person. Other users vote on it for at least 3 days before it replaces the current photo." %} {% translate "Until then, only you will see it, faded, on the episode pages." %}</p>
         <button class="btn btn--primary">{% translate "Send suggestion" %}</button>
       </form>
     </div>

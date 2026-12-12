@@ -214,6 +214,35 @@
     apply(); // o navegador pode restaurar o texto ao voltar
   });
 
+  // ---------- 6) Pré-visualização da foto sugerida ----------
+  // Só o navegador do usuário carrega a URL (o servidor nunca a busca). A <img> de prévia não tem
+  // data-img-fallback: o tratador global a removeria e ela não serviria para a próxima URL.
+  const compare = document.querySelector("[data-photo-preview]");
+  const previewInput = document.querySelector("input[data-preview-input]");
+  if (compare && previewInput) {
+    const figure = compare.querySelector("[data-preview-figure]");
+    const img = compare.querySelector("img[data-preview-img]");
+    const err = compare.querySelector("[data-preview-error]");
+    const update = () => {
+      const url = previewInput.value.trim();
+      if (/^https:\/\/\S+$/.test(url)) {
+        if (img.getAttribute("src") !== url) { img.hidden = true; err.hidden = true; img.src = url; }
+      } else {
+        img.removeAttribute("src"); img.hidden = true; err.hidden = true;
+      }
+    };
+    img.addEventListener("load", () => { img.hidden = false; err.hidden = true; });
+    img.addEventListener("error", () => {
+      if (img.getAttribute("src") !== previewInput.value.trim()) return;
+      img.hidden = true; err.hidden = false;
+    });
+    let timer;
+    previewInput.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(update, 300); });
+    previewInput.addEventListener("change", () => { clearTimeout(timer); update(); });
+    figure.hidden = false;
+    update(); // re-render 400: o campo já vem preenchido
+  }
+
   // ---------- imagens externas quebradas ----------
   // Foto quebrada: some a <img> e ficam as iniciais. Capa quebrada: some o elemento inteiro.
   document.addEventListener("error", (ev) => {

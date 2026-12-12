@@ -219,3 +219,17 @@ dialog::backdrop { background: #05070CD1; }
 .profile__review { align-self: flex-start; }
 .profile__item { display: flex; gap: 12px; align-items: center; }
 .profile__item .person__photo { width: 64px; flex: none; font-size: 20px; }
+/* Página de sugestão: foto atual | pré-visualização (sem JS só a atual, em largura total) */
+.photo-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 16px 24px 0; }
+.photo-compare > figure:has(+ figure[hidden]) { grid-column: 1 / -1; }
+.detail .photo-compare .person__photo { height: auto; aspect-ratio: 3 / 4; max-height: 320px; font-size: 40px; }
+.photo-compare__error { grid-column: 1 / -1; }
+/* Foto pendente do próprio usuário, esmaecida no lugar da atual (só ele a vê) */
+.photo-ghost { opacity: .45; outline: 2px dashed var(--accent); outline-offset: -6px; }
+.person__photo:has(> .photo-ghost) { color: transparent; }
+.person__photo:has(> .photo-ghost) > img:not(.photo-ghost) { visibility: hidden; }
+.photo-ghost__badge { display: none; }
+.photo-ghost + .photo-ghost__badge {
+  display: block; position: absolute; top: 8px; left: 8px; padding: 4px 8px; background: color-mix(in srgb, var(--bg) 80%, transparent);
+  font-family: var(--font-sans); font-size: 11px; font-weight: 600; line-height: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent);
+}

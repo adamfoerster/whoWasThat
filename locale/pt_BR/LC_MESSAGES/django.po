@@ -447,3 +447,19 @@ msgstr "A votação desta foto está encerrada."
 #: shows/views.py
 msgid "You already voted on this photo."
 msgstr "Você já votou nesta foto."
+
+#: shows/templates/shows/_photo.html
+msgid "Your suggestion"
+msgstr "Sua sugestão"
+
+#: shows/templates/shows/suggest_photo.html
+msgid "Preview"
+msgstr "Pré-visualização"
+
+#: shows/templates/shows/suggest_photo.html
+msgid "This link didn't load an image. Check that it is a direct link to a photo."
+msgstr "Este link não carregou uma imagem. Confira se é o link direto de uma foto."
+
+#: shows/templates/shows/suggest_photo.html
+msgid "Until then, only you will see it, faded, on the episode pages."
+msgstr "Até lá, só você a verá, esmaecida, nas páginas dos episódios."

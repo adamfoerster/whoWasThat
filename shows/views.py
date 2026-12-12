@@ -15,7 +15,16 @@ from django.views.generic import DetailView, TemplateView
 from accounts.models import user_is_confirmed
 
 from .forms import PhotoSuggestionForm
-from .models import Episode, Participant, PhotoSuggestion, PhotoVote, RealityShow, Series, UserShowProgress
+from .models import (
+    Episode,
+    Participant,
+    PhotoSuggestion,
+    PhotoVote,
+    RealityShow,
+    Series,
+    UserShowProgress,
+    attach_pending_photos,
+)
 
 
 def progress_map_for(user):
@@ -115,6 +124,8 @@ class EpisodeDetailView(TemplateView):
         # e então grava no localStorage e (se logado) via set_progress.
         episodes = list(show.episodes.all())
         people = show.participants_at(episode)
+        # Depois do resolve_due(): a foto pendente do próprio usuário aparece esmaecida só para ele.
+        attach_pending_photos(self.request.user, people)
         out_count = sum(p.is_out for p in people)
         index = episodes.index(episode)
         series_link = None
@@ -157,6 +168,7 @@ class ParticipantDetailView(DetailView):
         episode = p.show.episodes.filter(number=ep_number).first()
         ctx["episode"] = episode
         ctx["eliminated"] = bool(episode and p.is_eliminated_at(episode))
+        attach_pending_photos(self.request.user, [p])
         return ctx
 
 

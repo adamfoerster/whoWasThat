@@ -14,7 +14,7 @@ class PhotoSuggestionForm(forms.Form):
         assume_scheme="https",
         validators=[HTTPS_ONLY],
         error_messages={"invalid": _("Enter an https:// link to an image.")},
-        widget=forms.URLInput(attrs={"placeholder": "https://", "autocomplete": "off"}),
+        widget=forms.URLInput(attrs={"placeholder": "https://", "autocomplete": "off", "data-preview-input": True}),
     )
 
     def __init__(self, *args, participant, user, **kwargs):

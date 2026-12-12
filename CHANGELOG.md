@@ -4,6 +4,13 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-11
+
+### Added
+- The photo suggestion page previews the pasted link next to the current photo before you send it (loaded by your browser only; the server never fetches it) and warns when the link does not load an image. The warning does not block sending.
+- While your suggestion is waiting for votes, you see it faded, marked "Your suggestion", in place of the participant's photo on episode and participant pages. Nobody else sees it. Once it is published everyone sees it normally; if it is rejected it disappears. If the suggested link is broken, the current photo shows instead.
+- PT-BR and ES translations for the new strings. No migration, no new dependency.
+
 ## [0.6.0] - 2026-12-10
 
 ### Added

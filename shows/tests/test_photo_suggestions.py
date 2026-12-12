@@ -541,10 +541,11 @@ class PhotoSpoilerTests(PhotoSuggestionTestCase):
         self.assertNotContains(ep1, CAIO_URL)
         self.assertNotContains(ep3, CAIO_URL)
 
-    def test_pending_url_never_rendered_on_show_pages(self):
+    def test_pending_url_never_rendered_for_others(self):
+        # O próprio autor vê a sua sugestão esmaecida (plano 20261211, coberto em test_photo_ghost).
         self.make_suggestion(self.maria, self.caio, NEW_URL, age=timedelta(days=1), now=timezone.now())
         pages = ("/shows/ilha/ep/1/", "/shows/ilha/ep/3/", f"/participants/{self.caio.pk}/?ep=1")
-        for user in (None, self.v1, self.maria):
+        for user in (None, self.v1, self.user):
             if user:
                 self.client.force_login(user)
             for url in pages:
