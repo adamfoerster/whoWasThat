@@ -11,6 +11,75 @@
   const parsed = serverEl ? JSON.parse(serverEl.textContent) : null;
   const server = parsed && typeof parsed === "object" ? parsed : {};
 
+  // ---------- 0) Indicador de carregamento ----------
+  // Ao sair para outra página do site (link ou formulário), mostra barra + spinner se a próxima
+  // página demorar mais que LOADING_DELAY_MS. Não bloqueia nada; some no pagehide/pageshow
+  // (inclusive ao voltar pelo cache do navegador). Sem timeout: no Render free a partida a frio
+  // pode demorar mais que qualquer limite razoável. Para excluir um link/form: data-no-loading.
+  const LOADING_DELAY_MS = 150;
+  const loader = document.querySelector("[data-page-loading]");
+  let loadingTimer = null;
+  function showLoading() {
+    if (!loader || loadingTimer) return;
+    loadingTimer = setTimeout(() => {
+      document.documentElement.classList.add("is-page-loading");
+      const main = document.querySelector("main");
+      if (main) main.setAttribute("aria-busy", "true");
+      const text = loader.querySelector("[data-page-loading-text]");
+      if (text) text.textContent = loader.dataset.label || "";
+    }, LOADING_DELAY_MS);
+  }
+  function hideLoading() {
+    clearTimeout(loadingTimer);
+    loadingTimer = null;
+    document.documentElement.classList.remove("is-page-loading");
+    const main = document.querySelector("main");
+    if (main) main.removeAttribute("aria-busy");
+    const text = loader && loader.querySelector("[data-page-loading-text]");
+    if (text) text.textContent = "";
+  }
+  // Só navegações reais para o mesmo site (não âncora na mesma página, mailto:, outro domínio...).
+  function navigatesAway(url) {
+    if (url.protocol !== "http:" && url.protocol !== "https:") return false;
+    if (url.origin !== location.origin) return false;
+    const samePage = url.pathname === location.pathname && url.search === location.search;
+    return !(samePage && (url.hash || url.href.endsWith("#")));
+  }
+  // Fase de bolha: roda depois dos tratadores dos links (§2), então vê o preventDefault deles.
+  document.addEventListener("click", (ev) => {
+    if (ev.defaultPrevented || ev.button !== 0) return;
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    const a = ev.target instanceof Element ? ev.target.closest("a[href]") : null;
+    if (!a || a.closest("[data-no-loading]")) return;
+    const target = a.getAttribute("target");
+    if ((target && target !== "_self") || a.hasAttribute("download")) return;
+    let url;
+    try { url = new URL(a.href, location.href); } catch (e) { return; }
+    if (!navigatesAway(url)) return;
+    // Link dentro de um modal aberto (ex.: "Sugerir foto" no #person-dialog): fecha o modal,
+    // senão o indicador fica escondido atrás dele e do fundo escurecido.
+    const dlg = a.closest("dialog[open]");
+    if (dlg) dlg.close();
+    showLoading();
+  });
+  // Formulário inválido (required) nem dispara "submit"; method="dialog" só fecha o modal.
+  document.addEventListener("submit", (ev) => {
+    const form = ev.target;
+    if (ev.defaultPrevented || !(form instanceof HTMLFormElement) || form.closest("[data-no-loading]")) return;
+    const sub = ev.submitter;
+    const method = ((sub && sub.getAttribute("formmethod")) || form.getAttribute("method") || "").toLowerCase();
+    if (method === "dialog") return;
+    const target = (sub && sub.getAttribute("formtarget")) || form.getAttribute("target");
+    if (target && target !== "_self") return;
+    // getAttribute, não form.action: um campo chamado "action" sombrearia a propriedade.
+    const action = (sub && sub.getAttribute("formaction")) || form.getAttribute("action") || location.href;
+    let url;
+    try { url = new URL(action, location.href); } catch (e) { return; }
+    if (navigatesAway(url)) showLoading();
+  });
+  window.addEventListener("pageshow", hideLoading);
+  window.addEventListener("pagehide", hideLoading);
+
   // ---------- armazenamento ----------
   function readLocal() {
     try {
@@ -98,7 +167,10 @@
         if (ok) {
           save(slug, current);
           document.documentElement.classList.remove("spoiler-guard");
-        } else window.location.replace(episodeUrl(known) || "/");
+        } else {
+          showLoading();
+          window.location.replace(episodeUrl(known) || "/");
+        }
       });
     } else {
       save(slug, current);
@@ -113,6 +185,7 @@
         askSpoiler(target, current).then((ok) => {
           if (!ok) return;
           save(slug, target); // grava antes para a próxima página não perguntar de novo
+          showLoading();
           window.location.href = a.href;
         });
       });
@@ -183,7 +256,10 @@
 
   // ---------- 4) Seletor de idioma envia ao trocar ----------
   document.querySelectorAll("select[data-autosubmit]").forEach((s) => {
-    s.addEventListener("change", () => s.form.submit());
+    s.addEventListener("change", () => {
+      showLoading();
+      s.form.submit();
+    });
   });
   // Em telas estreitas (mesmo breakpoint do app.css) o seletor mostra só a sigla.
   const narrow = window.matchMedia("(max-width: 600px)");

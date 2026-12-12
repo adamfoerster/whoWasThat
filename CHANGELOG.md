@@ -4,6 +4,11 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-12
+
+### Added
+- When you open another page (a link or a form), a loading bar and spinner appear if it takes more than a moment, and disappear when the page shows. They also clear when you go back or forward. Middle/ctrl-clicks, new tabs, links to other sites and windows that open on the same page are not affected. Respects reduced motion. PT-BR and ES translations. No migration, no new dependency.
+
 ## [0.7.0] - 2026-12-11
 
 ### Added

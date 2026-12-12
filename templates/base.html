@@ -59,6 +59,11 @@
     {% endif %}
     {% block content %}{% endblock %}
   </main>
+  <div class="page-loading" role="status" data-page-loading data-label="{% translate "Loading…" %}">
+    <span class="page-loading__bar" aria-hidden="true"></span>
+    <span class="page-loading__spinner" aria-hidden="true"></span>
+    <span class="visually-hidden" data-page-loading-text></span>
+  </div>
 
   {% block dialogs %}{% endblock %}
   <script src="{% static 'shows/js/progress.js' %}"></script>

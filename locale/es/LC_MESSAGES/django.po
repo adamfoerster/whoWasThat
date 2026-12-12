@@ -464,3 +464,7 @@ msgstr "Este enlace no cargó una imagen. Comprueba que sea el enlace directo a 
 #: shows/templates/shows/suggest_photo.html
 msgid "Until then, only you will see it, faded, on the episode pages."
 msgstr "Hasta entonces, solo tú la verás, atenuada, en las páginas de los episodios."
+
+#: templates/base.html:62
+msgid "Loading…"
+msgstr "Cargando…"
