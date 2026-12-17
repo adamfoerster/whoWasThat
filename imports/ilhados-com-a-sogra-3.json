@@ -1,0 +1,268 @@
+{
+  "show": {
+    "name": "Ilhados com a Sogra: Temporada 3",
+    "name_en": "Stranded with My Mother-in-Law: Season 3",
+    "name_es": "Ilhados com a Sogra: Temporada 3",
+    "slug": "ilhados-com-a-sogra-3",
+    "description": "Seis famílias voltam à praia de Alagoas para uma nova rodada de convivência entre sogras, genros e noras. A temporada abre com uma convenção surpresa de Fernanda Souza e traz provas de confiança, sessões em grupo e um novo formato de disputa.",
+    "description_en": "Six families return to the beach in Alagoas for a new round of living together with mothers-in-law, sons- and daughters-in-law. The season opens with a surprise convention hosted by Fernanda Souza and brings trust challenges, group sessions and a new competition format.",
+    "description_es": "Seis familias vuelven a la playa de Alagoas para una nueva ronda de convivencia entre suegras, yernos y nueras. La temporada abre con una convención sorpresa de Fernanda Souza y trae pruebas de confianza, sesiones grupales y un nuevo formato de competencia.",
+    "year": 2025,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/6934a332e2f47.jpg",
+    "series": {
+      "name": "Ilhados com a Sogra",
+      "name_en": "Stranded with My Mother-in-Law",
+      "name_es": "Ilhados com a Sogra",
+      "slug": "ilhados-com-a-sogra",
+      "description": "Reality brasileiro da Netflix apresentado por Fernanda Souza, em que casais e suas sogras disputam um prêmio em dinheiro numa ilha, enquanto parte da família acompanha tudo de um bunker.",
+      "description_en": "Brazilian Netflix reality show hosted by Fernanda Souza in which couples and their mothers-in-law compete for a cash prize on an island while part of the family watches from a bunker.",
+      "description_es": "Reality brasileño de Netflix presentado por Fernanda Souza en el que parejas y sus suegras compiten por un premio en efectivo en una isla, mientras parte de la familia lo sigue todo desde un búnker.",
+      "year": 2023,
+      "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/65243db9ca586.jpg"
+    },
+    "season": 3
+  },
+  "participants": [
+    {
+      "name": "Icaro Lopes",
+      "short_description": "Filho da equipe Lopes, em casal com Jéssica Souza",
+      "short_description_en": "Son on Team Lopes, paired with Jéssica Souza",
+      "short_description_es": "Hijo del equipo Lopes, en pareja con Jéssica Souza",
+      "long_description": "Acompanha a disputa do bunker enquanto Jéssica Souza e Ivana Lopes enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Jéssica Souza and Ivana Lopes face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Jéssica Souza y Ivana Lopes enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149482/photo/692faee3eeec3.jpg"
+    },
+    {
+      "name": "Jéssica Souza",
+      "short_description": "Nora da equipe Lopes, em casal com Icaro Lopes",
+      "short_description_en": "Daughter-in-law on Team Lopes, paired with Icaro Lopes",
+      "short_description_es": "Nuera del equipo Lopes, en pareja con Icaro Lopes",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Ivana Lopes, enquanto Icaro Lopes acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Ivana Lopes, while Icaro Lopes watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Ivana Lopes, mientras Icaro Lopes observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149483/photo/692faf07d2442.jpg"
+    },
+    {
+      "name": "Ivana Lopes",
+      "short_description": "Sogra da equipe Lopes",
+      "short_description_en": "Mother-in-law on Team Lopes",
+      "short_description_es": "Suegra del equipo Lopes",
+      "long_description": "Disputa as provas na ilha ao lado de Jéssica Souza, enquanto Icaro Lopes acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Jéssica Souza, while Icaro Lopes watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Jéssica Souza, mientras Icaro Lopes lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149484/photo/692faf2c89a77.jpg"
+    },
+    {
+      "name": "Isadora Machado",
+      "short_description": "Filha da equipe Machado, em casal com Gabriel Silva",
+      "short_description_en": "Daughter on Team Machado, paired with Gabriel Silva",
+      "short_description_es": "Hija del equipo Machado, en pareja con Gabriel Silva",
+      "long_description": "Acompanha a disputa do bunker enquanto Gabriel Silva e Marihely Machado enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Gabriel Silva and Marihely Machado face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Gabriel Silva y Marihely Machado enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149485/photo/692faf697ce18.jpg"
+    },
+    {
+      "name": "Gabriel Silva",
+      "short_description": "Genro da equipe Machado, em casal com Isadora Machado",
+      "short_description_en": "Son-in-law on Team Machado, paired with Isadora Machado",
+      "short_description_es": "Yerno del equipo Machado, en pareja con Isadora Machado",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Marihely Machado, enquanto Isadora Machado acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Marihely Machado, while Isadora Machado watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Marihely Machado, mientras Isadora Machado observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149486/photo/692faf9277120.jpg"
+    },
+    {
+      "name": "Marihely Machado",
+      "short_description": "Sogra da equipe Machado",
+      "short_description_en": "Mother-in-law on Team Machado",
+      "short_description_es": "Suegra del equipo Machado",
+      "long_description": "Disputa as provas na ilha ao lado de Gabriel Silva, enquanto Isadora Machado acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Gabriel Silva, while Isadora Machado watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Gabriel Silva, mientras Isadora Machado lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149487/photo/692fafbb98e00.jpg"
+    },
+    {
+      "name": "Nathalia Rocha",
+      "short_description": "Filha da equipe Rocha, em casal com Diego Rodrigues",
+      "short_description_en": "Daughter on Team Rocha, paired with Diego Rodrigues",
+      "short_description_es": "Hija del equipo Rocha, en pareja con Diego Rodrigues",
+      "long_description": "Acompanha a disputa do bunker enquanto Diego Rodrigues e Mônica Rocha enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Diego Rodrigues and Mônica Rocha face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Diego Rodrigues y Mônica Rocha enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149490/photo/692fb05ebcf57.jpg"
+    },
+    {
+      "name": "Diego Rodrigues",
+      "short_description": "Genro da equipe Rocha, em casal com Nathalia Rocha",
+      "short_description_en": "Son-in-law on Team Rocha, paired with Nathalia Rocha",
+      "short_description_es": "Yerno del equipo Rocha, en pareja con Nathalia Rocha",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Mônica Rocha, enquanto Nathalia Rocha acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Mônica Rocha, while Nathalia Rocha watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Mônica Rocha, mientras Nathalia Rocha observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149491/photo/692fb08b30968.jpg"
+    },
+    {
+      "name": "Mônica Rocha",
+      "short_description": "Sogra da equipe Rocha",
+      "short_description_en": "Mother-in-law on Team Rocha",
+      "short_description_es": "Suegra del equipo Rocha",
+      "long_description": "Disputa as provas na ilha ao lado de Diego Rodrigues, enquanto Nathalia Rocha acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Diego Rodrigues, while Nathalia Rocha watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Diego Rodrigues, mientras Nathalia Rocha lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149492/photo/692fb0b1816a1.jpg"
+    },
+    {
+      "name": "Leonardo Misquita",
+      "short_description": "Filho da equipe Misquita, em casal com Juliano Faller",
+      "short_description_en": "Son on Team Misquita, paired with Juliano Faller",
+      "short_description_es": "Hijo del equipo Misquita, en pareja con Juliano Faller",
+      "long_description": "Acompanha a disputa do bunker enquanto Juliano Faller e Lina Misquita enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Juliano Faller and Lina Misquita face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Juliano Faller y Lina Misquita enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149488/photo/692fafeaea052.jpg"
+    },
+    {
+      "name": "Juliano Faller",
+      "short_description": "Genro da equipe Misquita, em casal com Leonardo Misquita",
+      "short_description_en": "Son-in-law on Team Misquita, paired with Leonardo Misquita",
+      "short_description_es": "Yerno del equipo Misquita, en pareja con Leonardo Misquita",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Lina Misquita, enquanto Leonardo Misquita acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Lina Misquita, while Leonardo Misquita watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Lina Misquita, mientras Leonardo Misquita observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9130005/photo/692fb001f0bb5.jpg"
+    },
+    {
+      "name": "Lina Misquita",
+      "short_description": "Sogra da equipe Misquita",
+      "short_description_en": "Mother-in-law on Team Misquita",
+      "short_description_es": "Suegra del equipo Misquita",
+      "long_description": "Disputa as provas na ilha ao lado de Juliano Faller, enquanto Leonardo Misquita acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Juliano Faller, while Leonardo Misquita watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Juliano Faller, mientras Leonardo Misquita lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149489/photo/692fb02c500ab.jpg"
+    },
+    {
+      "name": "Douglas Chagas",
+      "short_description": "Filho da equipe Chagas, em casal com Thainá Wenceslau",
+      "short_description_en": "Son on Team Chagas, paired with Thainá Wenceslau",
+      "short_description_es": "Hijo del equipo Chagas, en pareja con Thainá Wenceslau",
+      "long_description": "Acompanha a disputa do bunker enquanto Thainá Wenceslau e Rozanda Chagas enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Thainá Wenceslau and Rozanda Chagas face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Thainá Wenceslau y Rozanda Chagas enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149476/photo/692fade4c2af2.jpg"
+    },
+    {
+      "name": "Thainá Wenceslau",
+      "short_description": "Nora da equipe Chagas, em casal com Douglas Chagas",
+      "short_description_en": "Daughter-in-law on Team Chagas, paired with Douglas Chagas",
+      "short_description_es": "Nuera del equipo Chagas, en pareja con Douglas Chagas",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Rozanda Chagas, enquanto Douglas Chagas acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Rozanda Chagas, while Douglas Chagas watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Rozanda Chagas, mientras Douglas Chagas observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149477/photo/692fae1b27e83.jpg"
+    },
+    {
+      "name": "Rozanda Chagas",
+      "short_description": "Sogra da equipe Chagas",
+      "short_description_en": "Mother-in-law on Team Chagas",
+      "short_description_es": "Suegra del equipo Chagas",
+      "long_description": "Disputa as provas na ilha ao lado de Thainá Wenceslau, enquanto Douglas Chagas acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Thainá Wenceslau, while Douglas Chagas watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Thainá Wenceslau, mientras Douglas Chagas lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149478/photo/692fae39eb77c.jpg"
+    },
+    {
+      "name": "Heder Rolin",
+      "short_description": "Filho da equipe Cruz, em casal com Giovanna Mari",
+      "short_description_en": "Son on Team Cruz, paired with Giovanna Mari",
+      "short_description_es": "Hijo del equipo Cruz, en pareja con Giovanna Mari",
+      "long_description": "Acompanha a disputa do bunker enquanto Giovanna Mari e Sarah Cruz enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Giovanna Mari and Sarah Cruz face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Giovanna Mari y Sarah Cruz enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149479/photo/692fae741bf1f.jpg"
+    },
+    {
+      "name": "Giovanna Mari",
+      "short_description": "Nora da equipe Cruz, em casal com Heder Rolin",
+      "short_description_en": "Daughter-in-law on Team Cruz, paired with Heder Rolin",
+      "short_description_es": "Nuera del equipo Cruz, en pareja con Heder Rolin",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Sarah Cruz, enquanto Heder Rolin acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Sarah Cruz, while Heder Rolin watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Sarah Cruz, mientras Heder Rolin observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149480/photo/692fae8dcaa24.jpg"
+    },
+    {
+      "name": "Sarah Cruz",
+      "short_description": "Sogra da equipe Cruz",
+      "short_description_en": "Mother-in-law on Team Cruz",
+      "short_description_es": "Suegra del equipo Cruz",
+      "long_description": "Disputa as provas na ilha ao lado de Giovanna Mari, enquanto Heder Rolin acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Giovanna Mari, while Heder Rolin watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Giovanna Mari, mientras Heder Rolin lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9149481/photo/692faeb7627ac.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Sonho ou pesadelo?",
+      "air_date": "2025-12-03",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Cada um carrega sua cruz",
+      "air_date": "2025-12-03",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "Entre tapas e palmitos",
+      "air_date": "2025-12-03",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": "Visita não paga boleto",
+      "air_date": "2025-12-03",
+      "eliminated": []
+    },
+    {
+      "number": 5,
+      "title": "Desandou a macarronese",
+      "air_date": "2025-12-10",
+      "eliminated": []
+    },
+    {
+      "number": 6,
+      "title": "Filho Chora e a Mãe Não Vê",
+      "air_date": "2025-12-10",
+      "eliminated": [
+        "Sarah Cruz",
+        "Heder Rolin",
+        "Giovanna Mari"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Pedalou, Pedalou e Morreu na Praia",
+      "air_date": "2025-12-10",
+      "eliminated": [
+        "Rozanda Chagas",
+        "Douglas Chagas",
+        "Thainá Wenceslau",
+        "Lina Misquita",
+        "Leonardo Misquita",
+        "Juliano Faller"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Onde os Fracos Têm Vez",
+      "air_date": "2025-12-10",
+      "eliminated": []
+    }
+  ]
+}

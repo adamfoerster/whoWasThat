@@ -1,0 +1,268 @@
+{
+  "show": {
+    "name": "Ilhados com a Sogra: Temporada 1",
+    "name_en": "Stranded with My Mother-in-Law: Season 1",
+    "name_es": "Ilhados com a Sogra: Temporada 1",
+    "slug": "ilhados-com-a-sogra-1",
+    "description": "Seis casais viajam para uma praia em Ubatuba, sem saber que as sogras também estão lá. Em dupla com elas, genros e noras encaram provas e conversas difíceis por um prêmio de R$ 500 mil, enquanto os filhos acompanham tudo de um bunker.",
+    "description_en": "Six couples travel to a beach in Ubatuba, unaware that their mothers-in-law are there too. Paired with them, sons- and daughters-in-law face challenges and difficult conversations for a R$ 500,000 prize, while their spouses watch everything from a bunker.",
+    "description_es": "Seis parejas viajan a una playa en Ubatuba, sin saber que sus suegras también están allí. En dupla con ellas, yernos y nueras enfrentan pruebas y conversaciones difíciles por un premio de R$ 500.000, mientras sus cónyuges lo siguen todo desde un búnker.",
+    "year": 2023,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/65243db9ca586.jpg",
+    "series": {
+      "name": "Ilhados com a Sogra",
+      "name_en": "Stranded with My Mother-in-Law",
+      "name_es": "Ilhados com a Sogra",
+      "slug": "ilhados-com-a-sogra",
+      "description": "Reality brasileiro da Netflix apresentado por Fernanda Souza, em que casais e suas sogras disputam um prêmio em dinheiro numa ilha, enquanto parte da família acompanha tudo de um bunker.",
+      "description_en": "Brazilian Netflix reality show hosted by Fernanda Souza in which couples and their mothers-in-law compete for a cash prize on an island while part of the family watches from a bunker.",
+      "description_es": "Reality brasileño de Netflix presentado por Fernanda Souza en el que parejas y sus suegras compiten por un premio en efectivo en una isla, mientras parte de la familia lo sigue todo desde un búnker.",
+      "year": 2023,
+      "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/65243db9ca586.jpg"
+    },
+    "season": 1
+  },
+  "participants": [
+    {
+      "name": "Francine Nery",
+      "short_description": "Filha da equipe Nery, em casal com Rodrigo Cardoso",
+      "short_description_en": "Daughter on Team Nery, paired with Rodrigo Cardoso",
+      "short_description_es": "Hija del equipo Nery, en pareja con Rodrigo Cardoso",
+      "long_description": "Acompanha a disputa do bunker enquanto Rodrigo Cardoso e Taninha Nery enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Rodrigo Cardoso and Taninha Nery face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Rodrigo Cardoso y Taninha Nery enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Rodrigo Cardoso",
+      "short_description": "Genro da equipe Nery, em casal com Francine Nery",
+      "short_description_en": "Son-in-law on Team Nery, paired with Francine Nery",
+      "short_description_es": "Yerno del equipo Nery, en pareja con Francine Nery",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Taninha Nery, enquanto Francine Nery acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Taninha Nery, while Francine Nery watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Taninha Nery, mientras Francine Nery observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Taninha Nery",
+      "short_description": "Sogra da equipe Nery",
+      "short_description_en": "Mother-in-law on Team Nery",
+      "short_description_es": "Suegra del equipo Nery",
+      "long_description": "Disputa as provas na ilha ao lado de Rodrigo Cardoso, enquanto Francine Nery acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Rodrigo Cardoso, while Francine Nery watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Rodrigo Cardoso, mientras Francine Nery lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9116674/photo/652e1887787ed.jpg"
+    },
+    {
+      "name": "Vini Sassone",
+      "short_description": "Filho da equipe Sassone, em casal com Felipe Carvalheira",
+      "short_description_en": "Son on Team Sassone, paired with Felipe Carvalheira",
+      "short_description_es": "Hijo del equipo Sassone, en pareja con Felipe Carvalheira",
+      "long_description": "Acompanha a disputa do bunker enquanto Felipe Carvalheira e Socorro Sassone enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Felipe Carvalheira and Socorro Sassone face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Felipe Carvalheira y Socorro Sassone enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8055966/photo/652e1d1278944.jpg"
+    },
+    {
+      "name": "Felipe Carvalheira",
+      "short_description": "Genro da equipe Sassone, em casal com Vini Sassone",
+      "short_description_en": "Son-in-law on Team Sassone, paired with Vini Sassone",
+      "short_description_es": "Yerno del equipo Sassone, en pareja con Vini Sassone",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Socorro Sassone, enquanto Vini Sassone acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Socorro Sassone, while Vini Sassone watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Socorro Sassone, mientras Vini Sassone observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118339/photo/6528211e25284.jpg"
+    },
+    {
+      "name": "Socorro Sassone",
+      "short_description": "Sogra da equipe Sassone",
+      "short_description_en": "Mother-in-law on Team Sassone",
+      "short_description_es": "Suegra del equipo Sassone",
+      "long_description": "Disputa as provas na ilha ao lado de Felipe Carvalheira, enquanto Vini Sassone acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Felipe Carvalheira, while Vini Sassone watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Felipe Carvalheira, mientras Vini Sassone lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118364/photo/6528251edb2a8.jpg"
+    },
+    {
+      "name": "Mayara Tenório",
+      "short_description": "Filha da equipe Tenório, em casal com Thy Cesar",
+      "short_description_en": "Daughter on Team Tenório, paired with Thy Cesar",
+      "short_description_es": "Hija del equipo Tenório, en pareja con Thy Cesar",
+      "long_description": "Acompanha a disputa do bunker enquanto Thy Cesar e Severina Tenório enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Thy Cesar and Severina Tenório face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Thy Cesar y Severina Tenório enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118608/photo/6531fa14b53c8.jpg"
+    },
+    {
+      "name": "Thy Cesar",
+      "short_description": "Genro da equipe Tenório, em casal com Mayara Tenório",
+      "short_description_en": "Son-in-law on Team Tenório, paired with Mayara Tenório",
+      "short_description_es": "Yerno del equipo Tenório, en pareja con Mayara Tenório",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Severina Tenório, enquanto Mayara Tenório acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Severina Tenório, while Mayara Tenório watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Severina Tenório, mientras Mayara Tenório observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118367/photo/652e1a1ed5e16.jpg"
+    },
+    {
+      "name": "Severina Tenório",
+      "short_description": "Sogra da equipe Tenório",
+      "short_description_en": "Mother-in-law on Team Tenório",
+      "short_description_es": "Suegra del equipo Tenório",
+      "long_description": "Disputa as provas na ilha ao lado de Thy Cesar, enquanto Mayara Tenório acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Thy Cesar, while Mayara Tenório watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Thy Cesar, mientras Mayara Tenório lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118366/photo/652e190ea3bb4.jpg"
+    },
+    {
+      "name": "Rodrigo Castro",
+      "short_description": "Filho da equipe Castro, em casal com Thais Castro",
+      "short_description_en": "Son on Team Castro, paired with Thais Castro",
+      "short_description_es": "Hijo del equipo Castro, en pareja con Thais Castro",
+      "long_description": "Acompanha a disputa do bunker enquanto Thais Castro e Rogéria Castro enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Thais Castro and Rogéria Castro face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Thais Castro y Rogéria Castro enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Thais Castro",
+      "short_description": "Nora da equipe Castro, em casal com Rodrigo Castro",
+      "short_description_en": "Daughter-in-law on Team Castro, paired with Rodrigo Castro",
+      "short_description_es": "Nuera del equipo Castro, en pareja con Rodrigo Castro",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Rogéria Castro, enquanto Rodrigo Castro acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Rogéria Castro, while Rodrigo Castro watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Rogéria Castro, mientras Rodrigo Castro observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118368/photo/6528ad2d21380.jpg"
+    },
+    {
+      "name": "Rogéria Castro",
+      "short_description": "Sogra da equipe Castro",
+      "short_description_en": "Mother-in-law on Team Castro",
+      "short_description_es": "Suegra del equipo Castro",
+      "long_description": "Disputa as provas na ilha ao lado de Thais Castro, enquanto Rodrigo Castro acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Thais Castro, while Rodrigo Castro watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Thais Castro, mientras Rodrigo Castro lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118369/photo/652e19465b100.jpg"
+    },
+    {
+      "name": "Thiago Dunker",
+      "short_description": "Filho da equipe Dunker, em casal com Silvia Dunker",
+      "short_description_en": "Son on Team Dunker, paired with Silvia Dunker",
+      "short_description_es": "Hijo del equipo Dunker, en pareja con Silvia Dunker",
+      "long_description": "Acompanha a disputa do bunker enquanto Silvia Dunker e Márcia Regina Dunker enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Silvia Dunker and Márcia Regina Dunker face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Silvia Dunker y Márcia Regina Dunker enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118607/photo/6531fa5079f2b.jpg"
+    },
+    {
+      "name": "Silvia Dunker",
+      "short_description": "Nora da equipe Dunker, em casal com Thiago Dunker",
+      "short_description_en": "Daughter-in-law on Team Dunker, paired with Thiago Dunker",
+      "short_description_es": "Nuera del equipo Dunker, en pareja con Thiago Dunker",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Márcia Regina Dunker, enquanto Thiago Dunker acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Márcia Regina Dunker, while Thiago Dunker watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Márcia Regina Dunker, mientras Thiago Dunker observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7866209/photo/6528acd10b8fb.jpg"
+    },
+    {
+      "name": "Márcia Regina Dunker",
+      "short_description": "Sogra da equipe Dunker",
+      "short_description_en": "Mother-in-law on Team Dunker",
+      "short_description_es": "Suegra del equipo Dunker",
+      "long_description": "Disputa as provas na ilha ao lado de Silvia Dunker, enquanto Thiago Dunker acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Silvia Dunker, while Thiago Dunker watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Silvia Dunker, mientras Thiago Dunker lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/8045313/photo/652e1980c797e.jpg"
+    },
+    {
+      "name": "Antonio Donatti",
+      "short_description": "Filho da equipe Donatti, em casal com Ana Tonolli",
+      "short_description_en": "Son on Team Donatti, paired with Ana Tonolli",
+      "short_description_es": "Hijo del equipo Donatti, en pareja con Ana Tonolli",
+      "long_description": "Acompanha a disputa do bunker enquanto Ana Tonolli e Cristina Donatti enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Ana Tonolli and Cristina Donatti face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Ana Tonolli y Cristina Donatti enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/355482/photo/652e19ecc0181.jpg"
+    },
+    {
+      "name": "Ana Tonolli",
+      "short_description": "Nora da equipe Donatti, em casal com Antonio Donatti",
+      "short_description_en": "Daughter-in-law on Team Donatti, paired with Antonio Donatti",
+      "short_description_es": "Nuera del equipo Donatti, en pareja con Antonio Donatti",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Cristina Donatti, enquanto Antonio Donatti acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Cristina Donatti, while Antonio Donatti watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Cristina Donatti, mientras Antonio Donatti observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/9118338/photo/652e19bc6121b.jpg"
+    },
+    {
+      "name": "Cristina Donatti",
+      "short_description": "Sogra da equipe Donatti",
+      "short_description_en": "Mother-in-law on Team Donatti",
+      "short_description_es": "Suegra del equipo Donatti",
+      "long_description": "Disputa as provas na ilha ao lado de Ana Tonolli, enquanto Antonio Donatti acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Ana Tonolli, while Antonio Donatti watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Ana Tonolli, mientras Antonio Donatti lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": "https://artworks.thetvdb.com/banners/v4/actor/7903484/photo/65282738d9e35.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Quem Você Levaria para uma Ilha Deserta?",
+      "air_date": "2023-10-09",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Lavação de Roupa Suja",
+      "air_date": "2023-10-09",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "Língua de Sogra",
+      "air_date": "2023-10-09",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": "SOS - Salve-se quem Puder",
+      "air_date": "2023-10-09",
+      "eliminated": [
+        "Cristina Donatti",
+        "Antonio Donatti",
+        "Ana Tonolli"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "O Bom Filho à Casa Torna",
+      "air_date": "2023-10-16",
+      "eliminated": []
+    },
+    {
+      "number": 6,
+      "title": "Rainha dos Memes",
+      "air_date": "2023-10-16",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": "Segura essa Marimba",
+      "air_date": "2023-10-16",
+      "eliminated": [
+        "Rogéria Castro",
+        "Rodrigo Castro",
+        "Thais Castro",
+        "Márcia Regina Dunker",
+        "Thiago Dunker",
+        "Silvia Dunker"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "O Segredo das Sogras",
+      "air_date": "2023-10-16",
+      "eliminated": []
+    }
+  ]
+}

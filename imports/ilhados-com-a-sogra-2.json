@@ -1,0 +1,268 @@
+{
+  "show": {
+    "name": "Ilhados com a Sogra: Temporada 2",
+    "name_en": "Stranded with My Mother-in-Law: Season 2",
+    "name_es": "Ilhados com a Sogra: Temporada 2",
+    "slug": "ilhados-com-a-sogra-2",
+    "description": "Seis novas famílias chegam a uma praia de Coruripe, em Alagoas, para uma convivência intensa entre sogras, genros e noras. Entre provas, sessões com a psicóloga Shenia Karlsson e antigas mágoas, cada equipe disputa o prêmio de R$ 500 mil.",
+    "description_en": "Six new families arrive at a beach in Coruripe, Alagoas, for an intense stay together with mothers-in-law, sons- and daughters-in-law. Between challenges, sessions with psychologist Shenia Karlsson and old grudges, each team competes for the R$ 500,000 prize.",
+    "description_es": "Seis nuevas familias llegan a una playa de Coruripe, en Alagoas, para una convivencia intensa entre suegras, yernos y nueras. Entre pruebas, sesiones con la psicóloga Shenia Karlsson y viejos rencores, cada equipo compite por el premio de R$ 500.000.",
+    "year": 2025,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/6934a23d5c948.jpg",
+    "series": {
+      "name": "Ilhados com a Sogra",
+      "name_en": "Stranded with My Mother-in-Law",
+      "name_es": "Ilhados com a Sogra",
+      "slug": "ilhados-com-a-sogra",
+      "description": "Reality brasileiro da Netflix apresentado por Fernanda Souza, em que casais e suas sogras disputam um prêmio em dinheiro numa ilha, enquanto parte da família acompanha tudo de um bunker.",
+      "description_en": "Brazilian Netflix reality show hosted by Fernanda Souza in which couples and their mothers-in-law compete for a cash prize on an island while part of the family watches from a bunker.",
+      "description_es": "Reality brasileño de Netflix presentado por Fernanda Souza en el que parejas y sus suegras compiten por un premio en efectivo en una isla, mientras parte de la familia lo sigue todo desde un búnker.",
+      "year": 2023,
+      "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/65243db9ca586.jpg"
+    },
+    "season": 2
+  },
+  "participants": [
+    {
+      "name": "Camila Kashiura",
+      "short_description": "Filha da equipe Kashiura, em casal com Miguel Filipe",
+      "short_description_en": "Daughter on Team Kashiura, paired with Miguel Filipe",
+      "short_description_es": "Hija del equipo Kashiura, en pareja con Miguel Filipe",
+      "long_description": "Acompanha a disputa do bunker enquanto Miguel Filipe e Celina Kashiura enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Miguel Filipe and Celina Kashiura face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Miguel Filipe y Celina Kashiura enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Miguel Filipe",
+      "short_description": "Genro da equipe Kashiura, em casal com Camila Kashiura",
+      "short_description_en": "Son-in-law on Team Kashiura, paired with Camila Kashiura",
+      "short_description_es": "Yerno del equipo Kashiura, en pareja con Camila Kashiura",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Celina Kashiura, enquanto Camila Kashiura acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Celina Kashiura, while Camila Kashiura watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Celina Kashiura, mientras Camila Kashiura observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Celina Kashiura",
+      "short_description": "Sogra da equipe Kashiura",
+      "short_description_en": "Mother-in-law on Team Kashiura",
+      "short_description_es": "Suegra del equipo Kashiura",
+      "long_description": "Disputa as provas na ilha ao lado de Miguel Filipe, enquanto Camila Kashiura acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Miguel Filipe, while Camila Kashiura watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Miguel Filipe, mientras Camila Kashiura lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Andressa Araújo",
+      "short_description": "Filha da equipe Araújo, em casal com Henrique Camargo",
+      "short_description_en": "Daughter on Team Araújo, paired with Henrique Camargo",
+      "short_description_es": "Hija del equipo Araújo, en pareja con Henrique Camargo",
+      "long_description": "Acompanha a disputa do bunker enquanto Henrique Camargo e Valdiceia Araújo enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Henrique Camargo and Valdiceia Araújo face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Henrique Camargo y Valdiceia Araújo enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Henrique Camargo",
+      "short_description": "Genro da equipe Araújo, em casal com Andressa Araújo",
+      "short_description_en": "Son-in-law on Team Araújo, paired with Andressa Araújo",
+      "short_description_es": "Yerno del equipo Araújo, en pareja con Andressa Araújo",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Valdiceia Araújo, enquanto Andressa Araújo acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Valdiceia Araújo, while Andressa Araújo watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Valdiceia Araújo, mientras Andressa Araújo observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Valdiceia Araújo",
+      "short_description": "Sogra da equipe Araújo",
+      "short_description_en": "Mother-in-law on Team Araújo",
+      "short_description_es": "Suegra del equipo Araújo",
+      "long_description": "Disputa as provas na ilha ao lado de Henrique Camargo, enquanto Andressa Araújo acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Henrique Camargo, while Andressa Araújo watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Henrique Camargo, mientras Andressa Araújo lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "André Queiroz",
+      "short_description": "Filho da equipe Queiroz, em casal com Larissa Pereira",
+      "short_description_en": "Son on Team Queiroz, paired with Larissa Pereira",
+      "short_description_es": "Hijo del equipo Queiroz, en pareja con Larissa Pereira",
+      "long_description": "Acompanha a disputa do bunker enquanto Larissa Pereira e Dora Queiroz enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Larissa Pereira and Dora Queiroz face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Larissa Pereira y Dora Queiroz enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Larissa Pereira",
+      "short_description": "Nora da equipe Queiroz, em casal com André Queiroz",
+      "short_description_en": "Daughter-in-law on Team Queiroz, paired with André Queiroz",
+      "short_description_es": "Nuera del equipo Queiroz, en pareja con André Queiroz",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Dora Queiroz, enquanto André Queiroz acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Dora Queiroz, while André Queiroz watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Dora Queiroz, mientras André Queiroz observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Dora Queiroz",
+      "short_description": "Sogra da equipe Queiroz",
+      "short_description_en": "Mother-in-law on Team Queiroz",
+      "short_description_es": "Suegra del equipo Queiroz",
+      "long_description": "Disputa as provas na ilha ao lado de Larissa Pereira, enquanto André Queiroz acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Larissa Pereira, while André Queiroz watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Larissa Pereira, mientras André Queiroz lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Mateus Santos",
+      "short_description": "Filho da equipe Damasceno, em casal com Jeu Damasceno",
+      "short_description_en": "Son on Team Damasceno, paired with Jeu Damasceno",
+      "short_description_es": "Hijo del equipo Damasceno, en pareja con Jeu Damasceno",
+      "long_description": "Acompanha a disputa do bunker enquanto Jeu Damasceno e Rose Damasceno enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Jeu Damasceno and Rose Damasceno face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Jeu Damasceno y Rose Damasceno enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Jeu Damasceno",
+      "short_description": "Nora da equipe Damasceno, em casal com Mateus Santos",
+      "short_description_en": "Daughter-in-law on Team Damasceno, paired with Mateus Santos",
+      "short_description_es": "Nuera del equipo Damasceno, en pareja con Mateus Santos",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Rose Damasceno, enquanto Mateus Santos acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Rose Damasceno, while Mateus Santos watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Rose Damasceno, mientras Mateus Santos observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Rose Damasceno",
+      "short_description": "Sogra da equipe Damasceno",
+      "short_description_en": "Mother-in-law on Team Damasceno",
+      "short_description_es": "Suegra del equipo Damasceno",
+      "long_description": "Disputa as provas na ilha ao lado de Jeu Damasceno, enquanto Mateus Santos acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Jeu Damasceno, while Mateus Santos watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Jeu Damasceno, mientras Mateus Santos lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Antony Marquez",
+      "short_description": "Filho da equipe Sousa, em casal com Ana Paula Marquez",
+      "short_description_en": "Son on Team Sousa, paired with Ana Paula Marquez",
+      "short_description_es": "Hijo del equipo Sousa, en pareja con Ana Paula Marquez",
+      "long_description": "Acompanha a disputa do bunker enquanto Ana Paula Marquez e Yoná Sousa enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Ana Paula Marquez and Yoná Sousa face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Ana Paula Marquez y Yoná Sousa enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Ana Paula Marquez",
+      "short_description": "Nora da equipe Sousa, em casal com Antony Marquez",
+      "short_description_en": "Daughter-in-law on Team Sousa, paired with Antony Marquez",
+      "short_description_es": "Nuera del equipo Sousa, en pareja con Antony Marquez",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Yoná Sousa, enquanto Antony Marquez acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Yoná Sousa, while Antony Marquez watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Yoná Sousa, mientras Antony Marquez observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Yoná Sousa",
+      "short_description": "Sogra da equipe Sousa",
+      "short_description_en": "Mother-in-law on Team Sousa",
+      "short_description_es": "Suegra del equipo Sousa",
+      "long_description": "Disputa as provas na ilha ao lado de Ana Paula Marquez, enquanto Antony Marquez acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Ana Paula Marquez, while Antony Marquez watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Ana Paula Marquez, mientras Antony Marquez lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Raphael Mendonça",
+      "short_description": "Filho da equipe Mendonça, em casal com Isabella Vasques",
+      "short_description_en": "Son on Team Mendonça, paired with Isabella Vasques",
+      "short_description_es": "Hijo del equipo Mendonça, en pareja con Isabella Vasques",
+      "long_description": "Acompanha a disputa do bunker enquanto Isabella Vasques e Patrícia Mendonça enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Isabella Vasques and Patrícia Mendonça face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Isabella Vasques y Patrícia Mendonça enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Isabella Vasques",
+      "short_description": "Nora da equipe Mendonça, em casal com Raphael Mendonça",
+      "short_description_en": "Daughter-in-law on Team Mendonça, paired with Raphael Mendonça",
+      "short_description_es": "Nuera del equipo Mendonça, en pareja con Raphael Mendonça",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Patrícia Mendonça, enquanto Raphael Mendonça acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Patrícia Mendonça, while Raphael Mendonça watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Patrícia Mendonça, mientras Raphael Mendonça observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Patrícia Mendonça",
+      "short_description": "Sogra da equipe Mendonça",
+      "short_description_en": "Mother-in-law on Team Mendonça",
+      "short_description_es": "Suegra del equipo Mendonça",
+      "long_description": "Disputa as provas na ilha ao lado de Isabella Vasques, enquanto Raphael Mendonça acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Isabella Vasques, while Raphael Mendonça watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Isabella Vasques, mientras Raphael Mendonça lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Se ficar o bicho pega, se correr a sogra come",
+      "air_date": "2025-01-02",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Remando contra a maré",
+      "air_date": "2025-01-02",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "Velozes e Perigosas",
+      "air_date": "2025-01-02",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": "Coração dividido",
+      "air_date": "2025-01-02",
+      "eliminated": [
+        "Patrícia Mendonça",
+        "Raphael Mendonça",
+        "Isabella Vasques"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Rachando o coco",
+      "air_date": "2025-01-09",
+      "eliminated": []
+    },
+    {
+      "number": 6,
+      "title": "Se Errei, Nem Lembro!",
+      "air_date": "2025-01-09",
+      "eliminated": []
+    },
+    {
+      "number": 7,
+      "title": "Salve-se quem puder!",
+      "air_date": "2025-01-09",
+      "eliminated": [
+        "Yoná Sousa",
+        "Antony Marquez",
+        "Ana Paula Marquez",
+        "Rose Damasceno",
+        "Mateus Santos",
+        "Jeu Damasceno"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Desatando nós",
+      "air_date": "2025-01-09",
+      "eliminated": []
+    }
+  ]
+}

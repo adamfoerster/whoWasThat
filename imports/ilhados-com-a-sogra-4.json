@@ -1,0 +1,301 @@
+{
+  "show": {
+    "name": "Ilhados com a Sogra: Temporada 4",
+    "name_en": "Stranded with My Mother-in-Law: Season 4",
+    "name_es": "Ilhados com a Sogra: Temporada 4",
+    "slug": "ilhados-com-a-sogra-4",
+    "description": "Pela primeira vez, a ilha recebe celebridades: sete famílias de famosos, com seus parceiros e sogras, são levadas à Chapada das Mesas, no Maranhão. Longe dos holofotes, dinheiro, filhos e velhas mágoas vão à mesa em provas e sessões com a psicóloga Shenia Karlsson.",
+    "description_en": "For the first time, the island welcomes celebrities: seven families of famous people, with their partners and mothers-in-law, are taken to Chapada das Mesas in Maranhão. Away from the spotlight, money, children and old resentments come to the table in challenges and sessions with psychologist Shenia Karlsson.",
+    "description_es": "Por primera vez, la isla recibe celebridades: siete familias de famosos, con sus parejas y suegras, son llevadas a Chapada das Mesas, en Maranhão. Lejos de los reflectores, el dinero, los hijos y viejos rencores salen a la mesa en pruebas y sesiones con la psicóloga Shenia Karlsson.",
+    "year": 2026,
+    "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/6b06fb2c9a014.jpg",
+    "series": {
+      "name": "Ilhados com a Sogra",
+      "name_en": "Stranded with My Mother-in-Law",
+      "name_es": "Ilhados com a Sogra",
+      "slug": "ilhados-com-a-sogra",
+      "description": "Reality brasileiro da Netflix apresentado por Fernanda Souza, em que casais e suas sogras disputam um prêmio em dinheiro numa ilha, enquanto parte da família acompanha tudo de um bunker.",
+      "description_en": "Brazilian Netflix reality show hosted by Fernanda Souza in which couples and their mothers-in-law compete for a cash prize on an island while part of the family watches from a bunker.",
+      "description_es": "Reality brasileño de Netflix presentado por Fernanda Souza en el que parejas y sus suegras compiten por un premio en efectivo en una isla, mientras parte de la familia lo sigue todo desde un búnker.",
+      "year": 2023,
+      "cover_url": "https://artworks.thetvdb.com/banners/v4/series/433598/posters/65243db9ca586.jpg"
+    },
+    "season": 4
+  },
+  "participants": [
+    {
+      "name": "Viih Tube",
+      "short_description": "Filha da equipe Di Felice, em casal com Eliezer Di Felice (influenciadora)",
+      "short_description_en": "Daughter on Team Di Felice, paired with Eliezer Di Felice (influencer)",
+      "short_description_es": "Hija del equipo Di Felice, en pareja con Eliezer Di Felice (influencer)",
+      "long_description": "Acompanha a disputa do bunker enquanto Eliezer Di Felice e Viviane di Felice enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Eliezer Di Felice and Viviane di Felice face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Eliezer Di Felice y Viviane di Felice enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Eliezer Di Felice",
+      "short_description": "Genro da equipe Di Felice, em casal com Viih Tube",
+      "short_description_en": "Son-in-law on Team Di Felice, paired with Viih Tube",
+      "short_description_es": "Yerno del equipo Di Felice, en pareja con Viih Tube",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Viviane di Felice, enquanto Viih Tube acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Viviane di Felice, while Viih Tube watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Viviane di Felice, mientras Viih Tube observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Viviane di Felice",
+      "short_description": "Sogra da equipe Di Felice",
+      "short_description_en": "Mother-in-law on Team Di Felice",
+      "short_description_es": "Suegra del equipo Di Felice",
+      "long_description": "Disputa as provas na ilha ao lado de Eliezer Di Felice, enquanto Viih Tube acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Eliezer Di Felice, while Viih Tube watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Eliezer Di Felice, mientras Viih Tube lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Talita Ramos",
+      "short_description": "Integrante do casal da equipe Ramos, em casal com Almir Jr.",
+      "short_description_en": "Half of the couple on Team Ramos, paired with Almir Jr.",
+      "short_description_es": "Integrante de la pareja del equipo Ramos, en pareja con Almir Jr.",
+      "long_description": "Forma casal com Almir Jr. e participa da temporada ao lado da sogra Conceição Brandão. Um do casal disputa na ilha com a sogra e o outro acompanha do bunker.",
+      "long_description_en": "Is part of a couple with Almir Jr. and takes part in the season alongside mother-in-law Conceição Brandão. One of the couple competes on the island with the mother-in-law while the other watches from the bunker.",
+      "long_description_es": "Forma pareja con Almir Jr. y participa en la temporada junto a la suegra Conceição Brandão. Uno de la pareja compite en la isla con la suegra y el otro mira desde el búnker.",
+      "photo_url": null
+    },
+    {
+      "name": "Almir Jr.",
+      "short_description": "Integrante do casal da equipe Ramos, em casal com Talita Ramos",
+      "short_description_en": "Half of the couple on Team Ramos, paired with Talita Ramos",
+      "short_description_es": "Integrante de la pareja del equipo Ramos, en pareja con Talita Ramos",
+      "long_description": "Forma casal com Talita Ramos e participa da temporada ao lado da sogra Conceição Brandão. Um do casal disputa na ilha com a sogra e o outro acompanha do bunker.",
+      "long_description_en": "Is part of a couple with Talita Ramos and takes part in the season alongside mother-in-law Conceição Brandão. One of the couple competes on the island with the mother-in-law while the other watches from the bunker.",
+      "long_description_es": "Forma pareja con Talita Ramos y participa en la temporada junto a la suegra Conceição Brandão. Uno de la pareja compite en la isla con la suegra y el otro mira desde el búnker.",
+      "photo_url": null
+    },
+    {
+      "name": "Conceição Brandão",
+      "short_description": "Sogra da equipe Ramos",
+      "short_description_en": "Mother-in-law on Team Ramos",
+      "short_description_es": "Suegra del equipo Ramos",
+      "long_description": "Disputa as provas na ilha ao lado de Almir Jr., enquanto Talita Ramos acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Almir Jr., while Talita Ramos watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Almir Jr., mientras Talita Ramos lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Jheny Santucci",
+      "short_description": "Filha da equipe Aguiar, em casal com Arthur Aguiar",
+      "short_description_en": "Daughter on Team Aguiar, paired with Arthur Aguiar",
+      "short_description_es": "Hija del equipo Aguiar, en pareja con Arthur Aguiar",
+      "long_description": "Acompanha a disputa do bunker enquanto Arthur Aguiar e Roberta Santucci enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Arthur Aguiar and Roberta Santucci face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Arthur Aguiar y Roberta Santucci enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Arthur Aguiar",
+      "short_description": "Genro da equipe Aguiar, em casal com Jheny Santucci (ator e cantor)",
+      "short_description_en": "Son-in-law on Team Aguiar, paired with Jheny Santucci (actor and singer)",
+      "short_description_es": "Yerno del equipo Aguiar, en pareja con Jheny Santucci (actor y cantante)",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Roberta Santucci, enquanto Jheny Santucci acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Roberta Santucci, while Jheny Santucci watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Roberta Santucci, mientras Jheny Santucci observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Roberta Santucci",
+      "short_description": "Sogra da equipe Aguiar",
+      "short_description_en": "Mother-in-law on Team Aguiar",
+      "short_description_es": "Suegra del equipo Aguiar",
+      "long_description": "Disputa as provas na ilha ao lado de Arthur Aguiar, enquanto Jheny Santucci acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Arthur Aguiar, while Jheny Santucci watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Arthur Aguiar, mientras Jheny Santucci lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Luana Zucoloto",
+      "short_description": "Filha da equipe Zucoloto, em casal com Yan Pinheiro",
+      "short_description_en": "Daughter on Team Zucoloto, paired with Yan Pinheiro",
+      "short_description_es": "Hija del equipo Zucoloto, en pareja con Yan Pinheiro",
+      "long_description": "Acompanha a disputa do bunker enquanto Yan Pinheiro e Diva Ribeiro enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Yan Pinheiro and Diva Ribeiro face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Yan Pinheiro y Diva Ribeiro enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Yan Pinheiro",
+      "short_description": "Genro da equipe Zucoloto, em casal com Luana Zucoloto",
+      "short_description_en": "Son-in-law on Team Zucoloto, paired with Luana Zucoloto",
+      "short_description_es": "Yerno del equipo Zucoloto, en pareja con Luana Zucoloto",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Diva Ribeiro, enquanto Luana Zucoloto acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Diva Ribeiro, while Luana Zucoloto watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Diva Ribeiro, mientras Luana Zucoloto observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Diva Ribeiro",
+      "short_description": "Sogra da equipe Zucoloto",
+      "short_description_en": "Mother-in-law on Team Zucoloto",
+      "short_description_es": "Suegra del equipo Zucoloto",
+      "long_description": "Disputa as provas na ilha ao lado de Yan Pinheiro, enquanto Luana Zucoloto acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Yan Pinheiro, while Luana Zucoloto watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Yan Pinheiro, mientras Luana Zucoloto lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Carolina Nobre",
+      "short_description": "Filha da equipe Pantaleão, em casal com Gabô Pantaleão",
+      "short_description_en": "Daughter on Team Pantaleão, paired with Gabô Pantaleão",
+      "short_description_es": "Hija del equipo Pantaleão, en pareja con Gabô Pantaleão",
+      "long_description": "Acompanha a disputa do bunker enquanto Gabô Pantaleão e Polyane Nobre enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Gabô Pantaleão and Polyane Nobre face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Gabô Pantaleão y Polyane Nobre enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Gabô Pantaleão",
+      "short_description": "Genro da equipe Pantaleão, em casal com Carolina Nobre",
+      "short_description_en": "Son-in-law on Team Pantaleão, paired with Carolina Nobre",
+      "short_description_es": "Yerno del equipo Pantaleão, en pareja con Carolina Nobre",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Polyane Nobre, enquanto Carolina Nobre acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Polyane Nobre, while Carolina Nobre watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Polyane Nobre, mientras Carolina Nobre observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Polyane Nobre",
+      "short_description": "Sogra da equipe Pantaleão",
+      "short_description_en": "Mother-in-law on Team Pantaleão",
+      "short_description_es": "Suegra del equipo Pantaleão",
+      "long_description": "Disputa as provas na ilha ao lado de Gabô Pantaleão, enquanto Carolina Nobre acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Gabô Pantaleão, while Carolina Nobre watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Gabô Pantaleão, mientras Carolina Nobre lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "MC Carol",
+      "short_description": "Filha da equipe Lourenço, em casal com Cosme Santiago (cantora)",
+      "short_description_en": "Daughter on Team Lourenço, paired with Cosme Santiago (singer)",
+      "short_description_es": "Hija del equipo Lourenço, en pareja con Cosme Santiago (cantante)",
+      "long_description": "Acompanha a disputa do bunker enquanto Cosme Santiago e Patrícia Careca enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Cosme Santiago and Patrícia Careca face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Cosme Santiago y Patrícia Careca enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Cosme Santiago",
+      "short_description": "Genro da equipe Lourenço, em casal com MC Carol",
+      "short_description_en": "Son-in-law on Team Lourenço, paired with MC Carol",
+      "short_description_es": "Yerno del equipo Lourenço, en pareja con MC Carol",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Patrícia Careca, enquanto MC Carol acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Patrícia Careca, while MC Carol watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Patrícia Careca, mientras MC Carol observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Patrícia Careca",
+      "short_description": "Sogra da equipe Lourenço",
+      "short_description_en": "Mother-in-law on Team Lourenço",
+      "short_description_es": "Suegra del equipo Lourenço",
+      "long_description": "Disputa as provas na ilha ao lado de Cosme Santiago, enquanto MC Carol acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Cosme Santiago, while MC Carol watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Cosme Santiago, mientras MC Carol lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    },
+    {
+      "name": "Kayque Nogueira",
+      "short_description": "Filho da equipe Nogueira, em casal com Pepita",
+      "short_description_en": "Son on Team Nogueira, paired with Pepita",
+      "short_description_es": "Hijo del equipo Nogueira, en pareja con Pepita",
+      "long_description": "Acompanha a disputa do bunker enquanto Pepita e Mary Sousa enfrentam as provas na ilha. Observa de longe como a convivência entre os dois se desenrola.",
+      "long_description_en": "Follows the competition from the bunker while Pepita and Mary Sousa face the challenges on the island. Watches from afar how the two get along.",
+      "long_description_es": "Sigue la competencia desde el búnker mientras Pepita y Mary Sousa enfrentan las pruebas en la isla. Observa de lejos cómo se desarrolla la convivencia entre los dos.",
+      "photo_url": null
+    },
+    {
+      "name": "Pepita",
+      "short_description": "Nora da equipe Nogueira, em casal com Kayque Nogueira",
+      "short_description_en": "Daughter-in-law on Team Nogueira, paired with Kayque Nogueira",
+      "short_description_es": "Nuera del equipo Nogueira, en pareja con Kayque Nogueira",
+      "long_description": "Enfrenta as provas na ilha ao lado da sogra Mary Sousa, enquanto Kayque Nogueira acompanha do bunker. A convivência forçada com a sogra é o centro da sua jornada.",
+      "long_description_en": "Takes on the challenges on the island with mother-in-law Mary Sousa, while Kayque Nogueira watches from the bunker. Living side by side with the mother-in-law is at the heart of the journey.",
+      "long_description_es": "Enfrenta las pruebas en la isla junto a la suegra Mary Sousa, mientras Kayque Nogueira observa desde el búnker. La convivencia forzada con la suegra es el centro de su recorrido.",
+      "photo_url": null
+    },
+    {
+      "name": "Mary Sousa",
+      "short_description": "Sogra da equipe Nogueira",
+      "short_description_en": "Mother-in-law on Team Nogueira",
+      "short_description_es": "Suegra del equipo Nogueira",
+      "long_description": "Disputa as provas na ilha ao lado de Pepita, enquanto Kayque Nogueira acompanha tudo do bunker. Precisa conviver de perto com quem a família escolheu para o desafio.",
+      "long_description_en": "Competes on the island alongside Pepita, while Kayque Nogueira watches everything from the bunker. Has to live side by side with the person the family picked for the challenge.",
+      "long_description_es": "Compite en la isla junto a Pepita, mientras Kayque Nogueira lo sigue todo desde el búnker. Tiene que convivir de cerca con quien la familia eligió para el desafío.",
+      "photo_url": null
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Famoso também sofre",
+      "air_date": "2026-11-25",
+      "eliminated": []
+    },
+    {
+      "number": 2,
+      "title": "Azeitando as relações",
+      "air_date": "2026-11-25",
+      "eliminated": []
+    },
+    {
+      "number": 3,
+      "title": "Quer que eu desenhe?",
+      "air_date": "2026-11-25",
+      "eliminated": []
+    },
+    {
+      "number": 4,
+      "title": "Na fogueira",
+      "air_date": "2026-11-25",
+      "eliminated": []
+    },
+    {
+      "number": 5,
+      "title": "Garras afiadas",
+      "air_date": "2026-12-02",
+      "eliminated": []
+    },
+    {
+      "number": 6,
+      "title": "Equilibrando os pratinhos",
+      "air_date": "2026-12-02",
+      "eliminated": [
+        "Mary Sousa",
+        "Kayque Nogueira",
+        "Pepita"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Raízes do amanhã",
+      "air_date": "2026-12-02",
+      "eliminated": [
+        "Patrícia Careca",
+        "MC Carol",
+        "Cosme Santiago",
+        "Polyane Nobre",
+        "Carolina Nobre",
+        "Gabô Pantaleão",
+        "Diva Ribeiro",
+        "Luana Zucoloto",
+        "Yan Pinheiro"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Episódio 8",
+      "air_date": "2026-12-02",
+      "eliminated": []
+    }
+  ]
+}
